@@ -10,7 +10,7 @@ A human-facing collection of detailed campus architecture models.
 <p align="center">
 <img src="https://img.shields.io/badge/Blender-5.2.2%20LTS-orange?logo=blender&logoColor=white" alt="Blender 5.2.2 LTS">
 <img src="https://img.shields.io/badge/3D%20Models-30-blue" alt="30 3D models">
-<img src="https://img.shields.io/badge/Preview%20Images-89-teal" alt="89 preview images">
+<img src="https://img.shields.io/badge/Preview%20Images-93-teal" alt="93 preview images">
 <img src="https://img.shields.io/badge/Format-.blend-purple" alt="blend format">
 </p>
 
@@ -27,14 +27,14 @@ A human-facing collection of detailed campus architecture models.
 <table>
 <tr>
 <td width="33%" valign="top" align="center">
-<a href="buildings/00-old-campus-gate/湖南师范大学_二里半老校门.blend"><img src="previews/00-old-campus-gate/01.jpg" alt="二里半老校门" width="300"></a><br>
+<a href="buildings/00-old-campus-gate/湖南师范大学_二里半老校门.blend"><img src="previews/00-old-campus-gate/斜侧.jpg" alt="二里半老校门" width="300"></a><br>
 <strong>00 · 二里半老校门</strong><br>
-<a href="buildings/00-old-campus-gate/湖南师范大学_二里半老校门.blend">下载 Blender 模型</a> · 6.1 MB · <a href="previews/00-old-campus-gate/">更多预览</a>
+<a href="buildings/00-old-campus-gate/湖南师范大学_二里半老校门.blend">下载模型</a> · <a href="previews/00-old-campus-gate/">更多预览</a>
 </td>
 <td width="33%" valign="top" align="center">
-<a href="buildings/01-taozi-lake-gate/二里半桃子湖新校门.blend"><img src="previews/01-taozi-lake-gate/01.jpg" alt="桃子湖新校门" width="300"></a><br>
+<a href="buildings/01-taozi-lake-gate/二里半桃子湖新校门.blend"><img src="previews/01-taozi-lake-gate/02_桃子湖新校门_斜侧.png" alt="桃子湖新校门" width="300"></a><br>
 <strong>01 · 桃子湖新校门</strong><br>
-<a href="buildings/01-taozi-lake-gate/二里半桃子湖新校门.blend">下载 Blender 模型</a> · 7.2 MB · <a href="previews/01-taozi-lake-gate/">更多预览</a>
+<a href="buildings/01-taozi-lake-gate/二里半桃子湖新校门.blend">下载模型</a> · <a href="previews/01-taozi-lake-gate/">更多预览</a>
 </td>
 <td width="33%" valign="top" align="center">
 <a href="buildings/02-tianjiabing-education-college/02_湖南师范大学_田家炳教育书院.blend"><img src="previews/02-tianjiabing-education-college/01.jpg" alt="田家炳教育书院" width="300"></a><br>
