@@ -1,0 +1,899 @@
+{
+  "canvas": [
+    1920,
+    1200
+  ],
+  "fit": "contain",
+  "foreground_upscale": false,
+  "crop_foreground": false,
+  "format": "JPEG",
+  "quality": 95,
+  "items": [
+    {
+      "id": "00",
+      "name": "二里半老校门",
+      "slug": "00-old-campus-gate",
+      "source": "previews/00-old-campus-gate/斜侧.jpg",
+      "source_size": [
+        1600,
+        1040
+      ],
+      "source_ratio": 1.5385,
+      "output": "assets/hero-balanced/00-old-campus-gate.jpg",
+      "output_size": [
+        1920,
+        1200
+      ],
+      "bytes": 617703,
+      "sha256": "6cfd15a6f8a77f072940f17900564b29dc9139547e5162f5b4818b800951e309",
+      "foreground_size": [
+        1600,
+        1040
+      ],
+      "foreground_upscaled": false,
+      "foreground_cropped": false,
+      "source_sha256": "67291e85b74fceabf7a7c82c6cf10440081982bf4b4bd405d74caf03c13d7604",
+      "output_sha256": "6cfd15a6f8a77f072940f17900564b29dc9139547e5162f5b4818b800951e309"
+    },
+    {
+      "id": "01",
+      "name": "桃子湖新校门",
+      "slug": "01-taozi-lake-gate",
+      "source": "previews/01-taozi-lake-gate/02_桃子湖新校门_斜侧.png",
+      "source_size": [
+        1920,
+        1192
+      ],
+      "source_ratio": 1.6107,
+      "output": "assets/hero-balanced/01-taozi-lake-gate.jpg",
+      "output_size": [
+        1920,
+        1200
+      ],
+      "bytes": 751594,
+      "sha256": "243328b7429c93ded7942208205f21e8edaabd7ea0f9485f7fc3bd2e00195041",
+      "foreground_size": [
+        1830,
+        1136
+      ],
+      "foreground_upscaled": false,
+      "foreground_cropped": false,
+      "source_sha256": "4583764ec992ebb9cc06957e2d53b107370c75908eacb39b89cd214ba9c27608",
+      "output_sha256": "243328b7429c93ded7942208205f21e8edaabd7ea0f9485f7fc3bd2e00195041"
+    },
+    {
+      "id": "02",
+      "name": "田家炳教育书院",
+      "slug": "02-tianjiabing-education-college",
+      "source": "assets/hero/02-田家炳教育书院.jpg",
+      "source_size": [
+        1800,
+        1125
+      ],
+      "source_ratio": 1.6,
+      "output": "assets/hero-balanced/02-tianjiabing-education-college.jpg",
+      "output_size": [
+        1920,
+        1200
+      ],
+      "bytes": 777690,
+      "sha256": "b906ca8d3ecfb0cc9b5053086a32efd55a9dccd981228568f14561c2b05279b7",
+      "foreground_size": [
+        1800,
+        1125
+      ],
+      "foreground_upscaled": false,
+      "foreground_cropped": false,
+      "source_sha256": "20d603c8b582a319bba32e04714fddbc6c03d074631274ae8d94eee26ff6bab4",
+      "output_sha256": "b906ca8d3ecfb0cc9b5053086a32efd55a9dccd981228568f14561c2b05279b7"
+    },
+    {
+      "id": "03",
+      "name": "至善楼",
+      "slug": "03-zhishan-building",
+      "source": "assets/hero/03-至善楼.jpg",
+      "source_size": [
+        1800,
+        1050
+      ],
+      "source_ratio": 1.7143,
+      "output": "assets/hero-balanced/03-zhishan-building.jpg",
+      "output_size": [
+        1920,
+        1200
+      ],
+      "bytes": 700414,
+      "sha256": "5b51283c46c270fa13a06bb7cece4f09acd0b7625f5c721a6e87ce60aa820e29",
+      "foreground_size": [
+        1800,
+        1050
+      ],
+      "foreground_upscaled": false,
+      "foreground_cropped": false,
+      "source_sha256": "a8eca7711699d555a1ab926ff91ff33381eb9695b8aa716d93d91ba88f77bd1f",
+      "output_sha256": "5b51283c46c270fa13a06bb7cece4f09acd0b7625f5c721a6e87ce60aa820e29"
+    },
+    {
+      "id": "04",
+      "name": "格物楼",
+      "slug": "04-gewu-building",
+      "source": "assets/hero/04-格物楼.png",
+      "source_size": [
+        1920,
+        1090
+      ],
+      "source_ratio": 1.7615,
+      "output": "assets/hero-balanced/04-gewu-building.jpg",
+      "output_size": [
+        1920,
+        1200
+      ],
+      "bytes": 656856,
+      "sha256": "c974ab28066407e7f205a673562022977e5df41d5469088855bfe0788db052ef",
+      "foreground_size": [
+        1856,
+        1054
+      ],
+      "foreground_upscaled": false,
+      "foreground_cropped": false,
+      "source_sha256": "9a8ec855a4a1ad5113ba7cbda8c428f9d3da0ba5eed3af3931680b24f728ee9b",
+      "output_sha256": "c974ab28066407e7f205a673562022977e5df41d5469088855bfe0788db052ef"
+    },
+    {
+      "id": "05",
+      "name": "岳王亭",
+      "slug": "05-yuewang-pavilion",
+      "source": "assets/hero/05-岳王亭.png",
+      "source_size": [
+        1920,
+        1376
+      ],
+      "source_ratio": 1.3953,
+      "output": "assets/hero-balanced/05-yuewang-pavilion.jpg",
+      "output_size": [
+        1920,
+        1200
+      ],
+      "bytes": 794189,
+      "sha256": "076fdac9b784ee89677c3454cad0de0c951a3f0831311bb9786f92b614375fad",
+      "foreground_size": [
+        1585,
+        1136
+      ],
+      "foreground_upscaled": false,
+      "foreground_cropped": false,
+      "source_sha256": "c100fa6d8fe0c5b7f9bfccbcdb18d53f96f61ed6c39fd8413a58982f1c7c99ea",
+      "output_sha256": "076fdac9b784ee89677c3454cad0de0c951a3f0831311bb9786f92b614375fad"
+    },
+    {
+      "id": "06",
+      "name": "逸夫图书馆",
+      "slug": "06-shaw-library",
+      "source": "assets/hero/06-逸夫图书馆.png",
+      "source_size": [
+        1920,
+        1408
+      ],
+      "source_ratio": 1.3636,
+      "output": "assets/hero-balanced/06-shaw-library.jpg",
+      "output_size": [
+        1920,
+        1200
+      ],
+      "bytes": 599764,
+      "sha256": "b120afb826afa27d3e7c47545e74d6d08f3216aae5ddbebee52fabb3dbf5392c",
+      "foreground_size": [
+        1549,
+        1136
+      ],
+      "foreground_upscaled": false,
+      "foreground_cropped": false,
+      "source_sha256": "bc70daf8d0f94e33a2d583f7816838a7ef7f0909cc5335ad750ee67b07050856",
+      "output_sha256": "b120afb826afa27d3e7c47545e74d6d08f3216aae5ddbebee52fabb3dbf5392c"
+    },
+    {
+      "id": "07",
+      "name": "霓裳楼",
+      "slug": "07-nishang-building",
+      "source": "assets/hero/07-霓裳楼.png",
+      "source_size": [
+        2304,
+        1296
+      ],
+      "source_ratio": 1.7778,
+      "output": "assets/hero-balanced/07-nishang-building.jpg",
+      "output_size": [
+        1920,
+        1200
+      ],
+      "bytes": 810254,
+      "sha256": "31f19c0b92cdbc3ee5adcda609fca7dbe2286bcfbde81da8219012e1c89aa897",
+      "foreground_size": [
+        1856,
+        1044
+      ],
+      "foreground_upscaled": false,
+      "foreground_cropped": false,
+      "source_sha256": "3d85cd8256192a2921b36bf702e7544f91f6fcc17addbfdd0f2f55d0cd08ff3d",
+      "output_sha256": "31f19c0b92cdbc3ee5adcda609fca7dbe2286bcfbde81da8219012e1c89aa897"
+    },
+    {
+      "id": "08",
+      "name": "文渊楼",
+      "slug": "08-wenyuan-building",
+      "source": "previews/08-wenyuan-building/01.jpg",
+      "source_size": [
+        1800,
+        1200
+      ],
+      "source_ratio": 1.5,
+      "output": "assets/hero-balanced/08-wenyuan-building.jpg",
+      "output_size": [
+        1920,
+        1200
+      ],
+      "bytes": 961289,
+      "sha256": "4bc875d9f45ce7eb2eda63349bf5a8575c6892f0f93d3582184c67c98fb5fac0",
+      "foreground_size": [
+        1704,
+        1136
+      ],
+      "foreground_upscaled": false,
+      "foreground_cropped": false,
+      "source_sha256": "09ff331e75c3e36fc327d1dab29b0d049bd8ba23d25ea5a77bd032b518ac7c18",
+      "output_sha256": "4bc875d9f45ce7eb2eda63349bf5a8575c6892f0f93d3582184c67c98fb5fac0"
+    },
+    {
+      "id": "09",
+      "name": "麓山忠烈祠",
+      "slug": "09-lushan-martyrs-shrine",
+      "source": "previews/09-lushan-martyrs-shrine/01.jpg",
+      "source_size": [
+        1800,
+        1200
+      ],
+      "source_ratio": 1.5,
+      "output": "assets/hero-balanced/09-lushan-martyrs-shrine.jpg",
+      "output_size": [
+        1920,
+        1200
+      ],
+      "bytes": 885497,
+      "sha256": "ecd4ab2f67f1244543b843a957f51a04c628a745ffb074846b9e9706dd9f74b0",
+      "foreground_size": [
+        1704,
+        1136
+      ],
+      "foreground_upscaled": false,
+      "foreground_cropped": false,
+      "source_sha256": "983464b4b44d63e0fd99974e5b0bb8c7ec9fdb23dd23e99b693d8438e506e0d1",
+      "output_sha256": "ecd4ab2f67f1244543b843a957f51a04c628a745ffb074846b9e9706dd9f74b0"
+    },
+    {
+      "id": "10",
+      "name": "红楼宾馆1号栋",
+      "slug": "10-honglou-guesthouse-building-1",
+      "source": "previews/10-honglou-guesthouse-building-1/01.jpg",
+      "source_size": [
+        1800,
+        1198
+      ],
+      "source_ratio": 1.5025,
+      "output": "assets/hero-balanced/10-honglou-guesthouse-building-1.jpg",
+      "output_size": [
+        1920,
+        1200
+      ],
+      "bytes": 945134,
+      "sha256": "87bb3ca5e298b390ff5347a0a2ec068c82123dd42ac4e5c741832f1358441e98",
+      "foreground_size": [
+        1707,
+        1136
+      ],
+      "foreground_upscaled": false,
+      "foreground_cropped": false,
+      "source_sha256": "a75195ba342f6ff1b9f34f87c17f4a9800cd723b7e413aa2705a41c1609cefd0",
+      "output_sha256": "87bb3ca5e298b390ff5347a0a2ec068c82123dd42ac4e5c741832f1358441e98"
+    },
+    {
+      "id": "11",
+      "name": "中和楼",
+      "slug": "11-zhonghe-building",
+      "source": "previews/11-zhonghe-building/01.jpg",
+      "source_size": [
+        1800,
+        1240
+      ],
+      "source_ratio": 1.4516,
+      "output": "assets/hero-balanced/11-zhonghe-building.jpg",
+      "output_size": [
+        1920,
+        1200
+      ],
+      "bytes": 758978,
+      "sha256": "31ce016e6115fb95001811c26aa42a5da7d4f8f5600be7d1ee6523b3932a0cbd",
+      "foreground_size": [
+        1649,
+        1136
+      ],
+      "foreground_upscaled": false,
+      "foreground_cropped": false,
+      "source_sha256": "d1de17357431fb44f3073e74011daea1ff2c5fe46e91290cdda2da4793fa635c",
+      "output_sha256": "31ce016e6115fb95001811c26aa42a5da7d4f8f5600be7d1ee6523b3932a0cbd"
+    },
+    {
+      "id": "12",
+      "name": "化学楼北栋",
+      "slug": "12-chemistry-building-north",
+      "source": "assets/hero/12-化学楼北栋.png",
+      "source_size": [
+        2736,
+        1824
+      ],
+      "source_ratio": 1.5,
+      "output": "assets/hero-balanced/12-chemistry-building-north.jpg",
+      "output_size": [
+        1920,
+        1200
+      ],
+      "bytes": 750400,
+      "sha256": "c44c435d6616cc0a55267f823f59568db79338d5fff9189022c2a5660500171c",
+      "foreground_size": [
+        1704,
+        1136
+      ],
+      "foreground_upscaled": false,
+      "foreground_cropped": false,
+      "source_sha256": "707b54d4510f84ce9847de81269838d94bf7858a4a63ca90d0ea6a8b5077bcb6",
+      "output_sha256": "c44c435d6616cc0a55267f823f59568db79338d5fff9189022c2a5660500171c"
+    },
+    {
+      "id": "13",
+      "name": "化工实验中栋",
+      "slug": "13-chemical-engineering-lab-middle",
+      "source": "previews/13-chemical-engineering-lab-middle/01.jpg",
+      "source_size": [
+        1800,
+        1181
+      ],
+      "source_ratio": 1.5241,
+      "output": "assets/hero-balanced/13-chemical-engineering-lab-middle.jpg",
+      "output_size": [
+        1920,
+        1200
+      ],
+      "bytes": 987506,
+      "sha256": "ef7f2489336edf17bc689a4bb2c8b73b4ba9091bc593d94d07b1984819009bd5",
+      "foreground_size": [
+        1731,
+        1136
+      ],
+      "foreground_upscaled": false,
+      "foreground_cropped": false,
+      "source_sha256": "c7543a9922e9021666cee1ea3307c99c442b91f3d9fc9247a7d7b40114ca9134",
+      "output_sha256": "ef7f2489336edf17bc689a4bb2c8b73b4ba9091bc593d94d07b1984819009bd5"
+    },
+    {
+      "id": "14",
+      "name": "化工实验南栋",
+      "slug": "14-chemical-engineering-lab-south",
+      "source": "previews/14-chemical-engineering-lab-south/01.jpg",
+      "source_size": [
+        1800,
+        1064
+      ],
+      "source_ratio": 1.6917,
+      "output": "assets/hero-balanced/14-chemical-engineering-lab-south.jpg",
+      "output_size": [
+        1920,
+        1200
+      ],
+      "bytes": 836169,
+      "sha256": "d7e15ba6e7d500b7088b59bdc6e7f511a505d509626358a0c3e4b7efaefcd873",
+      "foreground_size": [
+        1800,
+        1064
+      ],
+      "foreground_upscaled": false,
+      "foreground_cropped": false,
+      "source_sha256": "feff551ebbe755fdd4312c11e1934ed782fab3b6e3249cb16552ca20a6f48a11",
+      "output_sha256": "d7e15ba6e7d500b7088b59bdc6e7f511a505d509626358a0c3e4b7efaefcd873"
+    },
+    {
+      "id": "15",
+      "name": "世承书院",
+      "slug": "15-shicheng-academy",
+      "source": "assets/hero/15-世承书院.png",
+      "source_size": [
+        1960,
+        1348
+      ],
+      "source_ratio": 1.454,
+      "output": "assets/hero-balanced/15-shicheng-academy.jpg",
+      "output_size": [
+        1920,
+        1200
+      ],
+      "bytes": 644469,
+      "sha256": "cbd05d9045eaf939af37794abaf4542fd8141c43d01f4a651899a90254f6650b",
+      "foreground_size": [
+        1652,
+        1136
+      ],
+      "foreground_upscaled": false,
+      "foreground_cropped": false,
+      "source_sha256": "d323b6257d010fc144860b86c8af7ec57f526716269404e2bd21e13a2902fe51",
+      "output_sha256": "cbd05d9045eaf939af37794abaf4542fd8141c43d01f4a651899a90254f6650b"
+    },
+    {
+      "id": "16",
+      "name": "腾龙楼",
+      "slug": "16-tenglong-building",
+      "source": "assets/hero/16-腾龙楼.png",
+      "source_size": [
+        2040,
+        1408
+      ],
+      "source_ratio": 1.4489,
+      "output": "assets/hero-balanced/16-tenglong-building.jpg",
+      "output_size": [
+        1920,
+        1200
+      ],
+      "bytes": 853414,
+      "sha256": "947bec9cb59e1c11a41cb5e44108ac34066361c00bdec459fd3ca778b20eba0c",
+      "foreground_size": [
+        1646,
+        1136
+      ],
+      "foreground_upscaled": false,
+      "foreground_cropped": false,
+      "source_sha256": "18b8301527b998d2f0befaecc0e2eac6c861bb33ac47a1c4fcc602c33a07e0a3",
+      "output_sha256": "947bec9cb59e1c11a41cb5e44108ac34066361c00bdec459fd3ca778b20eba0c"
+    },
+    {
+      "id": "17",
+      "name": "经纬楼",
+      "slug": "17-jingwei-building",
+      "source": "assets/hero/17-经纬楼.png",
+      "source_size": [
+        2400,
+        1520
+      ],
+      "source_ratio": 1.5789,
+      "output": "assets/hero-balanced/17-jingwei-building.jpg",
+      "output_size": [
+        1920,
+        1200
+      ],
+      "bytes": 1025563,
+      "sha256": "6aff03280c2c696ee50fb2ca4b58c960b872a59b47ef8244cef3c4fcf385268b",
+      "foreground_size": [
+        1794,
+        1136
+      ],
+      "foreground_upscaled": false,
+      "foreground_cropped": false,
+      "source_sha256": "bc528c7a22a26d45109d238ebcafc5ba2c330bbf26604212a3885efb06dc5f1e",
+      "output_sha256": "6aff03280c2c696ee50fb2ca4b58c960b872a59b47ef8244cef3c4fcf385268b"
+    },
+    {
+      "id": "18",
+      "name": "景德楼",
+      "slug": "18-jingde-building",
+      "source": "assets/hero/18-景德楼.png",
+      "source_size": [
+        3600,
+        2400
+      ],
+      "source_ratio": 1.5,
+      "output": "assets/hero-balanced/18-jingde-building.jpg",
+      "output_size": [
+        1920,
+        1200
+      ],
+      "bytes": 1053595,
+      "sha256": "3f17fb331209c40deba7bcbbb71dddb7de52ee713d089ea078c7e2a3da8e0d6b",
+      "foreground_size": [
+        1704,
+        1136
+      ],
+      "foreground_upscaled": false,
+      "foreground_cropped": false,
+      "source_sha256": "ea5ac9c0307f6ffd279dc8e94413e16b14695228214adbb7ba5a7abb73328b40",
+      "output_sha256": "3f17fb331209c40deba7bcbbb71dddb7de52ee713d089ea078c7e2a3da8e0d6b"
+    },
+    {
+      "id": "19",
+      "name": "江湾体育馆",
+      "slug": "19-jiangwan-gymnasium",
+      "source": "assets/hero/19-江湾体育馆.png",
+      "source_size": [
+        2048,
+        1383
+      ],
+      "source_ratio": 1.4808,
+      "output": "assets/hero-balanced/19-jiangwan-gymnasium.jpg",
+      "output_size": [
+        1920,
+        1200
+      ],
+      "bytes": 580250,
+      "sha256": "4397257bc885510aa1b4c24c4d5f84be2504c71fde87f4249a14e72a3bebf9a9",
+      "foreground_size": [
+        1682,
+        1136
+      ],
+      "foreground_upscaled": false,
+      "foreground_cropped": false,
+      "source_sha256": "4bbc0745843b0b18df0bd063f7d775b08218b3829400ab69f3cf1fc06ca8ce60",
+      "output_sha256": "4397257bc885510aa1b4c24c4d5f84be2504c71fde87f4249a14e72a3bebf9a9"
+    },
+    {
+      "id": "20",
+      "name": "天工楼教学主组",
+      "slug": "20-tiangong-teaching-complex",
+      "source": "previews/20-tiangong-teaching-complex/01.jpg",
+      "source_size": [
+        1800,
+        1109
+      ],
+      "source_ratio": 1.6231,
+      "output": "assets/hero-balanced/20-tiangong-teaching-complex.jpg",
+      "output_size": [
+        1920,
+        1200
+      ],
+      "bytes": 780542,
+      "sha256": "78a8c4e7117a378fd4bc8016670026408b1e423caeebf7600e8f5260d01f2687",
+      "foreground_size": [
+        1800,
+        1109
+      ],
+      "foreground_upscaled": false,
+      "foreground_cropped": false,
+      "source_sha256": "adf48d7572a076b099849b4d3d5297a8dc7311c480272be716091f48f43eda0d",
+      "output_sha256": "78a8c4e7117a378fd4bc8016670026408b1e423caeebf7600e8f5260d01f2687"
+    },
+    {
+      "id": "21",
+      "name": "里仁楼",
+      "slug": "21-liren-building",
+      "source": "previews/21-liren-building/01.jpg",
+      "source_size": [
+        1800,
+        1200
+      ],
+      "source_ratio": 1.5,
+      "output": "assets/hero-balanced/21-liren-building.jpg",
+      "output_size": [
+        1920,
+        1200
+      ],
+      "bytes": 611076,
+      "sha256": "cbde74366352d795d57d5ebc37b07928a7da89d38de507e7ced5817becbc67c3",
+      "foreground_size": [
+        1704,
+        1136
+      ],
+      "foreground_upscaled": false,
+      "foreground_cropped": false,
+      "source_sha256": "12b635d4babb6c77af869cd41a1999e9a77360af97b074b1ab82d061e5ebd60a",
+      "output_sha256": "cbde74366352d795d57d5ebc37b07928a7da89d38de507e7ced5817becbc67c3"
+    },
+    {
+      "id": "22",
+      "name": "集熙楼",
+      "slug": "22-jixi-building",
+      "source": "previews/22-jixi-building/01.jpg",
+      "source_size": [
+        1800,
+        1191
+      ],
+      "source_ratio": 1.5113,
+      "output": "assets/hero-balanced/22-jixi-building.jpg",
+      "output_size": [
+        1920,
+        1200
+      ],
+      "bytes": 902900,
+      "sha256": "48436e8d38dc47d34940bc465721dfa56d912d4304d8da47d88bfe298b6a9762",
+      "foreground_size": [
+        1717,
+        1136
+      ],
+      "foreground_upscaled": false,
+      "foreground_cropped": false,
+      "source_sha256": "a415dcb4ff5945c65e9213750d913e204c2dcb1cce931b7e35b60de5104c747a",
+      "output_sha256": "48436e8d38dc47d34940bc465721dfa56d912d4304d8da47d88bfe298b6a9762"
+    },
+    {
+      "id": "23",
+      "name": "生命科学学院三号楼",
+      "slug": "23-life-sciences-building-3",
+      "source": "previews/23-life-sciences-building-3/01.jpg",
+      "source_size": [
+        1800,
+        1350
+      ],
+      "source_ratio": 1.3333,
+      "output": "assets/hero-balanced/23-life-sciences-building-3.jpg",
+      "output_size": [
+        1920,
+        1200
+      ],
+      "bytes": 602628,
+      "sha256": "a8a59f7b1fd3f28674c4553a9c5a6e848c08cc688fc323fa669df115b71baace",
+      "foreground_size": [
+        1515,
+        1136
+      ],
+      "foreground_upscaled": false,
+      "foreground_cropped": false,
+      "source_sha256": "461d67117d4243db64bfe42c269b7406681bf2f8ff929700822a74d540f78715",
+      "output_sha256": "a8a59f7b1fd3f28674c4553a9c5a6e848c08cc688fc323fa669df115b71baace"
+    },
+    {
+      "id": "24",
+      "name": "生命科学学院一号楼",
+      "slug": "24-life-sciences-building-1",
+      "source": "previews/24-life-sciences-building-1/01.jpg",
+      "source_size": [
+        1800,
+        1074
+      ],
+      "source_ratio": 1.676,
+      "output": "assets/hero-balanced/24-life-sciences-building-1.jpg",
+      "output_size": [
+        1920,
+        1200
+      ],
+      "bytes": 1132074,
+      "sha256": "33d01fa140d70992fc1f48eaef4784c91f7b1380904db063fdef06c099aad268",
+      "foreground_size": [
+        1800,
+        1074
+      ],
+      "foreground_upscaled": false,
+      "foreground_cropped": false,
+      "source_sha256": "5789dd9dbf778ce2f2371cd308911041dcd0a87e6ea7d946395e2ecd62af6fd1",
+      "output_sha256": "33d01fa140d70992fc1f48eaef4784c91f7b1380904db063fdef06c099aad268"
+    },
+    {
+      "id": "25",
+      "name": "淡水鱼类遗传育种中心科研楼",
+      "slug": "25-freshwater-fish-breeding-research-building",
+      "source": "previews/25-freshwater-fish-breeding-research-building/01.jpg",
+      "source_size": [
+        1800,
+        1350
+      ],
+      "source_ratio": 1.3333,
+      "output": "assets/hero-balanced/25-freshwater-fish-breeding-research-building.jpg",
+      "output_size": [
+        1920,
+        1200
+      ],
+      "bytes": 570028,
+      "sha256": "a6bf729c5c8ce9233579e4d3d33ba6e08ef52d4956686e985a66c8cc685e2816",
+      "foreground_size": [
+        1515,
+        1136
+      ],
+      "foreground_upscaled": false,
+      "foreground_cropped": false,
+      "source_sha256": "2b0fd81cf434a42c7f818b159eaaf224369b595ee7f20a9bbe7a45a5aaef8dc7",
+      "output_sha256": "a6bf729c5c8ce9233579e4d3d33ba6e08ef52d4956686e985a66c8cc685e2816"
+    },
+    {
+      "id": "26",
+      "name": "校办公楼",
+      "slug": "26-administration-building",
+      "source": "previews/26-administration-building/01.jpg",
+      "source_size": [
+        1800,
+        1013
+      ],
+      "source_ratio": 1.7769,
+      "output": "assets/hero-balanced/26-administration-building.jpg",
+      "output_size": [
+        1920,
+        1200
+      ],
+      "bytes": 760220,
+      "sha256": "f337dfeea559bfa09103f57b9c765fd6e33c8a076941470dc4684fd1cdb30d37",
+      "foreground_size": [
+        1800,
+        1013
+      ],
+      "foreground_upscaled": false,
+      "foreground_cropped": false,
+      "source_sha256": "6aca64c64cabee76a90edf41f9eaad54b93b1454a8b822574509398ce39d9109",
+      "output_sha256": "f337dfeea559bfa09103f57b9c765fd6e33c8a076941470dc4684fd1cdb30d37"
+    },
+    {
+      "id": "27",
+      "name": "励德楼",
+      "slug": "27-lide-building",
+      "source": "previews/27-lide-building/01.jpg",
+      "source_size": [
+        1800,
+        1013
+      ],
+      "source_ratio": 1.7769,
+      "output": "assets/hero-balanced/27-lide-building.jpg",
+      "output_size": [
+        1920,
+        1200
+      ],
+      "bytes": 496024,
+      "sha256": "7dc1410ce817507fc6faafd8d5c60f7932511f714ec6e85c8b92f8b893d52069",
+      "foreground_size": [
+        1800,
+        1013
+      ],
+      "foreground_upscaled": false,
+      "foreground_cropped": false,
+      "source_sha256": "bfa842b31b60875d59d37a38843c3ab715500d7f4b6d90ef3a1cdfd9b7bba545",
+      "output_sha256": "7dc1410ce817507fc6faafd8d5c60f7932511f714ec6e85c8b92f8b893d52069"
+    },
+    {
+      "id": "28",
+      "name": "第二办公楼",
+      "slug": "28-second-administration-building",
+      "source": "assets/hero/28-第二办公楼.png",
+      "source_size": [
+        3200,
+        2132
+      ],
+      "source_ratio": 1.5009,
+      "output": "assets/hero-balanced/28-second-administration-building.jpg",
+      "output_size": [
+        1920,
+        1200
+      ],
+      "bytes": 992230,
+      "sha256": "0ae01c9b2e3a6f7df82feff81c8791b358d507505c0418e0aa3c418c457068fa",
+      "foreground_size": [
+        1705,
+        1136
+      ],
+      "foreground_upscaled": false,
+      "foreground_cropped": false,
+      "source_sha256": "5986d1620c32d4ffe45ce11a33d81a331e5413075b6d10b6605dbe5f74a4c880",
+      "output_sha256": "0ae01c9b2e3a6f7df82feff81c8791b358d507505c0418e0aa3c418c457068fa"
+    },
+    {
+      "id": "29",
+      "name": "兰桂苑",
+      "slug": "29-languyuan",
+      "source": "assets/hero/29-兰桂苑.png",
+      "source_size": [
+        2700,
+        3375
+      ],
+      "source_ratio": 0.8,
+      "output": "assets/hero-balanced/29-languyuan.jpg",
+      "output_size": [
+        1920,
+        1200
+      ],
+      "bytes": 443260,
+      "sha256": "0b1f02bd45740b224cc0d7da922fb6a25d855a0f628850782780d1754be4bdc3",
+      "foreground_size": [
+        909,
+        1136
+      ],
+      "foreground_upscaled": false,
+      "foreground_cropped": false,
+      "source_sha256": "09368d2dc25a4f80854fadd074766a144ee0e0ecf8c77115298af891fda3e25c",
+      "output_sha256": "0b1f02bd45740b224cc0d7da922fb6a25d855a0f628850782780d1754be4bdc3"
+    },
+    {
+      "id": "30",
+      "name": "木兰楼",
+      "slug": "30-mulan-building",
+      "source": "assets/hero/30-mulan-building.jpg",
+      "source_size": [
+        1600,
+        900
+      ],
+      "source_ratio": 1.7778,
+      "output": "assets/hero-balanced/30-mulan-building.jpg",
+      "output_size": [
+        1920,
+        1200
+      ],
+      "bytes": 443775,
+      "sha256": "b3f0715a114ff7902ec1f763c0442020de5868301542f3b18c99980688f1e764",
+      "foreground_size": [
+        1600,
+        900
+      ],
+      "foreground_upscaled": false,
+      "foreground_cropped": false,
+      "source_sha256": "89f2801c871fafb59d237ea60c189c5f7e40a3fe5685e0df0f84ed850db81664",
+      "output_sha256": "b3f0715a114ff7902ec1f763c0442020de5868301542f3b18c99980688f1e764"
+    },
+    {
+      "id": "31",
+      "name": "佳园食堂",
+      "slug": "31-jiayuan-canteen",
+      "source": "assets/hero/31-jiayuan-canteen.jpg",
+      "source_size": [
+        1600,
+        900
+      ],
+      "source_ratio": 1.7778,
+      "output": "assets/hero-balanced/31-jiayuan-canteen.jpg",
+      "output_size": [
+        1920,
+        1200
+      ],
+      "bytes": 367228,
+      "sha256": "4d822764fff41f664d7dfcad1f17e480d5647fc7d7f41b36111fe931f1ebef63",
+      "foreground_size": [
+        1600,
+        900
+      ],
+      "foreground_upscaled": false,
+      "foreground_cropped": false,
+      "source_sha256": "c98d3379a384ffd93d20feb4be515d5788bd3c290c9f39f29a4ec0cd0077e888",
+      "output_sha256": "4d822764fff41f664d7dfcad1f17e480d5647fc7d7f41b36111fe931f1ebef63"
+    },
+    {
+      "id": "32",
+      "name": "生命科学学院四号楼",
+      "slug": "32-life-sciences-building-4",
+      "source": "assets/hero/32-life-sciences-building-4.jpg",
+      "source_size": [
+        1600,
+        900
+      ],
+      "source_ratio": 1.7778,
+      "output": "assets/hero-balanced/32-life-sciences-building-4.jpg",
+      "output_size": [
+        1920,
+        1200
+      ],
+      "bytes": 401257,
+      "sha256": "9e65821ab7ed9835752c04dc5094a30d055d241fb09455bfdb971254c2e806c7",
+      "foreground_size": [
+        1600,
+        900
+      ],
+      "foreground_upscaled": false,
+      "foreground_cropped": false,
+      "source_sha256": "53df5ac7b9add044addb9425dddfef39eadf37ad10f1e41dfce8a6bc7afb57b6",
+      "output_sha256": "9e65821ab7ed9835752c04dc5094a30d055d241fb09455bfdb971254c2e806c7"
+    },
+    {
+      "id": "33",
+      "name": "研究生三舍",
+      "slug": "33-graduate-dormitory-3",
+      "source": "assets/hero/33-graduate-dormitory-3.jpg",
+      "source_size": [
+        1600,
+        900
+      ],
+      "source_ratio": 1.7778,
+      "output": "assets/hero-balanced/33-graduate-dormitory-3.jpg",
+      "output_size": [
+        1920,
+        1200
+      ],
+      "bytes": 342312,
+      "sha256": "c8ebf4b62d0965362b0ca4b18b9eed2b5106be7d1b48507725b4c2189dbd2e0c",
+      "foreground_size": [
+        1600,
+        900
+      ],
+      "foreground_upscaled": false,
+      "foreground_cropped": false,
+      "source_sha256": "b5a567807762d68df7c853b89544324df1fe51663dfb5723210c1bf5c32bd522",
+      "output_sha256": "c8ebf4b62d0965362b0ca4b18b9eed2b5106be7d1b48507725b4c2189dbd2e0c"
+    }
+  ],
+  "background_crop_is_decorative_only": true,
+  "foreground_rule": "contain; preserve full source frame; preserve aspect ratio; never upscale"
+}
