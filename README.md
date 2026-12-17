@@ -208,7 +208,7 @@ A human-facing collection of detailed campus architecture models.
 
 ~~~text
 .
-├── assets/                   # 仓库封面
+├── assets/                   # 仓库封面与首页主视角
 ├── buildings/                # 30 个独立 Blender 工程
 ├── previews/                 # 全部精选渲染预览（按建筑分目录）
 ├── 模型与资料/              # 离线 HTML、GLB、依据说明等补充资料
