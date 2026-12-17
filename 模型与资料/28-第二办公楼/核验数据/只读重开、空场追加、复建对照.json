@@ -1,0 +1,25 @@
+{
+  "project": "438ffb2b8dfe9e7a197190d86cad30787003629f446cc6353d4b5da139f4c86b",
+  "zip": "963d93aef7b6896b5c16964d6f83ffd5306c88e546141a5e6411160dff9c8bfd",
+  "entries": {
+    "base.py": "4715e92aed0d08f6cb8f0d128642faab887ea033399a54b3fd9308caacd9e4af",
+    "finishes.py": "e7ce60ed46ff3eaa6a501b121bb4cdd977447d5807f2c2ee0834733cc67406f8",
+    "facade.py": "7d0b9a0d48f68b87bd28f0e6a6ff7a74d1de8304480dc0195f78a869dd8f5e03",
+    "porch.py": "ff5905ab60700509531ec02bbc43ff71731f3fc39950ba4a9ae6c9d83dcc59ea",
+    "roof.py": "bf108942c502d46ea840d7344a7769e7304a57400dbc6736fc8b84fdd46e5c1b",
+    "garden.py": "d7c208aa2bc76e680122ad0d0f01b3b02a7c0127dd0698cbca4cb92bc1f4d6b6",
+    "shots.py": "b98f75148f4286768b42bac1a7867542b2bb2247602967897019a443a9e99c75",
+    "build.py": "bd693291243f4d9311880c9213a29311b81ff9318f5c59381f053fc0eb1dfb06",
+    "render.py": "83c749dd8909107bd765a734b3f4c869dad0b146c3556879890d0d69ab09ae9d",
+    "audit.py": "cf2f2dc4063d2942f75de279b667461f2ff3bb593756f9097f473fa77d24c16e",
+    "fit28.json": "420787b43b09bc0baa8c717461ae390922877113b0dde3c3b41559d98f6087b5",
+    "复建读我.md": "ef5d2f323236776edcc311c6fe1c07e73db6d4d112abacb16baa2d3f008f5475"
+  },
+  "valid": true,
+  "exact_component_geometry_eval_material_hashes": true,
+  "exact_current_and_history_view_layers": true,
+  "source_original_moved_before_reopen": true,
+  "weak_import_reference_only": 324,
+  "linked_files_on_isolated": 0,
+  "max_chain_error": 3.814697265625e-06
+}

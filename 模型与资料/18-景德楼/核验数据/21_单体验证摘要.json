@@ -1,0 +1,215 @@
+{
+ "version": "18 / #16 · 景德楼，单体外观与影像核验版",
+ "engine": "5.2.2 LTS",
+ "source_sha256": "02683fb23584693cde8b05c801d7a07c16881011704622f55208020bc2606b88",
+ "file_size_bytes": 30976493,
+ "scope": "本栋可追溯的外观工程与空场初装；非实地全尺寸验收、整体拼装、雪景、成片、实景漫游或网页发布。主档路径见19。",
+ "ready_to_merge": false,
+ "world_elevation_m": null,
+ "asset": "16｜湖南师大 · 景德楼（独立外壳）",
+ "root": "16｜校园锚 · 仅平移",
+ "component": {
+  "fingerprint": "aba6bdb56840dc121313af836c9dc5cefae47b365e7eceb965242659ba800d7a",
+  "objects": 405,
+  "unique_meshes": 382,
+  "materials": 129,
+  "geometry": "2de976108aa6c1058e71b1823fc60642d1f5dc707aafe60d7e6150e59da07b74",
+  "material_hash": "bf992a41a25be834eb4f9a3df0c17dda4b0f6fcbd20cc0f147c89a83bf258e74",
+  "placement": "c46e3ba1a44437e0d60076a2355978a855284a4b7ec6a28e0b4dbe7fbcb8701f"
+ },
+ "draw_instances": {
+  "EMPTY": 11,
+  "MESH": 394
+ },
+ "raw": {
+  "vertices": 1087066,
+  "edges": 1946605,
+  "faces": 963137,
+  "triangles": 1966936,
+  "nan": 0,
+  "tinyfaces": 0,
+  "tinytri": 0,
+  "zero_faces": 0,
+  "zero_tri": 0,
+  "bad_material": 0,
+  "loose_edges": 0,
+  "bad_junction": 0,
+  "winding": 0,
+  "open_edge": 0,
+  "leaf_edge": 0,
+  "isolated": 0,
+  "collapsed_edges": 0
+ },
+ "evaluated": {
+  "vertices": 1118170,
+  "edges": 2008813,
+  "faces": 994241,
+  "triangles": 2029144,
+  "nan": 0,
+  "tinyfaces": 0,
+  "tinytri": 0,
+  "zero_faces": 0,
+  "zero_tri": 0,
+  "bad_material": 0,
+  "loose_edges": 0,
+  "bad_junction": 0,
+  "winding": 0,
+  "open_edge": 0,
+  "leaf_edge": 0,
+  "isolated": 0,
+  "collapsed_edges": 0
+ },
+ "evidence_objects": {
+  "A": 78,
+  "B": 189,
+  "C": 127
+ },
+ "geometry_counts": {
+  "hoodTiles": 472,
+  "sash": 59,
+  "variant": 306,
+  "towerPosts": 15,
+  "curvedShade": 22,
+  "fieldTiles": 29165,
+  "ridgeTiles": 893
+ },
+ "geometry_qa": "单个网格检查不等于整栋布尔封闭，也非室内与碰撞测试。细部数值指建模取样，不作现场清点。",
+ "rebuild_samples": 418,
+ "equal_mesh_arrays": true,
+ "equivalent_rebuild": true,
+ "assembly_pass": true,
+ "rays_origin": 445,
+ "rays_reopen": 445,
+ "portal_each": 48,
+ "roof_rays": 84673,
+ "scenes": 48,
+ "initial_scene": "27  三翼 · 东南素底",
+ "visibility_sets": [
+  {
+   "excluded": [],
+   "triangles": 2029144,
+   "mesh_objects": 394,
+   "scenes": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    39,
+    43,
+    44,
+    46,
+    47,
+    48
+   ]
+  },
+  {
+   "excluded": [
+    "07"
+   ],
+   "triangles": 2013684,
+   "mesh_objects": 393,
+   "scenes": [
+    4,
+    40
+   ]
+  },
+  {
+   "excluded": [
+    "50",
+    "51",
+    "52",
+    "53",
+    "54",
+    "55",
+    "56"
+   ],
+   "triangles": 1946792,
+   "mesh_objects": 345,
+   "scenes": [
+    37,
+    45
+   ]
+  },
+  {
+   "excluded": [
+    "45",
+    "46",
+    "47",
+    "48"
+   ],
+   "triangles": 390028,
+   "mesh_objects": 319,
+   "scenes": [
+    38
+   ]
+  },
+  {
+   "excluded": [
+    "08"
+   ],
+   "triangles": 2028784,
+   "mesh_objects": 393,
+   "scenes": [
+    41,
+    42
+   ]
+  }
+ ],
+ "sample_count_first_hit": 242034,
+ "sample_count_building_only": 163652,
+ "minimum_whole_camera_margin": 0.044406,
+ "full_res_count": 48,
+ "all_preview_count": 48,
+ "unique_images": 48,
+ "all_optix": true,
+ "device": "NVIDIA GeForce RTX 3060",
+ "total_pixels": 196209692,
+ "total_render_seconds": 1487.624,
+ "max_dimensions_by_pixels": [
+  3600,
+  2400
+ ],
+ "stats_note": "GPU 数值为 nvidia-smi 全卡采样峰值，不仅是本任务。渲染秒数为每帧写出耗时加总，不含建模、审图与验收。",
+ "peak_card_MiB": 1261,
+ "max_C": 54,
+ "max_whole_card_util_pct": 100,
+ "checks": "全部 48 个正式输出按 ID 核 SHA、尺寸、PNG 完整性和亮度，JPEG 逐张解码；均同一来源 .blend。复建结果及图片差异见 15、20、24。底图与角度限制见 06、09、11、18、19、29。",
+ "unconfirmed": [
+  "树下首层、背面窗数、总层数",
+  "地形、门轴、台阶级数与共同高程",
+  "南塔视差和塔后退距、弧面栏高与开间",
+  "屋面与各翼内部是否贯通、室内和游戏碰撞",
+  "地理最终定位、整体校园拼接及公开发布"
+ ]
+}

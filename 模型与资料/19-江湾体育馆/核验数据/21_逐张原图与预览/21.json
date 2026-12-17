@@ -1,0 +1,188 @@
+{
+ "id": 21,
+ "name": "21  西北折台 · 塔影",
+ "active_devices": [
+  [
+   "Cycles CPU 8 threads",
+   "CPU"
+  ]
+ ],
+ "source": "19_湖南师范大学_江湾体育馆.blend",
+ "source_sha": "33e337cc4a85ca86c029b2a23889c7a265f230b8ff2b2adf2aac0cb71c08c940",
+ "device": "CPU",
+ "blender": "5.2.2 LTS",
+ "preset": "site",
+ "wh": [
+  2560,
+  1696
+ ],
+ "nominal": [
+  2560,
+  1696
+ ],
+ "percent": 100,
+ "adaptive": true,
+ "threshold": 0.013000000268220901,
+ "samples": 22,
+ "min_samples": 7,
+ "seconds": 173.1,
+ "peak_MiB": -1,
+ "peak_pct": -1,
+ "peak_C": -1,
+ "png": "21  西北折台 · 塔影.png",
+ "sha": "28beea82cf2693f1fe02b2b53e665bd6358bf562a9d8fcdf446c78cb2d4bdd19",
+ "direct_sha": "6d1a354a400a52d6f90f37732bc5a491e7fae8b89bd263f5d447e53c13cc7c45",
+ "removed_text_keys": [
+  "File"
+ ],
+ "crc_original_verified": true,
+ "original_idat_preserved": true,
+ "original_idat_sha": "1f02c2bfa7ee1f815bec852c83d0d04817a78b23cebb174a49966d542fc92ceb",
+ "rgb_sha": "0db99c693f103527f6df383b15c6dfb8804793cf7990e3cd972ec191c311a970",
+ "small_wh": [
+  1600,
+  1060
+ ],
+ "small_sha": "e9bd1a33567648f5cd673bea9263385d0f677b63cf37723681461ee38e41612c",
+ "sample_rgb_std": 57.944,
+ "near_black_max2_px": 422,
+ "near_white_min253_px": 0,
+ "near_black_max3_big_regions": [
+  {
+   "pixels": 10,
+   "xyxy": [
+    132,
+    34,
+    139,
+    36
+   ]
+  },
+  {
+   "pixels": 15,
+   "xyxy": [
+    114,
+    35,
+    129,
+    36
+   ]
+  },
+  {
+   "pixels": 30,
+   "xyxy": [
+    76,
+    36,
+    103,
+    38
+   ]
+  },
+  {
+   "pixels": 14,
+   "xyxy": [
+    56,
+    38,
+    70,
+    39
+   ]
+  },
+  {
+   "pixels": 13,
+   "xyxy": [
+    491,
+    166,
+    499,
+    168
+   ]
+  },
+  {
+   "pixels": 11,
+   "xyxy": [
+    210,
+    905,
+    215,
+    909
+   ]
+  },
+  {
+   "pixels": 11,
+   "xyxy": [
+    141,
+    915,
+    146,
+    918
+   ]
+  },
+  {
+   "pixels": 22,
+   "xyxy": [
+    41,
+    924,
+    51,
+    929
+   ]
+  },
+  {
+   "pixels": 17,
+   "xyxy": [
+    14,
+    962,
+    19,
+    968
+   ]
+  },
+  {
+   "pixels": 19,
+   "xyxy": [
+    0,
+    1020,
+    3,
+    1027
+   ]
+  },
+  {
+   "pixels": 29,
+   "xyxy": [
+    174,
+    1055,
+    180,
+    1063
+   ]
+  },
+  {
+   "pixels": 14,
+   "xyxy": [
+    170,
+    1402,
+    173,
+    1409
+   ]
+  },
+  {
+   "pixels": 26,
+   "xyxy": [
+    154,
+    1406,
+    161,
+    1413
+   ]
+  },
+  {
+   "pixels": 17,
+   "xyxy": [
+    183,
+    1408,
+    190,
+    1413
+   ]
+  },
+  {
+   "pixels": 12,
+   "xyxy": [
+    33,
+    1497,
+    40,
+    1500
+   ]
+  }
+ ],
+ "elbow_test": []
+}

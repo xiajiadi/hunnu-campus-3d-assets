@@ -1,0 +1,116 @@
+{
+  "readouts": [
+    {
+      "point": "长坡北檐可见中段",
+      "visual_xy_trial": [
+        -12.2,
+        -4.8
+      ],
+      "model_xy_trial": [
+        -12.2,
+        -5.05
+      ],
+      "difference_plan_m": 0.25
+    },
+    {
+      "point": "长坡屋脊亮折",
+      "visual_xy_trial": [
+        -19.2,
+        1.0
+      ],
+      "model_xy_trial": [
+        -19.2,
+        0.408
+      ],
+      "difference_plan_m": 0.592
+    },
+    {
+      "point": "西半交脊内侧角",
+      "visual_xy_trial": [
+        3.5,
+        7.08
+      ],
+      "model_xy_trial": [
+        3.22,
+        7.48
+      ],
+      "difference_plan_m": 0.488
+    },
+    {
+      "point": "近方块西进边",
+      "visual_xy_trial": [
+        15.65,
+        -4.72
+      ],
+      "model_xy_trial": [
+        16.41,
+        -5.34
+      ],
+      "difference_plan_m": 0.981
+    },
+    {
+      "point": "西端短段北檐",
+      "visual_xy_trial": [
+        25.88,
+        -5.02
+      ],
+      "model_xy_trial": [
+        25.88,
+        -5.093
+      ],
+      "difference_plan_m": 0.073
+    }
+  ],
+  "dates": [
+    [
+      "2018-06-17",
+      "4756",
+      "DigitalGlobe",
+      "长斜屋条与几个相连斜面；树蔽斜脊细节"
+    ],
+    [
+      "2021-11-24",
+      "4905",
+      "Maxar GE01",
+      "能辨西半突瓦与交脊，西端树遮更重"
+    ],
+    [
+      "2022-09-29",
+      "20337",
+      "Maxar WV02",
+      "一幅中长坡及西半亮暗分带，多个发布批次同日期"
+    ],
+    [
+      "2025-08-29",
+      "3692",
+      "Vantor",
+      "西半交脊、大长坡及短低段最清楚，屋顶色差可能跟时段和处理相关"
+    ]
+  ],
+  "reprojected": {
+    "centre": [
+      112.9397574,
+      28.1920418
+    ],
+    "yaw": 197.7,
+    "source_affine": [
+      -0.226254374069707,
+      -0.07220698144074868,
+      528.9555239924341,
+      0.07220698144074868,
+      -0.226254374069707,
+      466.2530789648984
+    ],
+    "scale_px_meter": 16,
+    "X0": -38,
+    "Y1": 19,
+    "comparison_dates": {
+      "4756": "2018-06-17",
+      "4905": "2021-11-24",
+      "20337": "2022-09-29",
+      "3692": "2025-08-29"
+    }
+  },
+  "layer_claims": "2025 image manual coordinate picks in enlarged display; not surveyed ground precision; pixels only compare roof outlines and image pose. 2018 and 2022 occlude west edges.",
+  "choice": "Older phase + modern roof have separate object sets; images do not become decals."
+}

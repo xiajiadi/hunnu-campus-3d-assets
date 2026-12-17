@@ -1,0 +1,233 @@
+{
+ "note": "Whole corner regions, no retouch. Counts at 8-bit maximum RGB channel value <= 2. Dark pixels are a diagnostic here, not a universal defect score.",
+ "totals": [
+  1485,
+  0
+ ],
+ "rows": [
+  {
+   "version": "R1",
+   "frame": 26,
+   "corner": 0,
+   "region": [
+    860,
+    1300,
+    390,
+    268
+   ],
+   "rgb_le2": 791,
+   "blendsha": "edd764e9b359713308bba9ed4bf6cefad4b3d21782ddebf6328f4673cac001bc",
+   "rgb_sha": "c9c912df4acea27c6eed3bc3c0977fd864cf8c994503c5ae2718181fefc4ce1d",
+   "device": "Cycles CPU 8",
+   "samples": 20
+  },
+  {
+   "version": "R1",
+   "frame": 25,
+   "corner": 1,
+   "region": [
+    852,
+    600,
+    109,
+    97
+   ],
+   "rgb_le2": 126,
+   "blendsha": "edd764e9b359713308bba9ed4bf6cefad4b3d21782ddebf6328f4673cac001bc",
+   "rgb_sha": "bf1deed37c739d696b54867e023aca8e4c62b8c4dd2d3d8d6475046e67b61c9a",
+   "device": "Cycles CPU 8",
+   "samples": 20
+  },
+  {
+   "version": "R1",
+   "frame": 25,
+   "corner": 2,
+   "region": [
+    1890,
+    195,
+    122,
+    131
+   ],
+   "rgb_le2": 128,
+   "blendsha": "edd764e9b359713308bba9ed4bf6cefad4b3d21782ddebf6328f4673cac001bc",
+   "rgb_sha": "558dfebd5e04f32d5377025806b3742cd3cd79c8f6a457385bc8d2a582cc01c4",
+   "device": "Cycles CPU 8",
+   "samples": 20
+  },
+  {
+   "version": "R1",
+   "frame": 25,
+   "corner": 3,
+   "region": [
+    846,
+    194,
+    105,
+    130
+   ],
+   "rgb_le2": 135,
+   "blendsha": "edd764e9b359713308bba9ed4bf6cefad4b3d21782ddebf6328f4673cac001bc",
+   "rgb_sha": "e377b0bc80f59b59f1374345bd19b7bd9bba3624ed962d51bd873b7c11a74fd8",
+   "device": "Cycles CPU 8",
+   "samples": 20
+  },
+  {
+   "version": "R1",
+   "frame": 25,
+   "corner": 4,
+   "region": [
+    478,
+    593,
+    129,
+    134
+   ],
+   "rgb_le2": 132,
+   "blendsha": "edd764e9b359713308bba9ed4bf6cefad4b3d21782ddebf6328f4673cac001bc",
+   "rgb_sha": "e5bd455879f284bf7725633f08925b6a33b9aa550e99219317d25ff0011fe487",
+   "device": "Cycles CPU 8",
+   "samples": 20
+  },
+  {
+   "version": "R1",
+   "frame": 25,
+   "corner": 5,
+   "region": [
+    1870,
+    2242,
+    162,
+    158
+   ],
+   "rgb_le2": 98,
+   "blendsha": "edd764e9b359713308bba9ed4bf6cefad4b3d21782ddebf6328f4673cac001bc",
+   "rgb_sha": "18c20f9b51528848099db2bf62a7cfebad4420bebbbaf08cdd7bb2440be7e08d",
+   "device": "Cycles CPU 8",
+   "samples": 20
+  },
+  {
+   "version": "R1",
+   "frame": 25,
+   "corner": 6,
+   "region": [
+    470,
+    2230,
+    154,
+    159
+   ],
+   "rgb_le2": 75,
+   "blendsha": "edd764e9b359713308bba9ed4bf6cefad4b3d21782ddebf6328f4673cac001bc",
+   "rgb_sha": "6ed7a0d5d79e729ee5f964b5347fa9bbfd8b1b05788278d14d4cf7bc0fa89728",
+   "device": "Cycles CPU 8",
+   "samples": 20
+  },
+  {
+   "version": "R2.1",
+   "frame": 26,
+   "corner": 0,
+   "region": [
+    860,
+    1300,
+    390,
+    268
+   ],
+   "rgb_le2": 0,
+   "blendsha": "33e337cc4a85ca86c029b2a23889c7a265f230b8ff2b2adf2aac0cb71c08c940",
+   "rgb_sha": "ed0aa487bb376cf6b04fe56594a48eb55bf9391a9ca08f19e57c354f1b55f77c",
+   "device": "Cycles CPU 8",
+   "samples": 20
+  },
+  {
+   "version": "R2.1",
+   "frame": 25,
+   "corner": 1,
+   "region": [
+    852,
+    600,
+    109,
+    97
+   ],
+   "rgb_le2": 0,
+   "blendsha": "33e337cc4a85ca86c029b2a23889c7a265f230b8ff2b2adf2aac0cb71c08c940",
+   "rgb_sha": "393a9d051f88c4b663bbad9fe90543ddabea0f0a202996d9040ee3d553a5ae79",
+   "device": "Cycles CPU 8",
+   "samples": 20
+  },
+  {
+   "version": "R2.1",
+   "frame": 25,
+   "corner": 2,
+   "region": [
+    1890,
+    195,
+    122,
+    131
+   ],
+   "rgb_le2": 0,
+   "blendsha": "33e337cc4a85ca86c029b2a23889c7a265f230b8ff2b2adf2aac0cb71c08c940",
+   "rgb_sha": "78d6fee94107dd50a0960abffcc987f1dc09f2425d29e1bc6c156ff125d252dd",
+   "device": "Cycles CPU 8",
+   "samples": 20
+  },
+  {
+   "version": "R2.1",
+   "frame": 25,
+   "corner": 3,
+   "region": [
+    846,
+    194,
+    105,
+    130
+   ],
+   "rgb_le2": 0,
+   "blendsha": "33e337cc4a85ca86c029b2a23889c7a265f230b8ff2b2adf2aac0cb71c08c940",
+   "rgb_sha": "98e8f43255056b7bb649ca82f682f2ddf00059d5830ed21c340d383376dd1047",
+   "device": "Cycles CPU 8",
+   "samples": 20
+  },
+  {
+   "version": "R2.1",
+   "frame": 25,
+   "corner": 4,
+   "region": [
+    478,
+    593,
+    129,
+    134
+   ],
+   "rgb_le2": 0,
+   "blendsha": "33e337cc4a85ca86c029b2a23889c7a265f230b8ff2b2adf2aac0cb71c08c940",
+   "rgb_sha": "4f37cce4b72e7c44f096423030074c75306311a44e1c9072c436d03803fbaed9",
+   "device": "Cycles CPU 8",
+   "samples": 20
+  },
+  {
+   "version": "R2.1",
+   "frame": 25,
+   "corner": 5,
+   "region": [
+    1870,
+    2242,
+    162,
+    158
+   ],
+   "rgb_le2": 0,
+   "blendsha": "33e337cc4a85ca86c029b2a23889c7a265f230b8ff2b2adf2aac0cb71c08c940",
+   "rgb_sha": "a7863e424855af5e96939818b5a5ad23cc9478071db76b5729a5a91705672f58",
+   "device": "Cycles CPU 8",
+   "samples": 20
+  },
+  {
+   "version": "R2.1",
+   "frame": 25,
+   "corner": 6,
+   "region": [
+    470,
+    2230,
+    154,
+    159
+   ],
+   "rgb_le2": 0,
+   "blendsha": "33e337cc4a85ca86c029b2a23889c7a265f230b8ff2b2adf2aac0cb71c08c940",
+   "rgb_sha": "e6bcacdad5b34b73d6f7cd5ab1e322ff85abdd7912cd53a257794d89994044be",
+   "device": "Cycles CPU 8",
+   "samples": 20
+  }
+ ]
+}

@@ -1,0 +1,736 @@
+{
+  "history_refs": [
+    [
+      "校方图录，含两种原件链接",
+      "https://news.hunnu.edu.cn/info/1088/1382.htm"
+    ],
+    [
+      "I174 同字节校方图",
+      "https://news.hunnu.edu.cn/_mediafile/www/2013/06/07/2rh0vcs959.jpg"
+    ],
+    [
+      "校方独立斜照原件",
+      "https://news.hunnu.edu.cn/_mediafile/www/2013/06/07/36du93o959.jpg"
+    ],
+    [
+      "校方培训中心具名图录",
+      "https://peixun.hunnu.edu.cn/zxgk/zxts.htm"
+    ],
+    [
+      "省文物局修缮方案批复",
+      "https://wwj.hunan.gov.cn/wwj/c100322/c100325/202202/t20220223_22488132.html"
+    ],
+    [
+      "校方 2023 纪实",
+      "https://hqc.hunnu.edu.cn/info/1144/3368.htm"
+    ],
+    [
+      "考点图第 3 页",
+      "https://yjsc.hunnu.edu.cn/__local/2/92/E7/9A0619FF38311CE3BF1CA497FDE_B46E0CD5_15D4CC.pdf#page=3"
+    ],
+    [
+      "省政协赫石坡记录",
+      "https://sjzx.hunanzx.gov.cn/hnzx/zxjg/wsxxwyh/wsxxwyhgzdt/201709/t20170906_4485217.html"
+    ],
+    [
+      "红网2019 路段走拍，不作立面证据",
+      "https://video.rednet.cn/content/2019/11/21/6252733.html"
+    ],
+    [
+      "OSM W390179242",
+      "https://www.openstreetmap.org/way/390179242"
+    ],
+    [
+      "Esri Wayback",
+      "https://livingatlas.arcgis.com/wayback/"
+    ]
+  ],
+  "versions": [
+    {
+      "I174": "9_04f3d9759a.jpg",
+      "sha256": "04f3d9759a6d908f9abfaf706a02d7b9547087a0aa07b1c6c3ba9590fc360e47",
+      "dimensions": [
+        500,
+        375
+      ],
+      "linked_duplicate_2013": "2rh0vcs959.jpg",
+      "EXIF_general_hint": "2006-10-31 19:00:47",
+      "scope": "西北朝向只为试配，树和左端截挡，广/窄梯各自可见"
+    },
+    {
+      "独立斜照": "36du93o959.jpg",
+      "sha256": "6d6953520cc566d2ad9d6ce6e44ccb95994cb341c670ba60187d47df83da3a29",
+      "dimensions": [
+        800,
+        533
+      ],
+      "published": "2013-06-07",
+      "exif_datetime_original_hint": "2008-12-04 13:04:15",
+      "focal_length": "16 mm with Sony DSLR-A700 / APS-C; near 24mm equivalent, model pose not pinned to EXIF",
+      "scope": "分辨四券和右转拱、围栏片、凸翼窄扇、挑檐背光与局部附物；不证 2026 现势"
+    }
+  ],
+  "aerial_acquisition_4": [
+    [
+      "2018-06-17",
+      "4756",
+      "DigitalGlobe",
+      "长斜屋条与几个相连斜面；树蔽斜脊细节"
+    ],
+    [
+      "2021-11-24",
+      "4905",
+      "Maxar GE01",
+      "能辨西半突瓦与交脊，西端树遮更重"
+    ],
+    [
+      "2022-09-29",
+      "20337",
+      "Maxar WV02",
+      "一幅中长坡及西半亮暗分带，多个发布批次同日期"
+    ],
+    [
+      "2025-08-29",
+      "3692",
+      "Vantor",
+      "西半交脊、大长坡及短低段最清楚，屋顶色差可能跟时段和处理相关"
+    ]
+  ],
+  "aerial_tiles": [
+    {
+      "layer": 4756,
+      "tile": [
+        426623,
+        219320
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/4756/19/219320/426623",
+      "sha256": "a7432084968e5d169ec6a553ab8bc28c7abb6fec46f351f4dee07063b3dd6e81"
+    },
+    {
+      "layer": 4756,
+      "tile": [
+        426623,
+        219321
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/4756/19/219321/426623",
+      "sha256": "ea337d7d456dacd9d997bd47950870b9a1530b41ec32cffcef1362ff64bd6618"
+    },
+    {
+      "layer": 4756,
+      "tile": [
+        426623,
+        219322
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/4756/19/219322/426623",
+      "sha256": "b0459807ecc53008230a5f0fd954ecf7888ab004613e9b0656716c4717390edc"
+    },
+    {
+      "layer": 4756,
+      "tile": [
+        426624,
+        219320
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/4756/19/219320/426624",
+      "sha256": "b4b9c6f93aab4da09832fd87ca840fec9018c94db270eb8644b7ddf5fa58d434"
+    },
+    {
+      "layer": 4756,
+      "tile": [
+        426624,
+        219321
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/4756/19/219321/426624",
+      "sha256": "2b05a3faae4215c8fdb332723ae92d5e91b9ee8236b259a7b7bc1ea8c0d85574"
+    },
+    {
+      "layer": 4756,
+      "tile": [
+        426624,
+        219322
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/4756/19/219322/426624",
+      "sha256": "0b1707ac5c8b4534e97f0c5176354184a8e6d204e363aad0feb99ae2626f440d"
+    },
+    {
+      "layer": 4756,
+      "tile": [
+        426625,
+        219320
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/4756/19/219320/426625",
+      "sha256": "62f53827fe082eed43f9effed91e65e0f42a3481a067b0a14b6632af6dcee11f"
+    },
+    {
+      "layer": 4756,
+      "tile": [
+        426625,
+        219321
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/4756/19/219321/426625",
+      "sha256": "74a5a3d36071508de0f1adebf58b2f44e4500a93489e496df5217308b4399997"
+    },
+    {
+      "layer": 4756,
+      "tile": [
+        426625,
+        219322
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/4756/19/219322/426625",
+      "sha256": "425a65c02e32ecfea803cb6e1022470793ae8b2b0ac8cadac0ccc2219b85f56f"
+    },
+    {
+      "layer": 4756,
+      "tile": [
+        426626,
+        219320
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/4756/19/219320/426626",
+      "sha256": "1a1a8c9576e59d0eae008d77f8238df6d1b989304bea51d34086160c5ea0296d"
+    },
+    {
+      "layer": 4756,
+      "tile": [
+        426626,
+        219321
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/4756/19/219321/426626",
+      "sha256": "3819e19126828c687faa8db614f0a903d5cb9c3785683d43292b3fafeae6f023"
+    },
+    {
+      "layer": 4756,
+      "tile": [
+        426626,
+        219322
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/4756/19/219322/426626",
+      "sha256": "3f64fbbe82752c017788b6b6a79f4bdda70d2bfc3ebd330dc69e22443489663b"
+    },
+    {
+      "layer": 4905,
+      "tile": [
+        426623,
+        219320
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/4905/19/219320/426623",
+      "sha256": "bb1a313196a8e5756f55a833e14cfe8d0f74f4c308bbd706cf20ae51ef803731"
+    },
+    {
+      "layer": 4905,
+      "tile": [
+        426623,
+        219321
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/4905/19/219321/426623",
+      "sha256": "6a7d9e0d2330b6cef4a412a2c3eb7baa6c6a97119125b37cae6afc49014e0c12"
+    },
+    {
+      "layer": 4905,
+      "tile": [
+        426623,
+        219322
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/4905/19/219322/426623",
+      "sha256": "22c27626053b857d1e220ca47c76c06727b6b1c6fca853e6eb34e3836bbf0aa2"
+    },
+    {
+      "layer": 4905,
+      "tile": [
+        426624,
+        219320
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/4905/19/219320/426624",
+      "sha256": "c87bc8470cb6fa0596d1ccb2fe245ac13927a191e1a1729f5f850d03753ed19a"
+    },
+    {
+      "layer": 4905,
+      "tile": [
+        426624,
+        219321
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/4905/19/219321/426624",
+      "sha256": "5f4f3d1f69732cf8701e9e7fd1db5e862c8da87591b252da35bd03d3e7b3c13f"
+    },
+    {
+      "layer": 4905,
+      "tile": [
+        426624,
+        219322
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/4905/19/219322/426624",
+      "sha256": "70d1611a4d76650ec36d1078ab330c9a1b5dde4e272b362df352d852a5a69072"
+    },
+    {
+      "layer": 4905,
+      "tile": [
+        426625,
+        219320
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/4905/19/219320/426625",
+      "sha256": "92d0e70d73b50e5f6ebf488591254162580f2ab53f835184dfcfbe7ff4e70551"
+    },
+    {
+      "layer": 4905,
+      "tile": [
+        426625,
+        219321
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/4905/19/219321/426625",
+      "sha256": "93363910746f96b406be12481f4ba0f11ec44631def643bbb337f20ea14273e6"
+    },
+    {
+      "layer": 4905,
+      "tile": [
+        426625,
+        219322
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/4905/19/219322/426625",
+      "sha256": "bcf0cec8719776e30c610a72f650767b529ae65bf360ce5380f33d33c1c44c55"
+    },
+    {
+      "layer": 4905,
+      "tile": [
+        426626,
+        219320
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/4905/19/219320/426626",
+      "sha256": "79fe42f414364b8e535fc97effe00bab3518d5be6aac1152a8cb8b04bb7d18ca"
+    },
+    {
+      "layer": 4905,
+      "tile": [
+        426626,
+        219321
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/4905/19/219321/426626",
+      "sha256": "1420b3c102b246a580d5133b62f1a14e653c697c612f72a5377c75c0c53fbeae"
+    },
+    {
+      "layer": 4905,
+      "tile": [
+        426626,
+        219322
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/4905/19/219322/426626",
+      "sha256": "202ae88689ec9d9e857a0664567417240ddc84c0d1c4d7739754579b7dfd3b1a"
+    },
+    {
+      "layer": 20337,
+      "tile": [
+        426623,
+        219320
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/20337/19/219320/426623",
+      "sha256": "457ab347cfc5b48d5a8f1a08a56ecd68882fe0b73a812e0f2f59f79e39ecbcb9"
+    },
+    {
+      "layer": 20337,
+      "tile": [
+        426623,
+        219321
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/20337/19/219321/426623",
+      "sha256": "a3990caa9597ae1cc0630bc36049729694b2bd2311ab22983a241f8e37e26349"
+    },
+    {
+      "layer": 20337,
+      "tile": [
+        426623,
+        219322
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/20337/19/219322/426623",
+      "sha256": "07d53c2a3048e63377324a9110b48d7de9e0e2a1545db521086fafb8c24ee6a8"
+    },
+    {
+      "layer": 20337,
+      "tile": [
+        426624,
+        219320
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/20337/19/219320/426624",
+      "sha256": "d27b384540011e2d32e1330126bcff696954a06d559d33459687118d14dc2979"
+    },
+    {
+      "layer": 20337,
+      "tile": [
+        426624,
+        219321
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/20337/19/219321/426624",
+      "sha256": "8b6a955a071fe25ada5e1d5cc680372779a959e6f21f027403e0ec40267f6e13"
+    },
+    {
+      "layer": 20337,
+      "tile": [
+        426624,
+        219322
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/20337/19/219322/426624",
+      "sha256": "8c9578de07a30f5a477d06dd4331b852475f6e36162ddb34b4ea4c2f3b93ef66"
+    },
+    {
+      "layer": 20337,
+      "tile": [
+        426625,
+        219320
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/20337/19/219320/426625",
+      "sha256": "991b174d2e5d487d05fa40991aa2933e7c70b105f0ae7c0c29de39e4af7c97a2"
+    },
+    {
+      "layer": 20337,
+      "tile": [
+        426625,
+        219321
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/20337/19/219321/426625",
+      "sha256": "61519fe35a72afe67fbdfdc9b4676903ed278b996a6e9f0594e602bb6a247a3b"
+    },
+    {
+      "layer": 20337,
+      "tile": [
+        426625,
+        219322
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/20337/19/219322/426625",
+      "sha256": "bc1012e5fc6f17d94f412b2991012d7c595b2b334496ee7fa00862d54a4aba99"
+    },
+    {
+      "layer": 20337,
+      "tile": [
+        426626,
+        219320
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/20337/19/219320/426626",
+      "sha256": "c7bbecee23e6776e6a93e59161de9cf817bd06c9a755dc4e16c76e15419a71cd"
+    },
+    {
+      "layer": 20337,
+      "tile": [
+        426626,
+        219321
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/20337/19/219321/426626",
+      "sha256": "96d0cfa7e824e820d6fafbf533ef2ba74430163c13761852d05b6208cdefe870"
+    },
+    {
+      "layer": 20337,
+      "tile": [
+        426626,
+        219322
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/20337/19/219322/426626",
+      "sha256": "98624a8a48d161427aca8bb9a83566708cb7e25cce2f63d8459e981d79ff3612"
+    },
+    {
+      "layer": 3692,
+      "tile": [
+        426623,
+        219320
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/3692/19/219320/426623",
+      "sha256": "52c42d38bffcfb02cc0f0e04be002e2d195de5000f05c13a4278886fa97fbedf"
+    },
+    {
+      "layer": 3692,
+      "tile": [
+        426623,
+        219321
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/3692/19/219321/426623",
+      "sha256": "7032d55873699d7a0eaacabce3d292931afa70792577e26eeba57caa8f1aace1"
+    },
+    {
+      "layer": 3692,
+      "tile": [
+        426623,
+        219322
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/3692/19/219322/426623",
+      "sha256": "78cf77e507874502897d62a4011e7701543370758ae8cc70e2c2b14ada4bea10"
+    },
+    {
+      "layer": 3692,
+      "tile": [
+        426624,
+        219320
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/3692/19/219320/426624",
+      "sha256": "e3e3d5e9b2212a68b98b8ba30c7153d2d451a27eb72534d9e8620dcb359641b2"
+    },
+    {
+      "layer": 3692,
+      "tile": [
+        426624,
+        219321
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/3692/19/219321/426624",
+      "sha256": "a1c1049c754576360d26923ebba86e354a19b6e1cc2bc46ad15da2df1e40722c"
+    },
+    {
+      "layer": 3692,
+      "tile": [
+        426624,
+        219322
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/3692/19/219322/426624",
+      "sha256": "e1b1946dc25a33403224b0937df26e84d8f59d64264cf515d23b3890bdcba844"
+    },
+    {
+      "layer": 3692,
+      "tile": [
+        426625,
+        219320
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/3692/19/219320/426625",
+      "sha256": "679381b7152ae700a8aacad0dcf4cac013a80d65f4baa6376469ef9016c3833a"
+    },
+    {
+      "layer": 3692,
+      "tile": [
+        426625,
+        219321
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/3692/19/219321/426625",
+      "sha256": "5eb6e81f446130a594483a1bd763dd1efa8893fe9c1960ed9864027c65d3094a"
+    },
+    {
+      "layer": 3692,
+      "tile": [
+        426625,
+        219322
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/3692/19/219322/426625",
+      "sha256": "d433e96aa93781c7ec05c72c0b621fd09be61a35b0c1a91c02da2c7ed8ca8051"
+    },
+    {
+      "layer": 3692,
+      "tile": [
+        426626,
+        219320
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/3692/19/219320/426626",
+      "sha256": "3b82a1ed7ae93c99a195cc71d132ce87c2ab78c38146f48b30a8cfffab03dcba"
+    },
+    {
+      "layer": 3692,
+      "tile": [
+        426626,
+        219321
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/3692/19/219321/426626",
+      "sha256": "fe2efcffc22e2b9cbdcbc0d09ff2557688a7bae20453b263ae66aaeef34f728d"
+    },
+    {
+      "layer": 3692,
+      "tile": [
+        426626,
+        219322
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/3692/19/219322/426626",
+      "sha256": "32ac4bbd3728759ed1e521596f4038db1608e3275626366a1d227710161015d6"
+    }
+  ],
+  "frame_413": {
+    "name": "V07/F00413.jpg",
+    "sha256": "386b13ed72741a15d0ed8ddfb543f14e4a8ff46d4e8a45883ee73a43609b089d",
+    "scope": "仅左下屋顶一小段候选，不是主体第二确实立面"
+  },
+  "cards": {
+    "05_第二办公楼_疗养院同址与历史立面.md": "4ab231e2cd5160541fc19a9c7326735b249f1505045be73ccd55a7cc08b75d8f",
+    "07_第二办公楼_修缮屋盖与台阶补证.md": "be75a67001cedf3e8f3ce3ab769ce4b20d23d37d1dd472fbeab0133d73492437"
+  },
+  "government_date": "方案批复 + 2023 工作记载，不等同于认证竣工。1958 图纸提及但未取到允许量外立面的资料。",
+  "osm_attribution": "© OpenStreetMap contributors, ODbL 1.0"
+}

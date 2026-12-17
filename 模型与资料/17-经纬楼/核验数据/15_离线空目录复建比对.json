@@ -1,0 +1,158 @@
+{
+  "说明": "正式源包解压至空目录，逐项比对源文件与复建后输出。Blender 的二进制文件容器哈希不要求相同。另附一次早期同构建脚本的多线程测试：仅边表存放顺序可能变化，逐面点边关系及重排无向边一致；正式复建连边表存放顺序也相同。",
+  "zip_sha256": "8922a5482aeb79928b69a37a9fe89adbd5b972b0155a57dbf991c1f1874a254b",
+  "zip_crc_ok": true,
+  "all_extracted_equal": true,
+  "entries": [
+    "build.py",
+    "verify.py",
+    "assembly.py",
+    "projection.py",
+    "siting.py",
+    "variant.py",
+    "meshcmp.py",
+    "render.py",
+    "roof.json",
+    "door.json",
+    "yard.json",
+    "location.json",
+    "sign.json",
+    "acunit.src",
+    "art.src",
+    "base.src",
+    "cloister.src",
+    "core.src",
+    "courtyard.src",
+    "daylight.src",
+    "detail.src",
+    "diffuse.src",
+    "drains.src",
+    "finish.src",
+    "finishbuild.src",
+    "glass.src",
+    "green.src",
+    "hood.src",
+    "layout.src",
+    "lights.src",
+    "materials.src",
+    "pickets.src",
+    "portal.src",
+    "roofs.src",
+    "season.src",
+    "shots.src",
+    "wings.src",
+    "00_离线复建.md",
+    "推导记录/roofsolve.py",
+    "推导记录/ground.py",
+    "推导记录/doorsolve.py",
+    "推导记录/letters.py",
+    "推导记录/loc.py",
+    "SHA256SUMS.txt"
+  ],
+  "blend_sha256": "f414d626ddb22a84140ca47ea7a7410f0fc87fc8465288a1cf8197c1123d89c2",
+  "rebuilt_sha256": "c1b4c8717b6120fbfd4df6a408b2c3026231ee3e698795a6bd8ef5afb3fa45a7",
+  "records": [
+    {
+      "delivered_check": "chk_summary",
+      "rebuilt_check": "check_summary",
+      "byte_identical": false,
+      "excluded_fields": [
+        "source",
+        "sha256"
+      ],
+      "same_data": true
+    },
+    {
+      "delivered_check": "chk_mesh",
+      "rebuilt_check": "check_mesh",
+      "byte_identical": true,
+      "excluded_fields": [],
+      "same_data": true
+    },
+    {
+      "delivered_check": "recv_probe",
+      "rebuilt_check": "receipt_probe",
+      "byte_identical": true,
+      "excluded_fields": [],
+      "same_data": true
+    },
+    {
+      "delivered_check": "recv_assembly",
+      "rebuilt_check": "receipt_assembly",
+      "byte_identical": false,
+      "excluded_fields": [
+        "source",
+        "input_sha256",
+        "elapsed_s"
+      ],
+      "same_data": true
+    },
+    {
+      "delivered_check": "truth_project",
+      "rebuilt_check": "photo_project",
+      "byte_identical": true,
+      "excluded_fields": [],
+      "same_data": true
+    },
+    {
+      "delivered_check": "truth_camera",
+      "rebuilt_check": "photo_camera",
+      "byte_identical": true,
+      "excluded_fields": [],
+      "same_data": true
+    },
+    {
+      "delivered_check": "geo_siting",
+      "rebuilt_check": "plan_siting",
+      "byte_identical": true,
+      "excluded_fields": [],
+      "same_data": true
+    },
+    {
+      "delivered_check": "geo_handoff",
+      "rebuilt_check": "plan_handoff",
+      "byte_identical": false,
+      "excluded_fields": [
+        "sha256"
+      ],
+      "same_data": true
+    },
+    {
+      "delivered_check": "17_湖南师范大学_经纬楼_info",
+      "rebuilt_check": "rebuilt_info",
+      "byte_identical": true,
+      "excluded_fields": [],
+      "same_data": true
+    }
+  ],
+  "derived_exact": {
+    "roof": "b281f88a12d234cc1cf64471e24fe4832168e173b4935ddd9fd4ada3e91410ac",
+    "door": "413fa4d6616b42ebe7f5ed5688270f396f089c80ad082369c3e21802f79a31f9",
+    "yard": "86fa14850587f703c91481295aa96d5e6a4000e4b4589248380c12348809f871",
+    "sign": "c2c6a06aec0b60d9e7d8c086d4b9b49baaab9d8171ad5c030388e8b7dda8d67d",
+    "location": "6cf0a8f4128b5aaaa4d761d856e57574a8524f09a8749d4a53a68afda8affdf4"
+  },
+  "full_mesh_comparison": {
+    "note": "逐网格分别核对顶点序和位置、原始边缓冲、规范无向边、逐面顶点和对应逐面边、面起点以及逐面材质 ID。只在浮点精度和数组内容完全一致时视为相同；edge_raw 对建边线程分桶顺序敏感。",
+    "mesh_count": 814,
+    "source1": "17_湖南师范大学_经纬楼.blend",
+    "source2": "rebuilt.blend",
+    "canonical1": "514220f246136af3d4ee4a3f800d10977b68c64701b84e3b1e5f1b6e75d92023",
+    "canonical2": "514220f246136af3d4ee4a3f800d10977b68c64701b84e3b1e5f1b6e75d92023",
+    "same_normalized": true,
+    "different_arrays": {},
+    "meshes_differ": {}
+  },
+  "extra_thread_order_test": {
+    "note": "逐网格分别核对顶点序和位置、原始边缓冲、规范无向边、逐面顶点和对应逐面边、面起点以及逐面材质 ID。只在浮点精度和数组内容完全一致时视为相同；edge_raw 对建边线程分桶顺序敏感。",
+    "mesh_count": 814,
+    "source1": "17_湖南师范大学_经纬楼.blend",
+    "source2": "rebuilt.blend",
+    "canonical1": "514220f246136af3d4ee4a3f800d10977b68c64701b84e3b1e5f1b6e75d92023",
+    "canonical2": "514220f246136af3d4ee4a3f800d10977b68c64701b84e3b1e5f1b6e75d92023",
+    "same_normalized": true,
+    "different_arrays": {
+      "edge_raw": 208
+    }
+  }
+}

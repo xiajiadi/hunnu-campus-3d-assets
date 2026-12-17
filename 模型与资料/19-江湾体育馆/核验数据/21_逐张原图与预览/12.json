@@ -1,0 +1,52 @@
+{
+ "id": 12,
+ "name": "12  西窗 · 内帘与压条",
+ "active_devices": [
+  [
+   "Cycles CPU 8 threads",
+   "CPU"
+  ]
+ ],
+ "source": "19_湖南师范大学_江湾体育馆.blend",
+ "source_sha": "33e337cc4a85ca86c029b2a23889c7a265f230b8ff2b2adf2aac0cb71c08c940",
+ "device": "CPU",
+ "blender": "5.2.2 LTS",
+ "preset": "site",
+ "wh": [
+  1920,
+  2240
+ ],
+ "nominal": [
+  1920,
+  2240
+ ],
+ "percent": 100,
+ "adaptive": true,
+ "threshold": 0.013000000268220901,
+ "samples": 20,
+ "min_samples": 6,
+ "seconds": 157.16,
+ "peak_MiB": -1,
+ "peak_pct": -1,
+ "peak_C": -1,
+ "png": "12  西窗 · 内帘与压条.png",
+ "sha": "9feca3e4f36831996789bacb09c3a80d627eb0b31abc41aa7e7dacc084156ae6",
+ "direct_sha": "33e0978cddb143e07421f1249bc6a73f3ffc7387ea5af068b6dab69ed611625d",
+ "removed_text_keys": [
+  "File"
+ ],
+ "crc_original_verified": true,
+ "original_idat_preserved": true,
+ "original_idat_sha": "543cfac3a5dc870d62619ae011f3f95f47cea67bc7247eb938092887147e11da",
+ "rgb_sha": "0f25cf509fbb19d07bbf94317f31274a6fd2c8e91f73ddd900fd5552451e1b65",
+ "small_wh": [
+  1371,
+  1600
+ ],
+ "small_sha": "f567586ae9103830bbc670b54309b38ea5da0dc877e5a946fafbd25c167d373c",
+ "sample_rgb_std": 73.213,
+ "near_black_max2_px": 8,
+ "near_white_min253_px": 0,
+ "near_black_max3_big_regions": [],
+ "elbow_test": []
+}

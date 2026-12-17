@@ -1,0 +1,71 @@
+{
+ "id": 35,
+ "name": "35  资产轴测 · 西北",
+ "active_devices": [
+  [
+   "Cycles CPU 8 threads",
+   "CPU"
+  ]
+ ],
+ "source": "19_湖南师范大学_江湾体育馆.blend",
+ "source_sha": "33e337cc4a85ca86c029b2a23889c7a265f230b8ff2b2adf2aac0cb71c08c940",
+ "device": "CPU",
+ "blender": "5.2.2 LTS",
+ "preset": "plain",
+ "wh": [
+  2688,
+  1700
+ ],
+ "nominal": [
+  2688,
+  1700
+ ],
+ "percent": 100,
+ "adaptive": true,
+ "threshold": 0.013000000268220901,
+ "samples": 22,
+ "min_samples": 7,
+ "seconds": 93.53,
+ "peak_MiB": -1,
+ "peak_pct": -1,
+ "peak_C": -1,
+ "png": "35  资产轴测 · 西北.png",
+ "sha": "64b2dac16963b67bdb9d23324601639af8fdda4da21f2fa52027f5601852372e",
+ "direct_sha": "dde1d3b277b03982ce35569ef2bce5416bfc0cacb663c89f85ea972649f099c3",
+ "removed_text_keys": [
+  "File"
+ ],
+ "crc_original_verified": true,
+ "original_idat_preserved": true,
+ "original_idat_sha": "c3a92af7809ae60dc2e9653dce0fa4a954a1d6e7265422125f51c29e79f08120",
+ "rgb_sha": "b637bfb06b537de63d345c486d7d39645e91a7ddfc1132aaed83d986521e4fd1",
+ "small_wh": [
+  1600,
+  1012
+ ],
+ "small_sha": "760240630d229ee6dd0f954158b9efb6a511e896a57270e90586571d451195fc",
+ "sample_rgb_std": 25.504,
+ "near_black_max2_px": 17,
+ "near_white_min253_px": 0,
+ "near_black_max3_big_regions": [
+  {
+   "pixels": 15,
+   "xyxy": [
+    1621,
+    1286,
+    1627,
+    1290
+   ]
+  },
+  {
+   "pixels": 19,
+   "xyxy": [
+    1611,
+    1289,
+    1616,
+    1294
+   ]
+  }
+ ],
+ "elbow_test": []
+}

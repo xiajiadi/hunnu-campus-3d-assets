@@ -1,0 +1,98 @@
+{
+  "mode": "open",
+  "app": "5.2.2 LTS",
+  "sha256": "438ffb2b8dfe9e7a197190d86cad30787003629f446cc6353d4b5da139f4c86b",
+  "strong_linked_ids": [],
+  "weak_provenance_count": 0,
+  "append_source_metadata_paths": [],
+  "file_dependencies": [],
+  "libraries": [],
+  "images": [],
+  "assembly_count": 194,
+  "all_objects": 513,
+  "markers": {},
+  "assembly_meshes": 190,
+  "assembly_materials": 117,
+  "evaluated_triangles": 1089832,
+  "zero_area_authored": {},
+  "units": "METRIC",
+  "hashes": {
+    "components": "965c1dada2bd0521b671edf2d3f251b033499a750631455800f1d344644b06e2",
+    "geometry": "06dbb6c94806e81e0ae4466f7018c428eba868a4056484fbd91a51ee1b870bc3",
+    "materials": "b27324bc0a506fa8626b8d2dd562dcc6c36e734a2aaeb09e2e91654512159ac5",
+    "evaluated": "1017b3f85c30ed0f03aaa566bedf72aad8a9b61ecb50c1fff596a03ce5f50186"
+  },
+  "world_info": {
+    "root": {
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "hide_render": false,
+      "visible_camera": true,
+      "visible_shadow": true,
+      "visible_diffuse": true,
+      "visible_glossy": true,
+      "visible_transmission": true
+    },
+    "bounds_min": [
+      -29.5395,
+      -13.14308,
+      -2.21829
+    ],
+    "bounds_max": [
+      29.677,
+      7.5895,
+      12.29366
+    ]
+  },
+  "view_layers": {
+    "历史外观｜两张旧照": {
+      "renders_by_default": true,
+      "exclusions": [
+        "C0｜东长坡顶｜四期轮廓",
+        "C1｜西半交脊块｜四期轮廓",
+        "C2｜西端短屋盖｜四期轮廓",
+        "C3｜交接封檐和屋面附着试件",
+        "D0｜待证现状围护体量",
+        "P3｜斜照的秋叶与挡沿样景"
+      ]
+    },
+    "近年屋盖｜不显示历史外墙": {
+      "renders_by_default": false,
+      "exclusions": [
+        "H0｜门廊框架与弧券｜历史",
+        "H1｜圆柱、石腰与层台｜历史",
+        "H2｜泉线后青砖与门套｜历史",
+        "H3｜露台墙与局部栏扇｜历史",
+        "H4｜右凸翼与退翼弧窗｜历史",
+        "H5｜上层高窗、两层挑檐｜历史",
+        "H6｜门前宽梯｜局部历史",
+        "H7｜窄梯与夹墙｜局部历史",
+        "H8｜中间草坪平台｜独立",
+        "H9｜斜照显见附件｜历史",
+        "P1｜近景石路与土坡",
+        "P2｜旧照的绿荫样景",
+        "P3｜斜照的秋叶与挡沿样景",
+        "P4｜远景暖绿借景"
+      ]
+    }
+  },
+  "full_hashes": {
+    "components": "4265c2906454becf765d5d3d6b40e8746e9da1e7898122132f05900186b8d76f",
+    "geometry": "802dbcbc73f84c1620c000782e4ae73d70598bdbf999b273259875ae6c6e9db4",
+    "materials": "992667a1f897e3945377f000c6cb17c4f940f317ce147ce62cf8f0fb4dedd97c",
+    "world": "9ec00894004087a653e4c4a92f88ae8d31980ef31812ee9b8d0b654ffea99a89"
+  }
+}

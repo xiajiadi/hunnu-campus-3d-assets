@@ -1,0 +1,203 @@
+{
+  "pdf_results": {
+    "02_兰桂苑校核图册.pdf": [
+      {
+        "words": 19,
+        "links": 0,
+        "images": 1
+      },
+      {
+        "words": 41,
+        "links": 0,
+        "images": 1
+      },
+      {
+        "words": 28,
+        "links": 0,
+        "images": 2
+      },
+      {
+        "words": 44,
+        "links": 0,
+        "images": 2
+      },
+      {
+        "words": 28,
+        "links": 0,
+        "images": 2
+      },
+      {
+        "words": 30,
+        "links": 0,
+        "images": 2
+      },
+      {
+        "words": 24,
+        "links": 0,
+        "images": 1
+      },
+      {
+        "words": 25,
+        "links": 0,
+        "images": 1
+      },
+      {
+        "words": 30,
+        "links": 0,
+        "images": 2
+      },
+      {
+        "words": 27,
+        "links": 0,
+        "images": 2
+      },
+      {
+        "words": 26,
+        "links": 0,
+        "images": 2
+      },
+      {
+        "words": 26,
+        "links": 0,
+        "images": 2
+      },
+      {
+        "words": 27,
+        "links": 0,
+        "images": 1
+      },
+      {
+        "words": 26,
+        "links": 0,
+        "images": 2
+      },
+      {
+        "words": 27,
+        "links": 0,
+        "images": 2
+      },
+      {
+        "words": 24,
+        "links": 0,
+        "images": 1
+      },
+      {
+        "words": 60,
+        "links": 6,
+        "images": 0
+      }
+    ],
+    "29_兰桂苑_校核图册.pdf": [
+      {
+        "words": 19,
+        "links": 0,
+        "images": 1
+      },
+      {
+        "words": 41,
+        "links": 0,
+        "images": 1
+      },
+      {
+        "words": 28,
+        "links": 0,
+        "images": 2
+      },
+      {
+        "words": 44,
+        "links": 0,
+        "images": 2
+      },
+      {
+        "words": 28,
+        "links": 0,
+        "images": 2
+      },
+      {
+        "words": 30,
+        "links": 0,
+        "images": 2
+      },
+      {
+        "words": 24,
+        "links": 0,
+        "images": 1
+      },
+      {
+        "words": 25,
+        "links": 0,
+        "images": 1
+      },
+      {
+        "words": 30,
+        "links": 0,
+        "images": 2
+      },
+      {
+        "words": 27,
+        "links": 0,
+        "images": 2
+      },
+      {
+        "words": 26,
+        "links": 0,
+        "images": 2
+      },
+      {
+        "words": 26,
+        "links": 0,
+        "images": 2
+      },
+      {
+        "words": 27,
+        "links": 0,
+        "images": 1
+      },
+      {
+        "words": 26,
+        "links": 0,
+        "images": 2
+      },
+      {
+        "words": 27,
+        "links": 0,
+        "images": 2
+      },
+      {
+        "words": 24,
+        "links": 0,
+        "images": 1
+      },
+      {
+        "words": 60,
+        "links": 6,
+        "images": 0
+      }
+    ]
+  },
+  "view": {
+    "sha256": "0f9fca3b418f33a773deefb9115d8f232938b167c03da7de4a4a0aa017beedd8",
+    "checks": {
+      "opening_title": true,
+      "opening_picture": true,
+      "24_view_nodes": true,
+      "default_no_silent_network": true,
+      "model_only": true,
+      "next_portal": true,
+      "public_portal_original_2160x3840": true,
+      "portal_crop_enabled": true,
+      "portal_full_enabled": true,
+      "auto_select_V05": true,
+      "V05_loaded_from_local": true,
+      "different_V07_id": true,
+      "V07_different_crop": true,
+      "ortho_source_explicit": true,
+      "restored_old_name_clip_reference": true,
+      "last_view_selected": true,
+      "wrap_next": true,
+      "wrap_previous": true,
+      "graceful_broken_local": true
+    },
+    "mode": "离线无权限变更、没上传照片，临时浏览器配置单独删除/移动。"
+  }
+}

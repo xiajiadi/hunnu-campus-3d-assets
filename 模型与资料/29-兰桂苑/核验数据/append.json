@@ -1,0 +1,71 @@
+{
+  "mode": "append",
+  "app": "5.2.2 LTS",
+  "pre_count": 0,
+  "strong_linked_ids": [],
+  "weak_provenance_count": 163,
+  "append_source_metadata_paths": [
+    "29_湖南师范大学_兰桂苑.blend"
+  ],
+  "file_dependencies": [],
+  "libraries": [
+    "29_湖南师范大学_兰桂苑.blend"
+  ],
+  "images": [],
+  "transient_import_handles": [
+    "29_湖南师范大学_兰桂苑.blend"
+  ],
+  "assembly_count": 78,
+  "all_objects": 78,
+  "markers": {},
+  "assembly_meshes": 76,
+  "assembly_materials": 73,
+  "evaluated_triangles": 382494,
+  "zero_area_authored": {},
+  "units": "METRIC",
+  "hashes": {
+    "components": "e502a162d301af412224f723b9fc17e47324cb86c514e6e2a9b019880e32b0d0",
+    "geometry": "0350df5a14dfb47e9dc33e24947cf7bcea6008bf9c8e680f4f92fb1cbfc6ebfb",
+    "materials": "f6b01794c5da0c730e3fc3699e4f01bfbc68781dba45758032e9f34154de065c",
+    "evaluated": "1b69771ec5f6288e7101cac4efaa69f814d9ad6ed84a303120fc389c990f9368"
+  },
+  "world_info": {
+    "root": {
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "hide_render": false,
+      "visible_camera": true,
+      "visible_shadow": true,
+      "visible_diffuse": true,
+      "visible_glossy": true,
+      "visible_transmission": true
+    },
+    "bounds_min": [
+      -31.297,
+      -26.12,
+      -0.078
+    ],
+    "bounds_max": [
+      24.29984,
+      25.12953,
+      16.68
+    ]
+  },
+  "temporary_pose_error_m": 3.814697265625e-06,
+  "hidden_collections_temporarily_evaluated": [],
+  "hidden_objectsTemporarily_evaluated": [],
+  "isolated_sha256": "a4a99a6ad4f48a40afc173c6fb8b21352c2adc0610a75d5429d652922b7df5c2"
+}

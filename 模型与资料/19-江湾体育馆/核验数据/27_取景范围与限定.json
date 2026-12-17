@@ -1,0 +1,1350 @@
+{
+ "source": "33e337cc4a85ca86c029b2a23889c7a265f230b8ff2b2adf2aac0cb71c08c940",
+ "remarks": "只给 16:9 整数像素参考框，不裁改任何原图。以左上为原点，单位为原图像素。把最长边 240 格的首击投影向外再扩两格，优先避开 22、23 组，次避开东竖带、北顶设备与内遮背。低于 1280×720、主体保留低于 56% 或非待核示意部分保留不足 66% 的候选不取。绿植遮挡、受光、弧顶和文字是否截断仍需人工构图。抽样漏取不等于该区域完全可信。非视频成片、路线或飞行指令。",
+ "items": [
+  {
+   "camera": 1,
+   "title": "01  西北转角 · I251",
+   "source_size": [
+    2048,
+    1383
+   ],
+   "grid": [
+    240,
+    162
+   ],
+   "occupied": 18968,
+   "reserved": 0,
+   "interpreted": 79,
+   "rect": {
+    "x": 496,
+    "y": 255,
+    "width": 1552,
+    "height": 873,
+    "pending_buffer": 0,
+    "assumed_buffer": 25,
+    "pending": 0,
+    "assumed": 25,
+    "body": 13133,
+    "retained_pct": 69.24,
+    "selected1": 13108
+   },
+   "action": "复看示意层"
+  },
+  {
+   "camera": 2,
+   "title": "02  南望广阶 · I253",
+   "source_size": [
+    2048,
+    1365
+   ],
+   "grid": [
+    240,
+    160
+   ],
+   "occupied": 10166,
+   "reserved": 281,
+   "interpreted": 134,
+   "rect": {
+    "x": 11,
+    "y": 36,
+    "width": 1856,
+    "height": 1044,
+    "pending_buffer": 0,
+    "assumed_buffer": 89,
+    "pending": 0,
+    "assumed": 89,
+    "body": 8079,
+    "retained_pct": 79.47,
+    "selected1": 7990
+   },
+   "action": "复看示意层"
+  },
+  {
+   "camera": 3,
+   "title": "03  白帆与馆名 · I255",
+   "source_size": [
+    2048,
+    1365
+   ],
+   "grid": [
+    240,
+    160
+   ],
+   "occupied": 21714,
+   "reserved": 1220,
+   "interpreted": 110,
+   "rect": {
+    "x": 248,
+    "y": 437,
+    "width": 1552,
+    "height": 873,
+    "pending_buffer": 0,
+    "assumed_buffer": 56,
+    "pending": 0,
+    "assumed": 24,
+    "body": 16418,
+    "retained_pct": 75.61,
+    "selected1": 16394
+   },
+   "action": "复看示意层"
+  },
+  {
+   "camera": 4,
+   "title": "04  北侧回望 · 五月斜航",
+   "source_size": [
+    3000,
+    1998
+   ],
+   "grid": [
+    240,
+    160
+   ],
+   "occupied": 8303,
+   "reserved": 285,
+   "interpreted": 622,
+   "rect": {
+    "x": 728,
+    "y": 80,
+    "width": 2272,
+    "height": 1278,
+    "pending_buffer": 111,
+    "assumed_buffer": 488,
+    "pending": 76,
+    "assumed": 470,
+    "body": 6890,
+    "retained_pct": 82.98,
+    "selected1": 6344
+   },
+   "action": "含待核层"
+  },
+  {
+   "camera": 5,
+   "title": "05  夕照 · 两弧相合",
+   "source_size": [
+    3000,
+    1875
+   ],
+   "grid": [
+    240,
+    150
+   ],
+   "occupied": 18185,
+   "reserved": 356,
+   "interpreted": 166,
+   "rect": {
+    "x": 36,
+    "y": 276,
+    "width": 2352,
+    "height": 1323,
+    "pending_buffer": 0,
+    "assumed_buffer": 85,
+    "pending": 0,
+    "assumed": 83,
+    "body": 13344,
+    "retained_pct": 73.38,
+    "selected1": 13261
+   },
+   "action": "复看示意层"
+  },
+  {
+   "camera": 6,
+   "title": "06  西门 · 山形展开",
+   "source_size": [
+    3200,
+    1728
+   ],
+   "grid": [
+    240,
+    130
+   ],
+   "occupied": 10320,
+   "reserved": 0,
+   "interpreted": 45,
+   "rect": {
+    "x": 0,
+    "y": 108,
+    "width": 2688,
+    "height": 1512,
+    "pending_buffer": 0,
+    "assumed_buffer": 23,
+    "pending": 0,
+    "assumed": 18,
+    "body": 9377,
+    "retained_pct": 90.86,
+    "selected1": 9359
+   },
+   "action": "复看示意层"
+  },
+  {
+   "camera": 7,
+   "title": "07  西入口 · 拾级",
+   "source_size": [
+    2560,
+    1760
+   ],
+   "grid": [
+    240,
+    165
+   ],
+   "occupied": 38435,
+   "reserved": 0,
+   "interpreted": 0,
+   "rect": {
+    "x": 0,
+    "y": 178,
+    "width": 2560,
+    "height": 1440,
+    "pending_buffer": 0,
+    "assumed_buffer": 0,
+    "pending": 0,
+    "assumed": 0,
+    "body": 32640,
+    "retained_pct": 84.92,
+    "selected1": 32640
+   },
+   "action": "可先复看"
+  },
+  {
+   "camera": 8,
+   "title": "08  弧下 · 回望南窗",
+   "source_size": [
+    2560,
+    1792
+   ],
+   "grid": [
+    240,
+    168
+   ],
+   "occupied": 32157,
+   "reserved": 3301,
+   "interpreted": 338,
+   "rect": {
+    "x": 26,
+    "y": 102,
+    "width": 2096,
+    "height": 1179,
+    "pending_buffer": 0,
+    "assumed_buffer": 23,
+    "pending": 0,
+    "assumed": 20,
+    "body": 19452,
+    "retained_pct": 60.49,
+    "selected1": 19432
+   },
+   "action": "复看示意层"
+  },
+  {
+   "camera": 9,
+   "title": "09  江湾体育馆 · 竖额",
+   "source_size": [
+    1800,
+    2620
+   ],
+   "grid": [
+    165,
+    240
+   ],
+   "occupied": 30355,
+   "reserved": 0,
+   "interpreted": 0,
+   "rect": null,
+   "action": "对照保留"
+  },
+  {
+   "camera": 10,
+   "title": "10  江湾 · 字缘与格栅",
+   "source_size": [
+    2304,
+    1728
+   ],
+   "grid": [
+    240,
+    180
+   ],
+   "occupied": 43200,
+   "reserved": 0,
+   "interpreted": 0,
+   "rect": {
+    "x": 0,
+    "y": 216,
+    "width": 2304,
+    "height": 1296,
+    "pending_buffer": 0,
+    "assumed_buffer": 0,
+    "pending": 0,
+    "assumed": 0,
+    "body": 32640,
+    "retained_pct": 75.56,
+    "selected1": 32640
+   },
+   "action": "可先复看"
+  },
+  {
+   "camera": 11,
+   "title": "11  折面 · 竖带影",
+   "source_size": [
+    2560,
+    1512
+   ],
+   "grid": [
+    240,
+    142
+   ],
+   "occupied": 25053,
+   "reserved": 0,
+   "interpreted": 2,
+   "rect": {
+    "x": 544,
+    "y": 189,
+    "width": 2016,
+    "height": 1134,
+    "pending_buffer": 0,
+    "assumed_buffer": 0,
+    "pending": 0,
+    "assumed": 0,
+    "body": 19393,
+    "retained_pct": 77.41,
+    "selected1": 19393
+   },
+   "action": "可先复看"
+  },
+  {
+   "camera": 12,
+   "title": "12  西窗 · 内帘与压条",
+   "source_size": [
+    1920,
+    2240
+   ],
+   "grid": [
+    206,
+    240
+   ],
+   "occupied": 49440,
+   "reserved": 0,
+   "interpreted": 0,
+   "rect": null,
+   "action": "对照保留"
+  },
+  {
+   "camera": 13,
+   "title": "13  白楣 · 门组",
+   "source_size": [
+    2560,
+    1472
+   ],
+   "grid": [
+    240,
+    138
+   ],
+   "occupied": 33120,
+   "reserved": 0,
+   "interpreted": 0,
+   "rect": {
+    "x": 0,
+    "y": 16,
+    "width": 2560,
+    "height": 1440,
+    "pending_buffer": 0,
+    "assumed_buffer": 0,
+    "pending": 0,
+    "assumed": 0,
+    "body": 32640,
+    "retained_pct": 98.55,
+    "selected1": 32640
+   },
+   "action": "可先复看"
+  },
+  {
+   "camera": 14,
+   "title": "14  西门 · 执手与横梁",
+   "source_size": [
+    2176,
+    1632
+   ],
+   "grid": [
+    240,
+    180
+   ],
+   "occupied": 43200,
+   "reserved": 0,
+   "interpreted": 0,
+   "rect": {
+    "x": 0,
+    "y": 204,
+    "width": 2176,
+    "height": 1224,
+    "pending_buffer": 0,
+    "assumed_buffer": 0,
+    "pending": 0,
+    "assumed": 0,
+    "body": 32640,
+    "retained_pct": 75.56,
+    "selected1": 32640
+   },
+   "action": "可先复看"
+  },
+  {
+   "camera": 15,
+   "title": "15  回阶 · 北坡",
+   "source_size": [
+    2560,
+    1664
+   ],
+   "grid": [
+    240,
+    156
+   ],
+   "occupied": 26042,
+   "reserved": 0,
+   "interpreted": 339,
+   "rect": {
+    "x": 0,
+    "y": 12,
+    "width": 2560,
+    "height": 1440,
+    "pending_buffer": 0,
+    "assumed_buffer": 339,
+    "pending": 0,
+    "assumed": 339,
+    "body": 25542,
+    "retained_pct": 98.08,
+    "selected1": 25203
+   },
+   "action": "复看示意层"
+  },
+  {
+   "camera": 16,
+   "title": "16  回阶 · 南坡",
+   "source_size": [
+    2560,
+    1664
+   ],
+   "grid": [
+    240,
+    156
+   ],
+   "occupied": 27623,
+   "reserved": 0,
+   "interpreted": 292,
+   "rect": {
+    "x": 0,
+    "y": 50,
+    "width": 2560,
+    "height": 1440,
+    "pending_buffer": 0,
+    "assumed_buffer": 240,
+    "pending": 0,
+    "assumed": 233,
+    "body": 25670,
+    "retained_pct": 92.93,
+    "selected1": 25437
+   },
+   "action": "复看示意层"
+  },
+  {
+   "camera": 17,
+   "title": "17  山形 · 架空折点",
+   "source_size": [
+    2304,
+    1536
+   ],
+   "grid": [
+    240,
+    160
+   ],
+   "occupied": 31226,
+   "reserved": 0,
+   "interpreted": 623,
+   "rect": {
+    "x": 0,
+    "y": 0,
+    "width": 1888,
+    "height": 1062,
+    "pending_buffer": 0,
+    "assumed_buffer": 406,
+    "pending": 0,
+    "assumed": 339,
+    "body": 21867,
+    "retained_pct": 70.03,
+    "selected1": 21528
+   },
+   "action": "复看示意层"
+  },
+  {
+   "camera": 18,
+   "title": "18  南阶内望 · 花带与架栏",
+   "source_size": [
+    2304,
+    1536
+   ],
+   "grid": [
+    240,
+    160
+   ],
+   "occupied": 34055,
+   "reserved": 0,
+   "interpreted": 39,
+   "rect": {
+    "x": 0,
+    "y": 201,
+    "width": 2016,
+    "height": 1134,
+    "pending_buffer": 0,
+    "assumed_buffer": 0,
+    "pending": 0,
+    "assumed": 0,
+    "body": 23823,
+    "retained_pct": 69.95,
+    "selected1": 23823
+   },
+   "action": "可先复看"
+  },
+  {
+   "camera": 19,
+   "title": "19  北侧 · 凹入蓝玻",
+   "source_size": [
+    3072,
+    1832
+   ],
+   "grid": [
+    240,
+    143
+   ],
+   "occupied": 30497,
+   "reserved": 0,
+   "interpreted": 128,
+   "rect": {
+    "x": 232,
+    "y": 20,
+    "width": 2608,
+    "height": 1467,
+    "pending_buffer": 0,
+    "assumed_buffer": 35,
+    "pending": 0,
+    "assumed": 35,
+    "body": 23664,
+    "retained_pct": 77.59,
+    "selected1": 23629
+   },
+   "action": "复看示意层"
+  },
+  {
+   "camera": 20,
+   "title": "20  球馆 · 转折门头",
+   "source_size": [
+    2136,
+    2420
+   ],
+   "grid": [
+    212,
+    240
+   ],
+   "occupied": 47608,
+   "reserved": 0,
+   "interpreted": 56,
+   "rect": null,
+   "action": "对照保留"
+  },
+  {
+   "camera": 21,
+   "title": "21  西北折台 · 塔影",
+   "source_size": [
+    2560,
+    1696
+   ],
+   "grid": [
+    240,
+    159
+   ],
+   "occupied": 31943,
+   "reserved": 541,
+   "interpreted": 1865,
+   "rect": {
+    "x": 320,
+    "y": 291,
+    "width": 2240,
+    "height": 1260,
+    "pending_buffer": 0,
+    "assumed_buffer": 73,
+    "pending": 0,
+    "assumed": 72,
+    "body": 22443,
+    "retained_pct": 70.26,
+    "selected1": 22371
+   },
+   "action": "复看示意层"
+  },
+  {
+   "camera": 22,
+   "title": "22  北面低段 · 遮区另核",
+   "source_size": [
+    2500,
+    1570
+   ],
+   "grid": [
+    240,
+    151
+   ],
+   "occupied": 12317,
+   "reserved": 2517,
+   "interpreted": 93,
+   "rect": {
+    "x": 612,
+    "y": 28,
+    "width": 1888,
+    "height": 1062,
+    "pending_buffer": 1946,
+    "assumed_buffer": 28,
+    "pending": 1703,
+    "assumed": 6,
+    "body": 9484,
+    "retained_pct": 77.0,
+    "selected1": 7775
+   },
+   "action": "含待核层"
+  },
+  {
+   "camera": 23,
+   "title": "23  东面反看 · 三带定位",
+   "source_size": [
+    2560,
+    1560
+   ],
+   "grid": [
+    240,
+    146
+   ],
+   "occupied": 25553,
+   "reserved": 14606,
+   "interpreted": 8593,
+   "rect": {
+    "x": 624,
+    "y": 0,
+    "width": 1936,
+    "height": 1089,
+    "pending_buffer": 5605,
+    "assumed_buffer": 8341,
+    "pending": 5201,
+    "assumed": 8253,
+    "body": 15009,
+    "retained_pct": 58.74,
+    "selected1": 1555
+   },
+   "action": "含待核层"
+  },
+  {
+   "camera": 24,
+   "title": "24  从江侧看 · 下段待证",
+   "source_size": [
+    2704,
+    1472
+   ],
+   "grid": [
+    240,
+    131
+   ],
+   "occupied": 9437,
+   "reserved": 7415,
+   "interpreted": 1421,
+   "rect": {
+    "x": 695,
+    "y": 182,
+    "width": 1968,
+    "height": 1107,
+    "pending_buffer": 6017,
+    "assumed_buffer": 1415,
+    "pending": 5939,
+    "assumed": 1415,
+    "body": 7906,
+    "retained_pct": 83.78,
+    "selected1": 552
+   },
+   "action": "含待核层"
+  },
+  {
+   "camera": 25,
+   "title": "25  总顶 · 七道明暗",
+   "source_size": [
+    2096,
+    2592
+   ],
+   "grid": [
+    194,
+    240
+   ],
+   "occupied": 27791,
+   "reserved": 709,
+   "interpreted": 2228,
+   "rect": {
+    "x": 0,
+    "y": 863,
+    "width": 2096,
+    "height": 1179,
+    "pending_buffer": 227,
+    "assumed_buffer": 336,
+    "pending": 219,
+    "assumed": 324,
+    "body": 17454,
+    "retained_pct": 62.8,
+    "selected1": 16911
+   },
+   "action": "含待核层"
+  },
+  {
+   "camera": 26,
+   "title": "26  北端 · 两区设备",
+   "source_size": [
+    2640,
+    1744
+   ],
+   "grid": [
+    240,
+    159
+   ],
+   "occupied": 24680,
+   "reserved": 498,
+   "interpreted": 4264,
+   "rect": {
+    "x": 640,
+    "y": 344,
+    "width": 2000,
+    "height": 1125,
+    "pending_buffer": 115,
+    "assumed_buffer": 4055,
+    "pending": 72,
+    "assumed": 4001,
+    "body": 18023,
+    "retained_pct": 73.03,
+    "selected1": 13950
+   },
+   "action": "含待核层"
+  },
+  {
+   "camera": 27,
+   "title": "27  压型顶 · 斜望明暗条带",
+   "source_size": [
+    2560,
+    1596
+   ],
+   "grid": [
+    240,
+    150
+   ],
+   "occupied": 24137,
+   "reserved": 95,
+   "interpreted": 1069,
+   "rect": {
+    "x": 173,
+    "y": 507,
+    "width": 1936,
+    "height": 1089,
+    "pending_buffer": 60,
+    "assumed_buffer": 814,
+    "pending": 56,
+    "assumed": 696,
+    "body": 18379,
+    "retained_pct": 76.14,
+    "selected1": 17627
+   },
+   "action": "含待核层"
+  },
+  {
+   "camera": 28,
+   "title": "28  脊线 · 断口与扣条",
+   "source_size": [
+    2400,
+    1550
+   ],
+   "grid": [
+    240,
+    155
+   ],
+   "occupied": 37200,
+   "reserved": 0,
+   "interpreted": 422,
+   "rect": {
+    "x": 0,
+    "y": 89,
+    "width": 2400,
+    "height": 1350,
+    "pending_buffer": 0,
+    "assumed_buffer": 0,
+    "pending": 0,
+    "assumed": 0,
+    "body": 32640,
+    "retained_pct": 87.74,
+    "selected1": 32640
+   },
+   "action": "复看示意层"
+  },
+  {
+   "camera": 29,
+   "title": "29  平台 · 机架拟态",
+   "source_size": [
+    2304,
+    1472
+   ],
+   "grid": [
+    240,
+    153
+   ],
+   "occupied": 36720,
+   "reserved": 0,
+   "interpreted": 29678,
+   "rect": {
+    "x": 0,
+    "y": 0,
+    "width": 2304,
+    "height": 1296,
+    "pending_buffer": 0,
+    "assumed_buffer": 26851,
+    "pending": 0,
+    "assumed": 26481,
+    "body": 32400,
+    "retained_pct": 88.24,
+    "selected1": 5919
+   },
+   "action": "对照保留"
+  },
+  {
+   "camera": 30,
+   "title": "30  南面 · 近段与暂留区",
+   "source_size": [
+    2688,
+    1408
+   ],
+   "grid": [
+    240,
+    126
+   ],
+   "occupied": 9836,
+   "reserved": 6000,
+   "interpreted": 252,
+   "rect": {
+    "x": 0,
+    "y": 173,
+    "width": 1888,
+    "height": 1062,
+    "pending_buffer": 4187,
+    "assumed_buffer": 232,
+    "pending": 4091,
+    "assumed": 230,
+    "body": 7845,
+    "retained_pct": 79.76,
+    "selected1": 3524
+   },
+   "action": "含待核层"
+  },
+  {
+   "camera": 31,
+   "title": "31  正投影 · 西墙",
+   "source_size": [
+    3120,
+    1072
+   ],
+   "grid": [
+    240,
+    82
+   ],
+   "occupied": 8406,
+   "reserved": 110,
+   "interpreted": 171,
+   "rect": {
+    "x": 928,
+    "y": 50,
+    "width": 1728,
+    "height": 972,
+    "pending_buffer": 0,
+    "assumed_buffer": 20,
+    "pending": 0,
+    "assumed": 15,
+    "body": 5402,
+    "retained_pct": 64.26,
+    "selected1": 5387
+   },
+   "action": "复看示意层"
+  },
+  {
+   "camera": 32,
+   "title": "32  正投影 · 南墙",
+   "source_size": [
+    3040,
+    1040
+   ],
+   "grid": [
+    240,
+    82
+   ],
+   "occupied": 8687,
+   "reserved": 5818,
+   "interpreted": 88,
+   "rect": {
+    "x": 622,
+    "y": 230,
+    "width": 1440,
+    "height": 810,
+    "pending_buffer": 2698,
+    "assumed_buffer": 0,
+    "pending": 2500,
+    "assumed": 0,
+    "body": 4886,
+    "retained_pct": 56.24,
+    "selected1": 2386
+   },
+   "action": "含待核层"
+  },
+  {
+   "camera": 33,
+   "title": "33  正投影 · 东墙",
+   "source_size": [
+    3328,
+    1112
+   ],
+   "grid": [
+    240,
+    80
+   ],
+   "occupied": 8422,
+   "reserved": 7418,
+   "interpreted": 931,
+   "rect": {
+    "x": 1209,
+    "y": 2,
+    "width": 1968,
+    "height": 1107,
+    "pending_buffer": 4828,
+    "assumed_buffer": 911,
+    "pending": 4748,
+    "assumed": 911,
+    "body": 5725,
+    "retained_pct": 67.98,
+    "selected1": 66
+   },
+   "action": "含待核层"
+  },
+  {
+   "camera": 34,
+   "title": "34  正投影 · 北墙",
+   "source_size": [
+    3040,
+    1040
+   ],
+   "grid": [
+    240,
+    82
+   ],
+   "occupied": 8687,
+   "reserved": 1395,
+   "interpreted": 94,
+   "rect": {
+    "x": 933,
+    "y": 2,
+    "width": 1840,
+    "height": 1035,
+    "pending_buffer": 718,
+    "assumed_buffer": 83,
+    "pending": 696,
+    "assumed": 82,
+    "body": 5592,
+    "retained_pct": 64.37,
+    "selected1": 4814
+   },
+   "action": "含待核层"
+  },
+  {
+   "camera": 35,
+   "title": "35  资产轴测 · 西北",
+   "source_size": [
+    2688,
+    1700
+   ],
+   "grid": [
+    240,
+    152
+   ],
+   "occupied": 13584,
+   "reserved": 433,
+   "interpreted": 991,
+   "rect": {
+    "x": 656,
+    "y": 62,
+    "width": 2032,
+    "height": 1143,
+    "pending_buffer": 103,
+    "assumed_buffer": 755,
+    "pending": 101,
+    "assumed": 728,
+    "body": 10024,
+    "retained_pct": 73.79,
+    "selected1": 9195
+   },
+   "action": "含待核层"
+  },
+  {
+   "camera": 36,
+   "title": "36  资产轴测 · 东南",
+   "source_size": [
+    2688,
+    1700
+   ],
+   "grid": [
+    240,
+    152
+   ],
+   "occupied": 11846,
+   "reserved": 4032,
+   "interpreted": 1284,
+   "rect": {
+    "x": 0,
+    "y": 31,
+    "width": 2032,
+    "height": 1143,
+    "pending_buffer": 2759,
+    "assumed_buffer": 817,
+    "pending": 2506,
+    "assumed": 791,
+    "body": 9584,
+    "retained_pct": 80.9,
+    "selected1": 6287
+   },
+   "action": "含待核层"
+  },
+  {
+   "camera": 37,
+   "title": "37  构造白模 · 转角",
+   "source_size": [
+    2560,
+    1644
+   ],
+   "grid": [
+    240,
+    154
+   ],
+   "occupied": 20222,
+   "reserved": 1717,
+   "interpreted": 206,
+   "rect": {
+    "x": 35,
+    "y": 278,
+    "width": 1936,
+    "height": 1089,
+    "pending_buffer": 0,
+    "assumed_buffer": 51,
+    "pending": 0,
+    "assumed": 46,
+    "body": 14963,
+    "retained_pct": 73.99,
+    "selected1": 14917
+   },
+   "action": "复看示意层"
+  },
+  {
+   "camera": 38,
+   "title": "38  构造白模 · 西北",
+   "source_size": [
+    2560,
+    1600
+   ],
+   "grid": [
+    240,
+    150
+   ],
+   "occupied": 12949,
+   "reserved": 328,
+   "interpreted": 977,
+   "rect": {
+    "x": 624,
+    "y": 511,
+    "width": 1936,
+    "height": 1089,
+    "pending_buffer": 59,
+    "assumed_buffer": 613,
+    "pending": 40,
+    "assumed": 555,
+    "body": 10020,
+    "retained_pct": 77.38,
+    "selected1": 9425
+   },
+   "action": "含待核层"
+  },
+  {
+   "camera": 39,
+   "title": "39  长镜 · 山形与远树",
+   "source_size": [
+    3168,
+    1782
+   ],
+   "grid": [
+    240,
+    135
+   ],
+   "occupied": 20732,
+   "reserved": 0,
+   "interpreted": 100,
+   "rect": {
+    "x": 0,
+    "y": 0,
+    "width": 2592,
+    "height": 1458,
+    "pending_buffer": 0,
+    "assumed_buffer": 81,
+    "pending": 0,
+    "assumed": 66,
+    "body": 18242,
+    "retained_pct": 87.99,
+    "selected1": 18176
+   },
+   "action": "复看示意层"
+  },
+  {
+   "camera": 40,
+   "title": "40  转角 · 斜阳低檐",
+   "source_size": [
+    2688,
+    1696
+   ],
+   "grid": [
+    240,
+    151
+   ],
+   "occupied": 26333,
+   "reserved": 1922,
+   "interpreted": 152,
+   "rect": {
+    "x": 352,
+    "y": 85,
+    "width": 2112,
+    "height": 1188,
+    "pending_buffer": 0,
+    "assumed_buffer": 0,
+    "pending": 0,
+    "assumed": 0,
+    "body": 16208,
+    "retained_pct": 61.55,
+    "selected1": 16208
+   },
+   "action": "可先复看"
+  },
+  {
+   "camera": 41,
+   "title": "41  暮色 · 西门平台",
+   "source_size": [
+    2560,
+    1600
+   ],
+   "grid": [
+    240,
+    150
+   ],
+   "occupied": 32625,
+   "reserved": 0,
+   "interpreted": 18,
+   "rect": {
+    "x": 13,
+    "y": 148,
+    "width": 2320,
+    "height": 1305,
+    "pending_buffer": 0,
+    "assumed_buffer": 0,
+    "pending": 0,
+    "assumed": 0,
+    "body": 26009,
+    "retained_pct": 79.72,
+    "selected1": 26009
+   },
+   "action": "可先复看"
+  },
+  {
+   "camera": 42,
+   "title": "42  鸟瞰 · 从西南向北",
+   "source_size": [
+    3072,
+    1856
+   ],
+   "grid": [
+    240,
+    145
+   ],
+   "occupied": 14044,
+   "reserved": 2583,
+   "interpreted": 563,
+   "rect": {
+    "x": 0,
+    "y": 0,
+    "width": 2320,
+    "height": 1305,
+    "pending_buffer": 1152,
+    "assumed_buffer": 508,
+    "pending": 1015,
+    "assumed": 505,
+    "body": 11150,
+    "retained_pct": 79.39,
+    "selected1": 9630
+   },
+   "action": "含待核层"
+  },
+  {
+   "camera": 43,
+   "title": "43  回廊 · 室外弧口",
+   "source_size": [
+    2136,
+    2400
+   ],
+   "grid": [
+    214,
+    240
+   ],
+   "occupied": 37669,
+   "reserved": 1990,
+   "interpreted": 149,
+   "rect": null,
+   "action": "对照保留"
+  },
+  {
+   "camera": 44,
+   "title": "44  单体 · 斜向总览",
+   "source_size": [
+    3200,
+    1780
+   ],
+   "grid": [
+    240,
+    134
+   ],
+   "occupied": 9176,
+   "reserved": 1610,
+   "interpreted": 326,
+   "rect": {
+    "x": 0,
+    "y": 220,
+    "width": 2384,
+    "height": 1341,
+    "pending_buffer": 798,
+    "assumed_buffer": 311,
+    "pending": 711,
+    "assumed": 309,
+    "body": 8189,
+    "retained_pct": 89.24,
+    "selected1": 7169
+   },
+   "action": "含待核层"
+  },
+  {
+   "camera": 45,
+   "title": "45  裸馆对照 · I251",
+   "source_size": [
+    2048,
+    1383
+   ],
+   "grid": [
+    240,
+    162
+   ],
+   "occupied": 18968,
+   "reserved": 0,
+   "interpreted": 79,
+   "rect": {
+    "x": 496,
+    "y": 255,
+    "width": 1552,
+    "height": 873,
+    "pending_buffer": 0,
+    "assumed_buffer": 25,
+    "pending": 0,
+    "assumed": 25,
+    "body": 13133,
+    "retained_pct": 69.24,
+    "selected1": 13108
+   },
+   "action": "复看示意层"
+  },
+  {
+   "camera": 46,
+   "title": "46  裸馆对照 · I253",
+   "source_size": [
+    2048,
+    1365
+   ],
+   "grid": [
+    240,
+    160
+   ],
+   "occupied": 10166,
+   "reserved": 281,
+   "interpreted": 134,
+   "rect": {
+    "x": 11,
+    "y": 36,
+    "width": 1856,
+    "height": 1044,
+    "pending_buffer": 0,
+    "assumed_buffer": 89,
+    "pending": 0,
+    "assumed": 89,
+    "body": 8079,
+    "retained_pct": 79.47,
+    "selected1": 7990
+   },
+   "action": "复看示意层"
+  },
+  {
+   "camera": 47,
+   "title": "47  裸馆对照 · I255",
+   "source_size": [
+    2048,
+    1365
+   ],
+   "grid": [
+    240,
+    160
+   ],
+   "occupied": 21714,
+   "reserved": 1220,
+   "interpreted": 110,
+   "rect": {
+    "x": 248,
+    "y": 437,
+    "width": 1552,
+    "height": 873,
+    "pending_buffer": 0,
+    "assumed_buffer": 56,
+    "pending": 0,
+    "assumed": 24,
+    "body": 16418,
+    "retained_pct": 75.61,
+    "selected1": 16394
+   },
+   "action": "复看示意层"
+  },
+  {
+   "camera": 48,
+   "title": "48  裸馆对照 · 北翼",
+   "source_size": [
+    3000,
+    1998
+   ],
+   "grid": [
+    240,
+    160
+   ],
+   "occupied": 8303,
+   "reserved": 285,
+   "interpreted": 622,
+   "rect": {
+    "x": 728,
+    "y": 80,
+    "width": 2272,
+    "height": 1278,
+    "pending_buffer": 111,
+    "assumed_buffer": 488,
+    "pending": 76,
+    "assumed": 470,
+    "body": 6890,
+    "retained_pct": 82.98,
+    "selected1": 6344
+   },
+   "action": "含待核层"
+  }
+ ]
+}

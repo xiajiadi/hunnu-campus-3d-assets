@@ -1,0 +1,53 @@
+{
+ "method": "用交付 ZIP 解至全新空目录，不引用原照、字体包或在线材料。执行 build、verify、projection、assembly、meshcmp 及独立 siting，8 线程。验收摘要排除文件路径、写档二进制哈希与首次载入临时库名；空场另存重开后均无外链。无视差异的字段仅限容器身份；模型与镜头实际逐项复核。没有把两份文件的字节 SHA 相等作为条件。",
+ "version": "5.2.2 LTS",
+ "zip_count": 45,
+ "zip_sha256": "3801d97ca021373852842131e2e0c618b2d3216223778b521374c8e9bcf97f15",
+ "source_sha256": "02683fb23584693cde8b05c801d7a07c16881011704622f55208020bc2606b88",
+ "rebuild_sha256": "26cc95beab2bfb683f394a6da8a7941971e178fc47a188fddec4001bd31b387e",
+ "byte_identical": false,
+ "pass_checks": {
+  "source_and_hash": true,
+  "rebuild_and_hash": true,
+  "geometry_materials_object_records": true,
+  "mesh_check_394": true,
+  "camera_layers_settings_48": true,
+  "photo_projection": true,
+  "all_418_meshes": true,
+  "raw_array_order": true,
+  "eave_roof_walls_445_and_gates_48": true,
+  "assembly": true,
+  "outline": true,
+  "handoff": true,
+  "overhead": true,
+  "neighbor": true,
+  "ridge30": true,
+  "clearances": true,
+  "points": true,
+  "margins": true,
+  "build_info": true,
+  "no_external_data": true,
+  "CRC": true,
+  "source_same_after_extraction": true,
+  "sha_manifest": true
+ },
+ "component": {
+  "fingerprint": "aba6bdb56840dc121313af836c9dc5cefae47b365e7eceb965242659ba800d7a",
+  "objects": 405,
+  "unique_meshes": 382,
+  "materials": 129,
+  "geometry": "2de976108aa6c1058e71b1823fc60642d1f5dc707aafe60d7e6150e59da07b74",
+  "material_hash": "bf992a41a25be834eb4f9a3df0c17dda4b0f6fcbd20cc0f147c89a83bf258e74",
+  "placement": "c46e3ba1a44437e0d60076a2355978a855284a4b7ec6a28e0b4dbe7fbcb8701f"
+ },
+ "full": {
+  "fingerprint": "1421f896476269d0333b51761b2033a5044c51ac5e92124eaa62a514ece2dfae",
+  "objects": 4810,
+  "unique_meshes": 418,
+  "materials": 202,
+  "geometry": "5a063cc59e8b9289907fd93d855d6c242759a05b0b44e2b14f4ba577865f002c",
+  "material_hash": "3345e2648507f2c97c599d187b42f78eb4b61e533bf8abae613b878a8e4e9898",
+  "placement": "55f40d997f77b3b3c9ebe11057fb01499d36837338270c07d954eac356229f69"
+ },
+ "all_passed": true
+}

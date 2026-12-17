@@ -1,0 +1,242 @@
+{
+ "id": 37,
+ "name": "37  构造白模 · 转角",
+ "active_devices": [
+  [
+   "Cycles CPU 8 threads",
+   "CPU"
+  ]
+ ],
+ "source": "19_湖南师范大学_江湾体育馆.blend",
+ "source_sha": "33e337cc4a85ca86c029b2a23889c7a265f230b8ff2b2adf2aac0cb71c08c940",
+ "device": "CPU",
+ "blender": "5.2.2 LTS",
+ "preset": "clay",
+ "wh": [
+  2560,
+  1644
+ ],
+ "nominal": [
+  2560,
+  1644
+ ],
+ "percent": 100,
+ "adaptive": true,
+ "threshold": 0.013000000268220901,
+ "samples": 18,
+ "min_samples": 6,
+ "seconds": 96.18,
+ "peak_MiB": -1,
+ "peak_pct": -1,
+ "peak_C": -1,
+ "png": "37  构造白模 · 转角.png",
+ "sha": "3a2260d4af0806466606dfea1ac9233a9475c2c65d275b9d1fbb6180bcc64478",
+ "direct_sha": "e7430b84d24680896f39a91912058eee1bdbffbc88efc53c51476749eef9a2df",
+ "removed_text_keys": [
+  "File"
+ ],
+ "crc_original_verified": true,
+ "original_idat_preserved": true,
+ "original_idat_sha": "df8e29696693e007c971f83473d7e3f335c10073e3409bd4f2b90df263e5dd22",
+ "rgb_sha": "ed2f9f473d53369db627ee53fecd25bdb5f80ef1e3e9421cc7cac91687efb906",
+ "small_wh": [
+  1600,
+  1028
+ ],
+ "small_sha": "aa363bc2496db0572576800216b2013c45bbc2e476a7dda3c09b99e90b5080f9",
+ "sample_rgb_std": 27.943,
+ "near_black_max2_px": 3217,
+ "near_white_min253_px": 0,
+ "near_black_max3_big_regions": [
+  {
+   "pixels": 19,
+   "xyxy": [
+    2453,
+    383,
+    2457,
+    389
+   ]
+  },
+  {
+   "pixels": 1807,
+   "xyxy": [
+    2434,
+    390,
+    2457,
+    810
+   ]
+  },
+  {
+   "pixels": 52,
+   "xyxy": [
+    2277,
+    1008,
+    2285,
+    1021
+   ]
+  },
+  {
+   "pixels": 291,
+   "xyxy": [
+    1508,
+    1054,
+    1513,
+    1122
+   ]
+  },
+  {
+   "pixels": 341,
+   "xyxy": [
+    2273,
+    1057,
+    2283,
+    1112
+   ]
+  },
+  {
+   "pixels": 571,
+   "xyxy": [
+    819,
+    1080,
+    862,
+    1103
+   ]
+  },
+  {
+   "pixels": 11,
+   "xyxy": [
+    540,
+    1221,
+    542,
+    1231
+   ]
+  },
+  {
+   "pixels": 40,
+   "xyxy": [
+    518,
+    1223,
+    522,
+    1236
+   ]
+  },
+  {
+   "pixels": 17,
+   "xyxy": [
+    512,
+    1225,
+    515,
+    1233
+   ]
+  },
+  {
+   "pixels": 44,
+   "xyxy": [
+    498,
+    1231,
+    502,
+    1246
+   ]
+  },
+  {
+   "pixels": 54,
+   "xyxy": [
+    491,
+    1234,
+    495,
+    1253
+   ]
+  },
+  {
+   "pixels": 36,
+   "xyxy": [
+    478,
+    1240,
+    481,
+    1253
+   ]
+  },
+  {
+   "pixels": 32,
+   "xyxy": [
+    470,
+    1243,
+    474,
+    1258
+   ]
+  },
+  {
+   "pixels": 28,
+   "xyxy": [
+    463,
+    1246,
+    467,
+    1256
+   ]
+  },
+  {
+   "pixels": 27,
+   "xyxy": [
+    456,
+    1249,
+    460,
+    1260
+   ]
+  },
+  {
+   "pixels": 22,
+   "xyxy": [
+    450,
+    1254,
+    454,
+    1262
+   ]
+  },
+  {
+   "pixels": 43,
+   "xyxy": [
+    443,
+    1255,
+    447,
+    1268
+   ]
+  },
+  {
+   "pixels": 23,
+   "xyxy": [
+    436,
+    1259,
+    440,
+    1265
+   ]
+  },
+  {
+   "pixels": 25,
+   "xyxy": [
+    429,
+    1262,
+    433,
+    1270
+   ]
+  },
+  {
+   "pixels": 22,
+   "xyxy": [
+    422,
+    1265,
+    426,
+    1272
+   ]
+  },
+  {
+   "pixels": 11,
+   "xyxy": [
+    415,
+    1268,
+    419,
+    1272
+   ]
+  }
+ ],
+ "elbow_test": []
+}

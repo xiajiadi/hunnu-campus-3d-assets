@@ -1,0 +1,40 @@
+{
+  "o": "6b6e38402505bee10c363e8c5838a61cd7cc1b4babf6a5cd0f4829a034af28ef",
+  "zip": "ea21d556658d6ce734aea815eb1b11225ebbc3f86c7dcbda9f35223e6659378b",
+  "entries": {
+    "base.py": "727ac39983286146415a298d0dda6e48e79c85eb3c33337e20f548225d2306bd",
+    "skin.py": "c13a247ace3a448899031b633fdc6535ca81f3426c778215866f849976e40b03",
+    "shell.py": "f2de2fffcf9676c65983862e4713dbad1c56893b26c0cd53a64c2ee8b6292411",
+    "top.py": "80c46d126aa758c34cb66a7627ec547f43be7bd63f85eab7717fcf09b55cf04a",
+    "portal.py": "f3074bbdb65f1aaceadf2c82ec705b5d6dbc98c69a5a3019e85f2e9dde899a9d",
+    "setting.py": "378d0abaacad6599a652881e570bb454c76dee85d0b9136f21ace0813d893742",
+    "shots.py": "33ba77b0e673271d73b838cb82085be1a5c5ed07fc28a74b8993959c75471829",
+    "build.py": "acc83fdeba26b8bd07a1a4df6d9a630c6743664599608eedc18320cc88c5d192",
+    "glyph29.json": "7a5b4a1c61b35431bfa632d554a8e61ce6f97fd57bc1697668002fa1593a2ad6",
+    "render.py": "3ebc87bddb180e09d29e19193956d49b7314c8a03f8f3002c1bf02861275ec8a",
+    "audit.py": "626a2c8ca514cc634e34633a68285da3c422d4e0517b6a6b8c5b57071da47d14",
+    "复建读我.md": "0789401ebd2a956e9193c6c50fe3b5abe53f34c526b47e88a3e2ae5038599338"
+  },
+  "fingerprints": {
+    "components": "e502a162d301af412224f723b9fc17e47324cb86c514e6e2a9b019880e32b0d0",
+    "geometry": "0350df5a14dfb47e9dc33e24947cf7bcea6008bf9c8e680f4f92fb1cbfc6ebfb",
+    "materials": "f6b01794c5da0c730e3fc3699e4f01bfbc68781dba45758032e9f34154de065c",
+    "evaluated": "1b69771ec5f6288e7101cac4efaa69f814d9ad6ed84a303120fc389c990f9368"
+  },
+  "presentation_fingerprint": {
+    "components": "1d397ca8ed2f9ab8a2633abcad694445c4fefaacd3110de60cd51b2fc3482b55",
+    "geometry": "55f1dbcc8ae0a70e80155647b82dd90f251ab0b48a3f7cbede3a5306fbbecbe9",
+    "materials": "8c76eebb9b32af978954633b211dbb02992c811447bbe388c1e994a1ca658f1d",
+    "world": "9ec00894004087a653e4c4a92f88ae8d31980ef31812ee9b8d0b654ffea99a89"
+  },
+  "cold_build_file_sha256": "2b1f4866e1477b4af9c6cf2bad0581262608ad5448d75e33deb4631e16247f20",
+  "body_file_hash_matches_meta": true,
+  "raw_and_eval_geometry_materials_and_object_fingerprints_identical": true,
+  "viewlayers_identical": true,
+  "open_no_runtime_links": true,
+  "append_isolated_copy_removed_from_source": true,
+  "weak_references_append_created_not_runtime": 163,
+  "blank_scene_before_append": 0,
+  "temporary_parent_matrix_error_m": 3.814697265625e-06,
+  "portico_moves_without_other_building_parts": true
+}

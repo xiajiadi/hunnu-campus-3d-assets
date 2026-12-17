@@ -1,0 +1,45 @@
+"""审读独立外壳的原网格，剥离物体变换；不修改工程。"""
+import bpy,json,hashlib,sys
+from mathutils import Vector
+from mathutils.bvhtree import BVHTree
+from pathlib import Path
+W=Path(__file__).parent
+D=Path(bpy.data.filepath)
+def get(name):return json.loads((W/(name+'.json')).read_text(encoding='utf8'))
+I=get(D.stem+'_info');G=get('yard')['parameters'];A=get('door')['controls']
+sha=hashlib.sha256(D.read_bytes()).hexdigest()
+ob=bpy.data.objects
+m=ob[I['draft']].matrix_world.inverted();u=ob[I['entrance']].matrix_world.inverted()
+def vertices(o,x):
+ T=x@o.matrix_world
+ return [T@v.co for v in o.data.vertices]
+def vec(q):return [round(float(x),8) for x in q]
+anchors=[];ax=[];fixtures=[]
+for s in I['surfaces']:
+ o=ob[s['deck']];V=vertices(o,m)
+ for j,q in enumerate(s['xyz']):
+  q=Vector(q);d,k=min(((v-q).length,k)for k,v in enumerate(V))
+  anchors.append(dict(id=s['id'],name=o.name,corner=j+1,vertex=k,planned=vec(q),measured=vec(V[k]),error_m=d,ok=d<.00003))
+for j in range(1,9):
+ o=ob['17·北翼 · 第%02d柱 (3 段)'%j];V=vertices(o,m);x=G['start']+j*G['bay'];y=G['face_y']
+ for f in range(3):
+  z=I['z']+I['H']*(f+.44);vs=[]
+  for a,b in (edge.vertices for edge in o.data.edges):
+   p,q=V[a],V[b]
+   if min(p.z,q.z)<=z<max(p.z,q.z):vs.append(p.lerp(q,(z-p.z)/(q.z-p.z)))
+  x0=min(p.x for p in vs);x1=max(p.x for p in vs);y0=min(p.y for p in vs);y1=max(p.y for p in vs)
+  ax.append(dict(type='柱列剖面',name=o.name,section=f+1,z=z,edges=len(vs),xmin=x0,xmax=x1,ymin=y0,ymax=y1,planned_center_x=x,measured_center_x=(x0+x1)*.5,error_m=abs(x-(x0+x1)*.5),planned_face_y=y,dy=y0-y))
+o=ob['03·罩底单灯 · 分级压环'];V=vertices(o,u);bounds=[[min(v[i]for v in V),max(v[i]for v in V)]for i in range(3)]
+lamp=dict(object=o.name,bbox=bounds,mid=[sum(b)*.5 for b in bounds],design=next(p['xyz']for p in A if p['label']=='light'));lamp['horizontal_residual_m']=(Vector(lamp['mid'][:2])-Vector(lamp['design'][:2])).length
+for o in [ob[n]for n in I['portal']if int(n[:2])<=8 and ob[n].type=='MESH']:
+ V=vertices(o,u);tree=BVHTree.FromPolygons(V,[list(f.vertices)for f in o.data.polygons])
+ for a in A:
+  q,n,k,d=tree.find_nearest(Vector(a['xyz']))
+  if a.get('d',1e3)>d:a.update(q=vec(q),target=o.name,polygon=k,d=d)
+for a in A:
+ fixtures.append(dict(label=a['label'],xyz=a['xyz'],nearest_raw=a['q'],residual_m=a['d'],mesh=a['target'],polygon=a['polygon'],image_px=a['xy'],photometric_use='拟合' if a['fit']else '复核'))
+report={'sha256':sha,'slope_points':anchors,'column_sections':ax,'lamp':lamp,'feature_proxies':fixtures,'note':'坡板顶点与柱轴用局部施工坐标；入口与灯具用门脸局部坐标。门脸控制点包括中线、构件内缘或遮挡处的几何代理，至最近表面的距离单列作诊断，不作为实测尺寸、精度或验收阈值。'}
+if (W/'meshanchors.json').exists():raise FileExistsError('meshanchors.json 已存在；请在新的复建目录运行。')
+(W/'meshanchors.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf8')
+print('deck',len(anchors),max(e['error_m']for e in anchors),'sections',len(ax),max(e['error_m']for e in ax),'face_y',min(e['dy']for e in ax),max(e['dy']for e in ax))
+print('Lamp',lamp,'features',[(a['label'],round(a['residual_m'],3))for a in fixtures])

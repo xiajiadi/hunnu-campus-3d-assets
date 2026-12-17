@@ -1,0 +1,56 @@
+{
+ "sha256": "33e337cc4a85ca86c029b2a23889c7a265f230b8ff2b2adf2aac0cb71c08c940",
+ "point_occurrences": 166,
+ "different_keys": 84,
+ "occurrence_histogram": {
+  "3": 24,
+  "2": 19,
+  "4": 5,
+  "1": 36
+ },
+ "shared": 48,
+ "triples": 29,
+ "pairs": 121,
+ "repeat_predictions": 90,
+ "skipped": 2,
+ "median_pair_max_width_percent": 0.20457,
+ "synthetic_max_pixel_residual": 6.821210263296962e-13,
+ "directions": [
+  {
+   "photos": "I251/I253",
+   "pairs": 22,
+   "median_pct": 0.1046833155664062,
+   "max_pct": 1.1565465807760855
+  },
+  {
+   "photos": "I251/N",
+   "pairs": 22,
+   "median_pct": 0.3539537140252125,
+   "max_pct": 1.6268921812721437
+  },
+  {
+   "photos": "I253/N",
+   "pairs": 12,
+   "median_pct": 0.1279786985049559,
+   "max_pct": 1.4961048478244532
+  },
+  {
+   "photos": "I251/I255",
+   "pairs": 25,
+   "median_pct": 0.15724508268573356,
+   "max_pct": 0.7542357560694379
+  },
+  {
+   "photos": "I253/I255",
+   "pairs": 27,
+   "median_pct": 0.15869710512652624,
+   "max_pct": 0.7967022587012262
+  },
+  {
+   "photos": "I255/N",
+   "pairs": 13,
+   "median_pct": 0.39706676405135144,
+   "max_pct": 1.9044988880253355
+  }
+ ]
+}

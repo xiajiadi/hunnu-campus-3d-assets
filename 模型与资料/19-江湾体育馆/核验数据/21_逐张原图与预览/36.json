@@ -1,0 +1,52 @@
+{
+ "id": 36,
+ "name": "36  资产轴测 · 东南",
+ "active_devices": [
+  [
+   "Cycles CPU 8 threads",
+   "CPU"
+  ]
+ ],
+ "source": "19_湖南师范大学_江湾体育馆.blend",
+ "source_sha": "33e337cc4a85ca86c029b2a23889c7a265f230b8ff2b2adf2aac0cb71c08c940",
+ "device": "CPU",
+ "blender": "5.2.2 LTS",
+ "preset": "plain",
+ "wh": [
+  2688,
+  1700
+ ],
+ "nominal": [
+  2688,
+  1700
+ ],
+ "percent": 100,
+ "adaptive": true,
+ "threshold": 0.013000000268220901,
+ "samples": 17,
+ "min_samples": 5,
+ "seconds": 78.98,
+ "peak_MiB": -1,
+ "peak_pct": -1,
+ "peak_C": -1,
+ "png": "36  资产轴测 · 东南.png",
+ "sha": "3553c86778eb003d658d7990bdf554c33e4a97e16a03049cbc0aaa726c9d7238",
+ "direct_sha": "76e911bfeea26ac5958bafe8ff7b293d74c0a11884a806144507468daf895210",
+ "removed_text_keys": [
+  "File"
+ ],
+ "crc_original_verified": true,
+ "original_idat_preserved": true,
+ "original_idat_sha": "68e831cbc6a85ac6664a28ffd4fb83b39137d0af7e39589d86b505eeb724613b",
+ "rgb_sha": "2f66565fca232a0b138aa7e05f970db738d497dbaf6f09edb4816ec413e1954f",
+ "small_wh": [
+  1600,
+  1012
+ ],
+ "small_sha": "79ecaf6021854e220b40ccddada55cb89a9c8d9d74326fc303bdeb0fa5d16a15",
+ "sample_rgb_std": 26.939,
+ "near_black_max2_px": 0,
+ "near_white_min253_px": 0,
+ "near_black_max3_big_regions": [],
+ "elbow_test": []
+}

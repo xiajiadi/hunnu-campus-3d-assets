@@ -1,0 +1,162 @@
+{
+ "source_files": 46,
+ "source_hashes_ok": true,
+ "original_blend_sha256": "65d54570df3443855b4524d905b4613889130d49c6379b154898cddafc7bd7f9",
+ "test_blend_sha256": "dc0e29b2612ca33301a75f11816a303acfcde36729455246ff1c7ad77b9ae3a5",
+ "metric_match": {
+  "version": true,
+  "geom_signature": true,
+  "material_signature": true,
+  "mesh_objects": true,
+  "total_objects": true,
+  "raw_faces": true,
+  "evaluated_faces": true,
+  "summary": true,
+  "raw_vertices": true,
+  "evaluated_vertices": true,
+  "unique_meshes": true,
+  "unique_materials": true,
+  "grades": true,
+  "scenes": true,
+  "mesh_errors": true,
+  "probes": true,
+  "gate_tests": true,
+  "missing_paths": true,
+  "external_library_count": true,
+  "fonts": true,
+  "images": true,
+  "point_tests": true,
+  "unobstructed_rays": true,
+  "back_hitting_rays": true
+ },
+ "same_binary": false,
+ "append_check": {
+  "objects": 392,
+  "mesh_objects": 390,
+  "collections": 22,
+  "materials": 121,
+  "lights": 0,
+  "cameras": 0,
+  "external_link_ids": 0,
+  "append_records": 0,
+  "weak_ids": 467,
+  "weak_append_paths": 467,
+  "unexpected_paths": 0
+ },
+ "lens_check": {
+  "gate_fit": {
+   "n": 18,
+   "median": 3.459491781323841,
+   "q90": 12.762399294938557,
+   "max": 17.66390960541999
+  },
+  "gate_check": null,
+  "gate_all": {
+   "n": 18,
+   "median": 3.459491781323841,
+   "q90": 12.762399294938557,
+   "max": 17.66390960541999
+  },
+  "shape_fit": {
+   "n": 260,
+   "median": 1.2708744269611483,
+   "q90": 2.9347656875295476,
+   "max": 6.744220067212767
+  },
+  "shape_before_gate_fit": {
+   "n": 260,
+   "median": 1.2684806355214169,
+   "q90": 2.9347656875295476,
+   "max": 6.744220067212767
+  },
+  "shape_check": {
+   "n": 44,
+   "median": 1.8090885207465512,
+   "q90": 3.819136820613083,
+   "max": 5.270884018544368
+  },
+  "shape_before_gate_check": {
+   "n": 44,
+   "median": 1.8090885207465512,
+   "q90": 3.819136820613083,
+   "max": 5.270884018544368
+  },
+  "shape_all": {
+   "n": 304,
+   "median": 1.360397122887536,
+   "q90": 3.1960620991060646,
+   "max": 6.744220067212767
+  },
+  "shape_before_gate_all": {
+   "n": 304,
+   "median": 1.3464309336177132,
+   "q90": 3.1960620991060646,
+   "max": 6.744220067212767
+  },
+  "locked_fit": {
+   "n": 47,
+   "median": 0.8993278761037989,
+   "q90": 1.9265710372005866,
+   "max": 2.8529107374645633
+  },
+  "locked_check": {
+   "n": 15,
+   "median": 1.2543530459793841,
+   "q90": 2.284868266260061,
+   "max": 6.28893858536975
+  },
+  "locked_all": {
+   "n": 62,
+   "median": 0.9989999588665868,
+   "q90": 1.964102434354169,
+   "max": 6.28893858536975
+  },
+  "camera_vs_solver_px": {
+   "n": 384,
+   "median": 4.6365254142432977e-05,
+   "q90": 0.0001222581645622423,
+   "max": 0.00030294389082538125
+  },
+  "lamp_center_px": {
+   "n": 2,
+   "median": 1.627549808039121,
+   "q90": 1.6580674837261256,
+   "max": 1.6656969026478767
+  },
+  "raw_roof_vertex_distance_m": {
+   "n": 83,
+   "median": 0.1730538308620453,
+   "q90": 0.20014190673828125,
+   "max": 0.24990887939929962
+  },
+  "raw_roof_annotation_px": {
+   "n": 83,
+   "median": 1.4023675066266914,
+   "q90": 3.285271177849601,
+   "max": 4.259505988625708
+  },
+  "raw_canopy_vertex_distance_m": {
+   "n": 12,
+   "median": 0.0216396264731884,
+   "q90": 0.023049200139939784,
+   "max": 0.0230493675917387
+  },
+  "raw_canopy_annotation_px": {
+   "n": 12,
+   "median": 1.556689281880242,
+   "q90": 9.107823951516439,
+   "max": 10.230068252887056
+  },
+  "stone_inward_edge_Y_px": {
+   "n": 4,
+   "median": 2.267393141348549,
+   "q90": 3.025760243793877,
+   "max": 3.149892167625069
+  }
+ },
+ "geom_signature": "40efd066f4adee656b66d924d491fc59c8b445d47954567b70ade3437ca77f7e",
+ "material_signature": "53e12fb8ba0e0bd5f3bd01fc9d6f2c5a82ef7f707a385bc2c4355a5bb708a998",
+ "same_asset": true,
+ "roof_count": 22032,
+ "notes": "独立复建、重开、追加、摄影机、试拼均完成。二进制相同与否不作要求；不以哈希声称实物测量精度或图像字节完全相同。"
+}

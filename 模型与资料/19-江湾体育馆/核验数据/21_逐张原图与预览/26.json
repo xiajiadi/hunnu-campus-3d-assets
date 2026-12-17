@@ -1,0 +1,73 @@
+{
+ "id": 26,
+ "name": "26  北端 · 两区设备",
+ "active_devices": [
+  [
+   "Cycles CPU 8 threads",
+   "CPU"
+  ]
+ ],
+ "source": "19_湖南师范大学_江湾体育馆.blend",
+ "source_sha": "33e337cc4a85ca86c029b2a23889c7a265f230b8ff2b2adf2aac0cb71c08c940",
+ "device": "CPU",
+ "blender": "5.2.2 LTS",
+ "preset": "ground",
+ "wh": [
+  2640,
+  1744
+ ],
+ "nominal": [
+  2640,
+  1744
+ ],
+ "percent": 100,
+ "adaptive": true,
+ "threshold": 0.013000000268220901,
+ "samples": 22,
+ "min_samples": 7,
+ "seconds": 107.55,
+ "peak_MiB": -1,
+ "peak_pct": -1,
+ "peak_C": -1,
+ "png": "26  北端 · 两区设备.png",
+ "sha": "f9c16a155b926434d487c8c1573f8b0aa44c4777b77d17c4af5382d6052c70c8",
+ "direct_sha": "78b8ed0dcf116e4e9e8130bdbc567da03aee4751d8df555f172589dba828b4a3",
+ "removed_text_keys": [
+  "File"
+ ],
+ "crc_original_verified": true,
+ "original_idat_preserved": true,
+ "original_idat_sha": "ea7d6f1f70965747924bf0a868fe3856e67bc8887c844daaabd77bfcbf327423",
+ "rgb_sha": "786cbc9237b4ada42839086f22a22fdb53ea3a89bdd4d9c27b12ad15984f6e44",
+ "small_wh": [
+  1600,
+  1057
+ ],
+ "small_sha": "1535ca4ae3c3e6655a48bef96a71d4f18d41b36b1a67edb8698ad8f649326138",
+ "sample_rgb_std": 30.573,
+ "near_black_max2_px": 90,
+ "near_white_min253_px": 12,
+ "near_black_max3_big_regions": [
+  {
+   "pixels": 15,
+   "xyxy": [
+    864,
+    1735,
+    870,
+    1744
+   ]
+  }
+ ],
+ "elbow_test": [
+  {
+   "n": 0,
+   "xywh": [
+    860,
+    1300,
+    390,
+    268
+   ],
+   "rgbmax_le2": 0
+  }
+ ]
+}

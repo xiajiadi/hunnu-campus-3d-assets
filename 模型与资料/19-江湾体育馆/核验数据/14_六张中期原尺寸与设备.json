@@ -1,0 +1,206 @@
+[
+ {
+  "id": 3,
+  "name": "03  白帆与馆名 · I255",
+  "active_devices": [
+   [
+    "NVIDIA GeForce RTX 3060",
+    "OPTIX"
+   ]
+  ],
+  "source": "19_湖南师范大学_江湾体育馆.blend",
+  "source_sha": "6612d17244b947c45b5de89e4d83e05fdfc41d39472cf6843ff9ec9fc88fd7dd",
+  "device": "OPTIX",
+  "preset": "site",
+  "wh": [
+   2048,
+   1365
+  ],
+  "nominal": [
+   2048,
+   1365
+  ],
+  "percent": 100,
+  "adaptive": true,
+  "threshold": 0.013000000268220901,
+  "samples": 25,
+  "min_samples": 8,
+  "seconds": 17.11,
+  "peak_MiB": 1127,
+  "peak_pct": 91,
+  "peak_C": 49,
+  "png": "03.png",
+  "sha": "4b6d937e37ff699e4d1c1f620b859bc58b21580add9b96d1db030d1563214ac4",
+  "local": "03  白帆与馆名 · I255 · 中期实渲.png"
+ },
+ {
+  "id": 4,
+  "name": "04  北侧回望 · 五月斜航",
+  "active_devices": [
+   [
+    "NVIDIA GeForce RTX 3060",
+    "OPTIX"
+   ]
+  ],
+  "source": "19_湖南师范大学_江湾体育馆.blend",
+  "source_sha": "6612d17244b947c45b5de89e4d83e05fdfc41d39472cf6843ff9ec9fc88fd7dd",
+  "device": "OPTIX",
+  "preset": "site",
+  "wh": [
+   3000,
+   1998
+  ],
+  "nominal": [
+   3000,
+   1998
+  ],
+  "percent": 100,
+  "adaptive": true,
+  "threshold": 0.013000000268220901,
+  "samples": 25,
+  "min_samples": 8,
+  "seconds": 41.97,
+  "peak_MiB": 1221,
+  "peak_pct": 94,
+  "peak_C": 51,
+  "png": "04.png",
+  "sha": "df68640a602968fe6983734cbbfb66fd69a06eca4f63c862edc47e986f652cfb",
+  "local": "04  北侧回望 · 五月斜航 · 中期实渲.png"
+ },
+ {
+  "id": 9,
+  "name": "09  江湾体育馆 · 竖额",
+  "active_devices": [
+   [
+    "NVIDIA GeForce RTX 3060",
+    "OPTIX"
+   ]
+  ],
+  "source": "19_湖南师范大学_江湾体育馆.blend",
+  "source_sha": "6612d17244b947c45b5de89e4d83e05fdfc41d39472cf6843ff9ec9fc88fd7dd",
+  "device": "OPTIX",
+  "preset": "site",
+  "wh": [
+   1800,
+   2620
+  ],
+  "nominal": [
+   1800,
+   2620
+  ],
+  "percent": 100,
+  "adaptive": true,
+  "threshold": 0.013000000268220901,
+  "samples": 25,
+  "min_samples": 8,
+  "seconds": 28.14,
+  "peak_MiB": 1191,
+  "peak_pct": 94,
+  "peak_C": 49,
+  "png": "09.png",
+  "sha": "ad9dae03972ec09af89ee57e09f1ce9f644132c82972f6f8ac78bd1db2402c70",
+  "local": "09  江湾体育馆 · 竖额 · 中期实渲.png"
+ },
+ {
+  "id": 12,
+  "name": "12  西窗 · 内帘与压条",
+  "active_devices": [
+   [
+    "NVIDIA GeForce RTX 3060",
+    "OPTIX"
+   ]
+  ],
+  "source": "19_湖南师范大学_江湾体育馆.blend",
+  "source_sha": "6612d17244b947c45b5de89e4d83e05fdfc41d39472cf6843ff9ec9fc88fd7dd",
+  "device": "OPTIX",
+  "preset": "site",
+  "wh": [
+   1920,
+   2240
+  ],
+  "nominal": [
+   1920,
+   2240
+  ],
+  "percent": 100,
+  "adaptive": true,
+  "threshold": 0.013000000268220901,
+  "samples": 25,
+  "min_samples": 8,
+  "seconds": 35.08,
+  "peak_MiB": 1209,
+  "peak_pct": 95,
+  "peak_C": 52,
+  "png": "12.png",
+  "sha": "8cb3e60a2b1df09d65a9a8ce0d6f13e369bde30aa5f66e70efa0ed47cbd70244",
+  "local": "12  西窗 · 内帘与压条 · 中期实渲.png"
+ },
+ {
+  "id": 17,
+  "name": "17  山形 · 架空折点",
+  "active_devices": [
+   [
+    "NVIDIA GeForce RTX 3060",
+    "OPTIX"
+   ]
+  ],
+  "source": "19_湖南师范大学_江湾体育馆.blend",
+  "source_sha": "6612d17244b947c45b5de89e4d83e05fdfc41d39472cf6843ff9ec9fc88fd7dd",
+  "device": "OPTIX",
+  "preset": "site",
+  "wh": [
+   2304,
+   1536
+  ],
+  "nominal": [
+   2304,
+   1536
+  ],
+  "percent": 100,
+  "adaptive": true,
+  "threshold": 0.013000000268220901,
+  "samples": 25,
+  "min_samples": 8,
+  "seconds": 26.39,
+  "peak_MiB": 1181,
+  "peak_pct": 95,
+  "peak_C": 53,
+  "png": "17.png",
+  "sha": "2c061626648f3fee10b296d98141ce72dfe7deb848143d3aff511977306b6905",
+  "local": "17  山形 · 架空折点 · 中期实渲.png"
+ },
+ {
+  "id": 19,
+  "name": "19  北侧 · 凹入蓝玻",
+  "active_devices": [
+   [
+    "NVIDIA GeForce RTX 3060",
+    "OPTIX"
+   ]
+  ],
+  "source": "19_湖南师范大学_江湾体育馆.blend",
+  "source_sha": "6612d17244b947c45b5de89e4d83e05fdfc41d39472cf6843ff9ec9fc88fd7dd",
+  "device": "OPTIX",
+  "preset": "site",
+  "wh": [
+   3072,
+   1832
+  ],
+  "nominal": [
+   3072,
+   1832
+  ],
+  "percent": 100,
+  "adaptive": true,
+  "threshold": 0.013000000268220901,
+  "samples": 25,
+  "min_samples": 8,
+  "seconds": 46.81,
+  "peak_MiB": 1197,
+  "peak_pct": 96,
+  "peak_C": 54,
+  "png": "19.png",
+  "sha": "427f14c3c2a2c7e5fc4718a206f7c8e23abb8415a39cd9a7abce17b62c3fa195",
+  "local": "19  北侧 · 凹入蓝玻 · 中期实渲.png"
+ }
+]

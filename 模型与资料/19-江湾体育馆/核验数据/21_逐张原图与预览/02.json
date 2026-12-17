@@ -1,0 +1,188 @@
+{
+ "id": 2,
+ "name": "02  南望广阶 · I253",
+ "active_devices": [
+  [
+   "Cycles CPU 8 threads",
+   "CPU"
+  ]
+ ],
+ "source": "19_湖南师范大学_江湾体育馆.blend",
+ "source_sha": "33e337cc4a85ca86c029b2a23889c7a265f230b8ff2b2adf2aac0cb71c08c940",
+ "device": "CPU",
+ "blender": "5.2.2 LTS",
+ "preset": "site",
+ "wh": [
+  2048,
+  1365
+ ],
+ "nominal": [
+  2048,
+  1365
+ ],
+ "percent": 100,
+ "adaptive": true,
+ "threshold": 0.013000000268220901,
+ "samples": 22,
+ "min_samples": 7,
+ "seconds": 73.1,
+ "peak_MiB": -1,
+ "peak_pct": -1,
+ "peak_C": -1,
+ "png": "02  南望广阶 · I253.png",
+ "sha": "b952bcd3dbe2fceed321518a1ce53745f8b6328f60d4ba321861466335f1abf4",
+ "direct_sha": "86fba0e791b935a5834490d810283d8cb332162824ab1fb594cf84f465167665",
+ "removed_text_keys": [
+  "File"
+ ],
+ "crc_original_verified": true,
+ "original_idat_preserved": true,
+ "original_idat_sha": "60825382b30df3fb9b6456e6e3158a00845be5ac609b0286c1a690a2228a89f3",
+ "rgb_sha": "a8bbcffbf3533523326402a9d771ed2f507c6cdb56c3bf770f71de304b5c478d",
+ "small_wh": [
+  1600,
+  1066
+ ],
+ "small_sha": "6a8810f75c9dd99af6cc2c59cc000a7c4ef63915069ccbf851fb1ba56394f77d",
+ "sample_rgb_std": 61.735,
+ "near_black_max2_px": 1189,
+ "near_white_min253_px": 0,
+ "near_black_max3_big_regions": [
+  {
+   "pixels": 19,
+   "xyxy": [
+    173,
+    578,
+    176,
+    587
+   ]
+  },
+  {
+   "pixels": 13,
+   "xyxy": [
+    76,
+    583,
+    81,
+    589
+   ]
+  },
+  {
+   "pixels": 13,
+   "xyxy": [
+    172,
+    594,
+    176,
+    599
+   ]
+  },
+  {
+   "pixels": 10,
+   "xyxy": [
+    510,
+    601,
+    514,
+    605
+   ]
+  },
+  {
+   "pixels": 35,
+   "xyxy": [
+    473,
+    626,
+    482,
+    641
+   ]
+  },
+  {
+   "pixels": 715,
+   "xyxy": [
+    1069,
+    920,
+    1105,
+    947
+   ]
+  },
+  {
+   "pixels": 226,
+   "xyxy": [
+    1004,
+    943,
+    1044,
+    958
+   ]
+  },
+  {
+   "pixels": 130,
+   "xyxy": [
+    1396,
+    956,
+    1400,
+    998
+   ]
+  },
+  {
+   "pixels": 12,
+   "xyxy": [
+    980,
+    961,
+    984,
+    966
+   ]
+  },
+  {
+   "pixels": 19,
+   "xyxy": [
+    1963,
+    970,
+    1968,
+    974
+   ]
+  },
+  {
+   "pixels": 77,
+   "xyxy": [
+    1962,
+    1003,
+    1966,
+    1027
+   ]
+  },
+  {
+   "pixels": 10,
+   "xyxy": [
+    193,
+    1134,
+    200,
+    1136
+   ]
+  },
+  {
+   "pixels": 13,
+   "xyxy": [
+    309,
+    1325,
+    317,
+    1329
+   ]
+  },
+  {
+   "pixels": 15,
+   "xyxy": [
+    84,
+    1338,
+    92,
+    1346
+   ]
+  },
+  {
+   "pixels": 14,
+   "xyxy": [
+    63,
+    1342,
+    70,
+    1347
+   ]
+  }
+ ],
+ "elbow_test": []
+}

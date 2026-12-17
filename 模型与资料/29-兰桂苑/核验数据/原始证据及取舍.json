@@ -1,0 +1,157 @@
+{
+  "sources": [
+    {
+      "label": "石额／门框／绿条砖／棚灯",
+      "date": "2025-10-28 发布，不推定拍摄日",
+      "id": "C25",
+      "file": "cover0.jpg",
+      "size": [
+        2160,
+        3840
+      ],
+      "link": "https://news-vod.voc.com.cn/2025/10/28/202510281907582123842.jpg",
+      "page": "https://m.voc.com.cn/xhn/news/202510/30770837.html",
+      "basis": "只锁近照里能看见的局部；横幅、贴纸、白圈、箭头、人物、手机画面均非建筑。不从它确认全柱网。",
+      "sha256": "229027311200d9e2da1000f6eefcb3ac63ca3fed2a8c55144706455b0ee58eb0"
+    },
+    {
+      "label": "公开原视频补证｜浅绿条砖上的旧实体名",
+      "date": "同一 2025-10-28 新湖南报道关联 MP4；源视频轨 2160×3840、99.380998 秒",
+      "id": "C25_MOV",
+      "link": "https://news-vod.voc.com.cn/2025/10/28/202510281907582123842.mp4",
+      "time_pts_s": [
+        5.166666667,
+        7.766666667
+      ],
+      "authored_detail": "原实体金属书写六字「学生活动中心」。另一处较远全阶依旧被路人和剪辑挡住；两帧同刊/同画面编辑，不冒充独立拍摄。六字即看得清的整行；把字和横幅分层判断，框内人物和箭头不进入任何产物。",
+      "source_audit": {
+        "native_005.20.jpg": "925a84852ae796a6cdb406885bbe1ffc224e0afbb052d4a9c957e87695f6d3c2",
+        "native_007.80.jpg": "f5c617a9e87d909a194a93e0a5f870092c9a9094ca13b108b5cfdb22511ee1e8"
+      }
+    },
+    {
+      "label": "东部高斜证据，高后块与中部暗带",
+      "date": "拍摄日未核",
+      "id": "A05",
+      "file": "V05_089.jpg",
+      "size": [
+        960,
+        540
+      ],
+      "local": "D:/Download/二里半_逐栋实景参考库/05_DOT_逐栋分析/原分辨率抽帧/V05/F00089.jpg",
+      "basis": "F91/F93 连续同切段，不计额外机位。证据裁区 197,299 到 364,384。",
+      "sha256": "e0159d0373358cdd24192ddf107c337e5d7424babf2086db07e08636d121efde"
+    },
+    {
+      "label": "东面较低独立斜证据，不是 A05 裁切",
+      "date": "拍摄日未核",
+      "id": "A07",
+      "file": "V07_465.jpg",
+      "size": [
+        960,
+        540
+      ],
+      "local": "D:/Download/二里半_逐栋实景参考库/05_DOT_逐栋分析/原分辨率抽帧/V07/F00465.jpg",
+      "basis": "右下红色建筑是前景遮挡，不等同兰桂苑；冲击了全门阶、北端和后部低区点位读数。裁区 0,81 到 278,232。",
+      "sha256": "e500ebbf2078b8deec81acdfc3f67e56463531c141d4bba7edf06f94a0d2fffd"
+    },
+    {
+      "label": "两期正射：L形北高层、东长盖弧收及若干后带层级",
+      "date": "2025-08-29 | 2021-11-24",
+      "id": "O21_25",
+      "basis": "影像地理关系与轮廓支持；地面Z、中央暗区顶材无证。",
+      "link": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/3692/19/219326/426626",
+      "metadata": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2026_r11/MapServer/4/query?geometry=112.9412901%2C28.1887451&inSR=4326&spatialRel=esriSpatialRelIntersects&returnGeometry=false&outFields=SRC_DATE%2CSRC_RES%2CNICE_DESC&f=json",
+      "meta_response": {
+        "displayFieldName": "NICE_NAME",
+        "fieldAliases": {
+          "SRC_DATE": "SRC_DATE",
+          "SRC_RES": "SRC_RES",
+          "NICE_DESC": "NICE_DESC"
+        },
+        "fields": [
+          {
+            "name": "SRC_DATE",
+            "type": "esriFieldTypeInteger",
+            "alias": "SRC_DATE"
+          },
+          {
+            "name": "SRC_RES",
+            "type": "esriFieldTypeDouble",
+            "alias": "SRC_RES"
+          },
+          {
+            "name": "NICE_DESC",
+            "type": "esriFieldTypeString",
+            "alias": "NICE_DESC",
+            "length": 25
+          }
+        ],
+        "features": [
+          {
+            "attributes": {
+              "SRC_DATE": 20250829,
+              "SRC_RES": 0.34,
+              "NICE_DESC": "Vantor"
+            }
+          }
+        ]
+      },
+      "tiles": {
+        "o_3692_426625_219325.jpg": "fa16a17e10d62c97738cd0e03b899d9863a41bea493caa2c661fa354ef768dec",
+        "o_3692_426625_219326.jpg": "54cd2caa3fc56961f1eb62e7ba7e958a9070a750fb43f8477d3a7a2b674f67ee",
+        "o_3692_426625_219327.jpg": "1375b90c0eb7776f02acfe2d0236a099c22362fa8093df98878053c9c8d83ca4",
+        "o_3692_426626_219325.jpg": "4bc3d999752c40d615824975e0de8063a203967db661b6f5bcc985397228ca50",
+        "o_3692_426626_219326.jpg": "6a2c67a328955b27af7050e3620b2a223513bc0c9ff9340da562f0b56e35014e",
+        "o_3692_426626_219327.jpg": "04f91f25310b9d6c19cb92dbef41c5e32a23b974237ff3d8818460809135ba6d",
+        "o_3692_426627_219325.jpg": "da4f555cbe329b1a0063840379df97e81d0ad45755bfbdcfab19a9e02079f7e5",
+        "o_3692_426627_219326.jpg": "1b19cd9661906e63b65f225c55e08ccf1ae13ed61002a504fd45ba2773289d81",
+        "o_3692_426627_219327.jpg": "5526b6cd3c2d914b5e9427023c5a30a27ef90b756c802a52902f7255d5ecef8f",
+        "o_4905_426625_219325.jpg": "248ff44e4f60c26e8bdffc77011fcc2dd4010cfd23fd61d5c856c39ef091126e",
+        "o_4905_426625_219326.jpg": "c0f3e4594679aa0b2b839f2f77987e697aac4086d5d202cd1a9f6e51d2c600dc",
+        "o_4905_426625_219327.jpg": "d54ade552181db166d2913170398f4e42f767fa92872ee71b34c3586e7d07d0e",
+        "o_4905_426626_219325.jpg": "490ea1ff330ab66f450c78a4b4e9a73897498ee71d0001c93e33081172584673",
+        "o_4905_426626_219326.jpg": "3c69eaec8d9e4b87995682269d73746876b5c52e41df43e515fc1b70c99f0430",
+        "o_4905_426626_219327.jpg": "96b30b5b00dbab897b82311e450d28326a0fd891fd8718033455f5654fa9db3d",
+        "o_4905_426627_219325.jpg": "e04ee5641faf7ecfbffcf575e56a4640556f4e993846f4db9a65fd2a09dde795",
+        "o_4905_426627_219326.jpg": "708b07d71e2dacc9733647ddbae222de38dad7100f13415957d70a8ab3f55b63",
+        "o_4905_426627_219327.jpg": "78e79184fdf97cf1466a07945d8c1e3e4c7be0fc7579455f57f984d22d777368"
+      }
+    },
+    {
+      "label": "图划米制先验",
+      "date": "2026-12-16 公共读取",
+      "id": "P",
+      "file": "poly.json",
+      "link": "https://www.openstreetmap.org/way/390171071",
+      "basis": "只用于定位结构，非竣工测绘；© OpenStreetMap contributors, ODbL",
+      "sha256": "d1965b02464f706f7f647ed70635441ad58eeb34c3ebe00269bcb676ac500d27"
+    },
+    {
+      "label": "校庆定名条目",
+      "id": "NAME87",
+      "link": "https://xyh.hunnu.edu.cn/images/2019-80-35.pdf#page=87",
+      "basis": "兰桂苑、原学生活动中心、原后勤处办公楼同壳。"
+    },
+    {
+      "label": "校方招生说明和木兰路食堂分称",
+      "id": "NAME2019",
+      "link": "https://zsb.hunnu.edu.cn/info/1059/1247.htm",
+      "basis": "原活动中心为木兰路老食堂；北面新食堂=佳园另址。"
+    },
+    {
+      "label": "校方转发餐饮报道",
+      "id": "NAME2022",
+      "link": "https://news.hunnu.edu.cn/info/1011/59169.htm",
+      "basis": "木兰路食堂当统称，不建第三栋。"
+    },
+    {
+      "label": "东木兰路与南侧步道",
+      "id": "ROADS",
+      "link": "https://www.openstreetmap.org/way/390409322",
+      "basis": "南侧步道与西端公共短梯 W390410948 独立，不能等同门阶。"
+    }
+  ],
+  "files_in_package": false,
+  "scout_card": "参考资料/候选_木兰路公共建筑/02_兰桂苑_同壳证据与东面入口交接.md"
+}

@@ -1,0 +1,62 @@
+{
+ "id": 33,
+ "name": "33  正投影 · 东墙",
+ "active_devices": [
+  [
+   "Cycles CPU 8 threads",
+   "CPU"
+  ]
+ ],
+ "source": "19_湖南师范大学_江湾体育馆.blend",
+ "source_sha": "33e337cc4a85ca86c029b2a23889c7a265f230b8ff2b2adf2aac0cb71c08c940",
+ "device": "CPU",
+ "blender": "5.2.2 LTS",
+ "preset": "plain",
+ "wh": [
+  3328,
+  1112
+ ],
+ "nominal": [
+  3328,
+  1112
+ ],
+ "percent": 100,
+ "adaptive": true,
+ "threshold": 0.013000000268220901,
+ "samples": 17,
+ "min_samples": 5,
+ "seconds": 44.28,
+ "peak_MiB": -1,
+ "peak_pct": -1,
+ "peak_C": -1,
+ "png": "33  正投影 · 东墙.png",
+ "sha": "b0719f7ec3ee34cc2ffed708a04b9a78d467f9bd8d79e73f0b12f92cc6923c57",
+ "direct_sha": "91b675b69bf816c658c24db4ee9cca790dee087a7ea4df4ab758fc047798c6c8",
+ "removed_text_keys": [
+  "File"
+ ],
+ "crc_original_verified": true,
+ "original_idat_preserved": true,
+ "original_idat_sha": "73816bf891cb1211e5cde781292bf8f9d8be0cb7a9ce26b52d4925a35de3f9c9",
+ "rgb_sha": "35e60d010f0253c16ce8742db5f158f78225adb0b8055a52f9a06cdfb947c333",
+ "small_wh": [
+  1600,
+  535
+ ],
+ "small_sha": "6b344d6d6d7754c89700bc0a847ac010c60ccbf80d046c6e0d171a50ae8b69c4",
+ "sample_rgb_std": 33.532,
+ "near_black_max2_px": 46588,
+ "near_white_min253_px": 0,
+ "near_black_max3_big_regions": [
+  {
+   "pixels": 46589,
+   "xyxy": [
+    0,
+    842,
+    3328,
+    856
+   ]
+  }
+ ],
+ "elbow_test": []
+}

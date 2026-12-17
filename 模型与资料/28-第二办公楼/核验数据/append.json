@@ -1,0 +1,71 @@
+{
+  "mode": "append",
+  "app": "5.2.2 LTS",
+  "pre_count": 0,
+  "strong_linked_ids": [],
+  "weak_provenance_count": 324,
+  "append_source_metadata_paths": [
+    "28_湖南师范大学_第二办公楼.blend"
+  ],
+  "file_dependencies": [],
+  "libraries": [
+    "28_湖南师范大学_第二办公楼.blend"
+  ],
+  "images": [],
+  "transient_import_handles": [
+    "28_湖南师范大学_第二办公楼.blend"
+  ],
+  "assembly_count": 194,
+  "all_objects": 194,
+  "markers": {},
+  "assembly_meshes": 190,
+  "assembly_materials": 117,
+  "evaluated_triangles": 1089832,
+  "zero_area_authored": {},
+  "units": "METRIC",
+  "hashes": {
+    "components": "965c1dada2bd0521b671edf2d3f251b033499a750631455800f1d344644b06e2",
+    "geometry": "06dbb6c94806e81e0ae4466f7018c428eba868a4056484fbd91a51ee1b870bc3",
+    "materials": "b27324bc0a506fa8626b8d2dd562dcc6c36e734a2aaeb09e2e91654512159ac5",
+    "evaluated": "1017b3f85c30ed0f03aaa566bedf72aad8a9b61ecb50c1fff596a03ce5f50186"
+  },
+  "world_info": {
+    "root": {
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "hide_render": false,
+      "visible_camera": true,
+      "visible_shadow": true,
+      "visible_diffuse": true,
+      "visible_glossy": true,
+      "visible_transmission": true
+    },
+    "bounds_min": [
+      -29.5395,
+      -13.14308,
+      -2.21829
+    ],
+    "bounds_max": [
+      29.677,
+      7.5895,
+      12.29366
+    ]
+  },
+  "temporary_pose_error_m": 3.814697265625e-06,
+  "hidden_collections_temporarily_evaluated": [],
+  "hidden_objectsTemporarily_evaluated": [],
+  "isolated_sha256": "3c28c749ca187f330d34c00ebc699aa69b7bc00caaf8b6f41d97e3944ba84969"
+}

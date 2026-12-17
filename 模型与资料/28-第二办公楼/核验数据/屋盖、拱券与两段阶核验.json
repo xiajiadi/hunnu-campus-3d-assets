@@ -1,0 +1,299 @@
+{
+  "roof": [
+    {
+      "section": "C0",
+      "samples": 12688,
+      "hit": 12688,
+      "from_collections": {
+        "C0": 12236,
+        "C3": 147,
+        "C1": 305
+      }
+    },
+    {
+      "section": "C1",
+      "samples": 5913,
+      "hit": 5913,
+      "from_collections": {
+        "C1": 5913
+      }
+    },
+    {
+      "section": "C2",
+      "samples": 4386,
+      "hit": 4386,
+      "from_collections": {
+        "C1": 357,
+        "C2": 4009,
+        "C3": 20
+      }
+    }
+  ],
+  "roof_first_nohit": [],
+  "arch_profiles": [
+    {
+      "i": 1,
+      "axis": "X",
+      "clear": 351,
+      "expected_clear": 351,
+      "spandrel_hits": 27,
+      "expected_spandrel_hits": 27
+    },
+    {
+      "i": 2,
+      "axis": "X",
+      "clear": 351,
+      "expected_clear": 351,
+      "spandrel_hits": 27,
+      "expected_spandrel_hits": 27
+    },
+    {
+      "i": 3,
+      "axis": "X",
+      "clear": 351,
+      "expected_clear": 351,
+      "spandrel_hits": 27,
+      "expected_spandrel_hits": 27
+    },
+    {
+      "i": 4,
+      "axis": "X",
+      "clear": 351,
+      "expected_clear": 351,
+      "spandrel_hits": 27,
+      "expected_spandrel_hits": 27
+    },
+    {
+      "i": 5,
+      "axis": "Y",
+      "clear": 351,
+      "expected_clear": 351,
+      "spandrel_hits": 27,
+      "expected_spandrel_hits": 27
+    }
+  ],
+  "windows": [
+    {
+      "opening": "门廊后墙左窄扇",
+      "rays": 143,
+      "rays_clear": 143,
+      "first_hits": []
+    },
+    {
+      "opening": "深处主门和上亮",
+      "rays": 143,
+      "rays_clear": 143,
+      "first_hits": []
+    },
+    {
+      "opening": "主门右窄扇",
+      "rays": 143,
+      "rays_clear": 143,
+      "first_hits": []
+    },
+    {
+      "opening": "偏右凸墙格窗一",
+      "rays": 143,
+      "rays_clear": 143,
+      "first_hits": []
+    },
+    {
+      "opening": "偏右凸墙格窗二",
+      "rays": 143,
+      "rays_clear": 143,
+      "first_hits": []
+    },
+    {
+      "opening": "右前翼高窄窗一",
+      "rays": 143,
+      "rays_clear": 143,
+      "first_hits": []
+    },
+    {
+      "opening": "右前翼高窄窗二",
+      "rays": 143,
+      "rays_clear": 143,
+      "first_hits": []
+    },
+    {
+      "opening": "右翼上层白框一",
+      "rays": 143,
+      "rays_clear": 143,
+      "first_hits": []
+    },
+    {
+      "opening": "右翼上层白框二",
+      "rays": 143,
+      "rays_clear": 143,
+      "first_hits": []
+    },
+    {
+      "opening": "右翼上层白框三",
+      "rays": 143,
+      "rays_clear": 143,
+      "first_hits": []
+    },
+    {
+      "opening": "露台后旧白框一",
+      "rays": 143,
+      "rays_clear": 143,
+      "first_hits": []
+    },
+    {
+      "opening": "露台后旧白框二",
+      "rays": 143,
+      "rays_clear": 143,
+      "first_hits": []
+    },
+    {
+      "opening": "退翼下层圆券1",
+      "rays": 143,
+      "rays_clear": 143,
+      "first_hits": []
+    },
+    {
+      "opening": "退翼下层圆券2",
+      "rays": 143,
+      "rays_clear": 143,
+      "first_hits": []
+    },
+    {
+      "opening": "退翼下层圆券3",
+      "rays": 143,
+      "rays_clear": 143,
+      "first_hits": []
+    },
+    {
+      "opening": "退翼上层浅弧高窗1",
+      "rays": 143,
+      "rays_clear": 143,
+      "first_hits": []
+    },
+    {
+      "opening": "退翼上层浅弧高窗2",
+      "rays": 143,
+      "rays_clear": 143,
+      "first_hits": []
+    },
+    {
+      "opening": "退翼上层浅弧高窗3",
+      "rays": 143,
+      "rays_clear": 143,
+      "first_hits": []
+    },
+    {
+      "opening": "斜照左延段可见窗1",
+      "rays": 143,
+      "rays_clear": 143,
+      "first_hits": []
+    },
+    {
+      "opening": "斜照左延段可见窗2",
+      "rays": 143,
+      "rays_clear": 143,
+      "first_hits": []
+    },
+    {
+      "opening": "斜照左延段可见窗3",
+      "rays": 143,
+      "rays_clear": 143,
+      "first_hits": []
+    },
+    {
+      "opening": "斜照左延段可见窗4",
+      "rays": 143,
+      "rays_clear": 143,
+      "first_hits": []
+    }
+  ],
+  "stair_edges": [
+    {
+      "label": "宽段四道",
+      "idx": 1,
+      "visible_edge_rays": 41,
+      "landing_hits": 41
+    },
+    {
+      "label": "宽段四道",
+      "idx": 2,
+      "visible_edge_rays": 41,
+      "landing_hits": 41
+    },
+    {
+      "label": "宽段四道",
+      "idx": 3,
+      "visible_edge_rays": 41,
+      "landing_hits": 41
+    },
+    {
+      "label": "宽段四道",
+      "idx": 4,
+      "visible_edge_rays": 41,
+      "landing_hits": 41
+    },
+    {
+      "label": "窄段五道",
+      "idx": 1,
+      "visible_edge_rays": 41,
+      "landing_hits": 41
+    },
+    {
+      "label": "窄段五道",
+      "idx": 2,
+      "visible_edge_rays": 41,
+      "landing_hits": 41
+    },
+    {
+      "label": "窄段五道",
+      "idx": 3,
+      "visible_edge_rays": 41,
+      "landing_hits": 41
+    },
+    {
+      "label": "窄段五道",
+      "idx": 4,
+      "visible_edge_rays": 41,
+      "landing_hits": 41
+    },
+    {
+      "label": "窄段五道",
+      "idx": 5,
+      "visible_edge_rays": 41,
+      "landing_hits": 41
+    }
+  ],
+  "topology": "Boxes inferred only. Historical front 4; return 1 physically independent, side-stage factor kept separate.",
+  "phase_masks": {
+    "历史外观｜两张旧照": {
+      "renders_by_default": true,
+      "exclusions": [
+        "C0｜东长坡顶｜四期轮廓",
+        "C1｜西半交脊块｜四期轮廓",
+        "C2｜西端短屋盖｜四期轮廓",
+        "C3｜交接封檐和屋面附着试件",
+        "D0｜待证现状围护体量",
+        "P3｜斜照的秋叶与挡沿样景"
+      ]
+    },
+    "近年屋盖｜不显示历史外墙": {
+      "renders_by_default": false,
+      "exclusions": [
+        "H0｜门廊框架与弧券｜历史",
+        "H1｜圆柱、石腰与层台｜历史",
+        "H2｜泉线后青砖与门套｜历史",
+        "H3｜露台墙与局部栏扇｜历史",
+        "H4｜右凸翼与退翼弧窗｜历史",
+        "H5｜上层高窗、两层挑檐｜历史",
+        "H6｜门前宽梯｜局部历史",
+        "H7｜窄梯与夹墙｜局部历史",
+        "H8｜中间草坪平台｜独立",
+        "H9｜斜照显见附件｜历史",
+        "P1｜近景石路与土坡",
+        "P2｜旧照的绿荫样景",
+        "P3｜斜照的秋叶与挡沿样景",
+        "P4｜远景暖绿借景"
+      ]
+    }
+  },
+  "return_sampling": "Clear span is checked beyond front corner wall and short return-end jamb, not from unbounded outline."
+}

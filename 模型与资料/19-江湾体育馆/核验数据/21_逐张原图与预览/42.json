@@ -1,0 +1,170 @@
+{
+ "id": 42,
+ "name": "42  鸟瞰 · 从西南向北",
+ "active_devices": [
+  [
+   "Cycles CPU 8 threads",
+   "CPU"
+  ]
+ ],
+ "source": "19_湖南师范大学_江湾体育馆.blend",
+ "source_sha": "33e337cc4a85ca86c029b2a23889c7a265f230b8ff2b2adf2aac0cb71c08c940",
+ "device": "CPU",
+ "blender": "5.2.2 LTS",
+ "preset": "site",
+ "wh": [
+  3072,
+  1856
+ ],
+ "nominal": [
+  3072,
+  1856
+ ],
+ "percent": 100,
+ "adaptive": true,
+ "threshold": 0.013000000268220901,
+ "samples": 23,
+ "min_samples": 7,
+ "seconds": 208.88,
+ "peak_MiB": -1,
+ "peak_pct": -1,
+ "peak_C": -1,
+ "png": "42  鸟瞰 · 从西南向北.png",
+ "sha": "28358856a7c88c9e9c833087acb7951d8333eb7f1ab633e03bb20e79d1d7aa96",
+ "direct_sha": "e3d11ee7c2dd53be5bf8189a0b04eb28ade494ea659c81c31583e9f4dac04108",
+ "removed_text_keys": [
+  "File"
+ ],
+ "crc_original_verified": true,
+ "original_idat_preserved": true,
+ "original_idat_sha": "1d8ed366513f405e37b88b0c773888c41ff8dd6f9f4e73983fac6f3fe645a8ed",
+ "rgb_sha": "324aa21a9e3e0020c7df8146d3ac1eaf9681a71ad9c384c5d43fba564d6c74e0",
+ "small_wh": [
+  1600,
+  967
+ ],
+ "small_sha": "f3c2c2fdfa59e70a0dc3de1640cab48f2b4ede1a85d3b810a62e373c17c70dbf",
+ "sample_rgb_std": 64.829,
+ "near_black_max2_px": 519,
+ "near_white_min253_px": 0,
+ "near_black_max3_big_regions": [
+  {
+   "pixels": 10,
+   "xyxy": [
+    1843,
+    280,
+    1846,
+    285
+   ]
+  },
+  {
+   "pixels": 12,
+   "xyxy": [
+    3058,
+    310,
+    3062,
+    314
+   ]
+  },
+  {
+   "pixels": 10,
+   "xyxy": [
+    99,
+    314,
+    101,
+    320
+   ]
+  },
+  {
+   "pixels": 17,
+   "xyxy": [
+    670,
+    328,
+    675,
+    335
+   ]
+  },
+  {
+   "pixels": 15,
+   "xyxy": [
+    232,
+    343,
+    236,
+    349
+   ]
+  },
+  {
+   "pixels": 11,
+   "xyxy": [
+    220,
+    344,
+    225,
+    349
+   ]
+  },
+  {
+   "pixels": 11,
+   "xyxy": [
+    14,
+    378,
+    18,
+    384
+   ]
+  },
+  {
+   "pixels": 33,
+   "xyxy": [
+    2191,
+    789,
+    2194,
+    805
+   ]
+  },
+  {
+   "pixels": 73,
+   "xyxy": [
+    1943,
+    1274,
+    1948,
+    1300
+   ]
+  },
+  {
+   "pixels": 155,
+   "xyxy": [
+    1363,
+    1281,
+    1367,
+    1324
+   ]
+  },
+  {
+   "pixels": 14,
+   "xyxy": [
+    2817,
+    1763,
+    2827,
+    1766
+   ]
+  },
+  {
+   "pixels": 27,
+   "xyxy": [
+    2898,
+    1828,
+    2904,
+    1836
+   ]
+  },
+  {
+   "pixels": 11,
+   "xyxy": [
+    2900,
+    1842,
+    2903,
+    1847
+   ]
+  }
+ ],
+ "elbow_test": []
+}

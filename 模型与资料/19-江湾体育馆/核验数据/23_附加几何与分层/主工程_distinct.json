@@ -1,0 +1,7 @@
+{
+ "note": "几何重复候选。逐闭合件比较无序顶点坐标集，先按 0.01 mm 与 0.1 mm 两种栅格量化。非所有相交或施工碰撞测试。",
+ "sha": "33e337cc4a85ca86c029b2a23889c7a265f230b8ff2b2adf2aac0cb71c08c940",
+ "count": 26308,
+ "duplicates_001mm": [],
+ "duplicates_01mm": []
+}

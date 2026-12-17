@@ -1,0 +1,161 @@
+{
+ "id": 3,
+ "name": "03  白帆与馆名 · I255",
+ "active_devices": [
+  [
+   "Cycles CPU 8 threads",
+   "CPU"
+  ]
+ ],
+ "source": "19_湖南师范大学_江湾体育馆.blend",
+ "source_sha": "33e337cc4a85ca86c029b2a23889c7a265f230b8ff2b2adf2aac0cb71c08c940",
+ "device": "CPU",
+ "blender": "5.2.2 LTS",
+ "preset": "site",
+ "wh": [
+  2048,
+  1365
+ ],
+ "nominal": [
+  2048,
+  1365
+ ],
+ "percent": 100,
+ "adaptive": true,
+ "threshold": 0.013000000268220901,
+ "samples": 22,
+ "min_samples": 7,
+ "seconds": 73.36,
+ "peak_MiB": -1,
+ "peak_pct": -1,
+ "peak_C": -1,
+ "png": "03  白帆与馆名 · I255.png",
+ "sha": "df5270379ff914daae845fa672c70c4568a85f11ec72c2ca9f4abc66dc9a7df6",
+ "direct_sha": "775d8e767539d46b6f154841587b04c48f9ea1cd054abe7df8e25b61e8cfec47",
+ "removed_text_keys": [
+  "File"
+ ],
+ "crc_original_verified": true,
+ "original_idat_preserved": true,
+ "original_idat_sha": "51171066cbb3942ab1e38c05b7ecb976d83c2398128933ada47da27c188bdad2",
+ "rgb_sha": "e854b02b9bc3c476c90b6358b81cb7f18bf9f702fab99fd0e2c78153e881b603",
+ "small_wh": [
+  1600,
+  1066
+ ],
+ "small_sha": "7019c003533473740ac0eab27eabd425d79a0d07fa1450978a38bba96c42ad05",
+ "sample_rgb_std": 48.385,
+ "near_black_max2_px": 2551,
+ "near_white_min253_px": 0,
+ "near_black_max3_big_regions": [
+  {
+   "pixels": 1142,
+   "xyxy": [
+    1873,
+    680,
+    1910,
+    1009
+   ]
+  },
+  {
+   "pixels": 34,
+   "xyxy": [
+    1868,
+    1162,
+    1875,
+    1167
+   ]
+  },
+  {
+   "pixels": 184,
+   "xyxy": [
+    1253,
+    1181,
+    1261,
+    1249
+   ]
+  },
+  {
+   "pixels": 550,
+   "xyxy": [
+    1872,
+    1206,
+    1885,
+    1285
+   ]
+  },
+  {
+   "pixels": 466,
+   "xyxy": [
+    502,
+    1249,
+    517,
+    1287
+   ]
+  },
+  {
+   "pixels": 315,
+   "xyxy": [
+    432,
+    1272,
+    466,
+    1291
+   ]
+  },
+  {
+   "pixels": 13,
+   "xyxy": [
+    425,
+    1288,
+    431,
+    1293
+   ]
+  },
+  {
+   "pixels": 57,
+   "xyxy": [
+    411,
+    1291,
+    426,
+    1301
+   ]
+  },
+  {
+   "pixels": 16,
+   "xyxy": [
+    435,
+    1291,
+    442,
+    1295
+   ]
+  },
+  {
+   "pixels": 24,
+   "xyxy": [
+    443,
+    1291,
+    454,
+    1296
+   ]
+  },
+  {
+   "pixels": 213,
+   "xyxy": [
+    406,
+    1303,
+    453,
+    1314
+   ]
+  },
+  {
+   "pixels": 15,
+   "xyxy": [
+    337,
+    1326,
+    344,
+    1331
+   ]
+  }
+ ],
+ "elbow_test": []
+}

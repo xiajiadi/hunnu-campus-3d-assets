@@ -1,0 +1,52 @@
+{
+ "id": 13,
+ "name": "13  白楣 · 门组",
+ "active_devices": [
+  [
+   "Cycles CPU 8 threads",
+   "CPU"
+  ]
+ ],
+ "source": "19_湖南师范大学_江湾体育馆.blend",
+ "source_sha": "33e337cc4a85ca86c029b2a23889c7a265f230b8ff2b2adf2aac0cb71c08c940",
+ "device": "CPU",
+ "blender": "5.2.2 LTS",
+ "preset": "site",
+ "wh": [
+  2560,
+  1472
+ ],
+ "nominal": [
+  2560,
+  1472
+ ],
+ "percent": 100,
+ "adaptive": true,
+ "threshold": 0.013000000268220901,
+ "samples": 20,
+ "min_samples": 6,
+ "seconds": 124.73,
+ "peak_MiB": -1,
+ "peak_pct": -1,
+ "peak_C": -1,
+ "png": "13  白楣 · 门组.png",
+ "sha": "f0b797d4cdbf526884c2e66227bbfdfb8b1bc46328a9f03a2a917354f8719878",
+ "direct_sha": "5ee07b61b15b2696d01c46a488ab60f9add1424d652e826cd0fba24d9c47bc3b",
+ "removed_text_keys": [
+  "File"
+ ],
+ "crc_original_verified": true,
+ "original_idat_preserved": true,
+ "original_idat_sha": "c9c0d6a6fea53c05a7453dac7f3615dddac4c574ed032b9df94f28a45d81f490",
+ "rgb_sha": "65d3a271a3cce5c80f21c9876062ac40c92157472c70d76d9dbde0c9feea2fea",
+ "small_wh": [
+  1600,
+  920
+ ],
+ "small_sha": "ab60e16e7bfc77a8e3057e0f771664ac528dd05520e982bd9350c1b76b9e6a34",
+ "sample_rgb_std": 60.068,
+ "near_black_max2_px": 2,
+ "near_white_min253_px": 0,
+ "near_black_max3_big_regions": [],
+ "elbow_test": []
+}

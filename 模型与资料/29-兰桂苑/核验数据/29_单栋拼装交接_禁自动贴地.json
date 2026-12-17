@@ -1,0 +1,98 @@
+{
+  "asset": "HNU_ERLIBAN_W390171071",
+  "task_no": 29,
+  "building_no": 42,
+  "name": "兰桂苑",
+  "aliases": [
+    "原学生活动中心",
+    "原后勤处办公楼",
+    "木兰路老食堂"
+  ],
+  "separate": [
+    "#54 佳园=木兰路新食堂",
+    "江边活动中心 #39/#51"
+  ],
+  "build_revision": "R05",
+  "scene_unit": "m",
+  "enu_origin_wgs84": [
+    112.9439,
+    28.19045
+  ],
+  "approx_placement_e_n_m": [
+    -256.080197,
+    -189.2924
+  ],
+  "yaw_deg_ccw_from_east": 91.9,
+  "absolute_z_m": null,
+  "merge_candidate": false,
+  "allow_automatic_footing": false,
+  "relative_asset_bounds": {
+    "root": {
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "hide_render": false,
+      "visible_camera": true,
+      "visible_shadow": true,
+      "visible_diffuse": true,
+      "visible_glossy": true,
+      "visible_transmission": true
+    },
+    "bounds_min": [
+      -31.297,
+      -26.12,
+      -0.078
+    ],
+    "bounds_max": [
+      24.29984,
+      25.12953,
+      16.68
+    ]
+  },
+  "portal": {
+    "root": "M0｜门头总可移动根｜相邻开间未证",
+    "position_verified": false,
+    "trial_attachment_xyz": [
+      -4.75,
+      -23.19,
+      0.0
+    ],
+    "full_entry_rise_and_width_verified": false,
+    "stair_not_same_as_south_road": true
+  },
+  "remove_before_merge": [
+    "29_摄影棚_不装配",
+    "E3 临时试接地按真实坡重裁"
+  ],
+  "west_back_windows": null,
+  "central_dark_zone_type": null,
+  "contacts": [
+    {
+      "ref": "W390169723",
+      "role": "东木兰路",
+      "level_gap_m": null
+    },
+    {
+      "ref": "W390174919",
+      "role": "北短接路至佳园南面附近",
+      "level_gap_m": null
+    },
+    {
+      "ref": "W390409322 / W390410948",
+      "role": "南路及西端步道公共梯，非门梯",
+      "level_gap_m": null
+    }
+  ]
+}

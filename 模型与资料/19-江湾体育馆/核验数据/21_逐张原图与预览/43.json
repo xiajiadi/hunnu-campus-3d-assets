@@ -1,0 +1,89 @@
+{
+ "id": 43,
+ "name": "43  回廊 · 室外弧口",
+ "active_devices": [
+  [
+   "Cycles CPU 8 threads",
+   "CPU"
+  ]
+ ],
+ "source": "19_湖南师范大学_江湾体育馆.blend",
+ "source_sha": "33e337cc4a85ca86c029b2a23889c7a265f230b8ff2b2adf2aac0cb71c08c940",
+ "device": "CPU",
+ "blender": "5.2.2 LTS",
+ "preset": "site",
+ "wh": [
+  2136,
+  2400
+ ],
+ "nominal": [
+  2136,
+  2400
+ ],
+ "percent": 100,
+ "adaptive": true,
+ "threshold": 0.013000000268220901,
+ "samples": 24,
+ "min_samples": 8,
+ "seconds": 193.05,
+ "peak_MiB": -1,
+ "peak_pct": -1,
+ "peak_C": -1,
+ "png": "43  回廊 · 室外弧口.png",
+ "sha": "84c2eeb4b1ce221588f9ac57c6678a4e480294c6c2c7def68c0a46d10b3e825b",
+ "direct_sha": "cdc5b1f366c71d0749cd913c9c2b442d68b8bfb1a32ad3bbb405614ecef7fe62",
+ "removed_text_keys": [
+  "File"
+ ],
+ "crc_original_verified": true,
+ "original_idat_preserved": true,
+ "original_idat_sha": "9776ca42003e59646105df15a0b9aa3cb8e11e6804b9c61897637ec7c2e93b8a",
+ "rgb_sha": "6b02a7db569ac605c6d5e433ce15579d1870663c805cb52e2137c20dd8e9b73b",
+ "small_wh": [
+  1424,
+  1600
+ ],
+ "small_sha": "347dae73bb4952a8872210c47044db7c401a81be0710ca64bd911cbea8cb2e8b",
+ "sample_rgb_std": 58.783,
+ "near_black_max2_px": 13132,
+ "near_white_min253_px": 57,
+ "near_black_max3_big_regions": [
+  {
+   "pixels": 17,
+   "xyxy": [
+    1848,
+    1140,
+    1853,
+    1146
+   ]
+  },
+  {
+   "pixels": 2954,
+   "xyxy": [
+    1852,
+    1158,
+    1985,
+    1631
+   ]
+  },
+  {
+   "pixels": 3181,
+   "xyxy": [
+    1899,
+    1857,
+    1978,
+    2151
+   ]
+  },
+  {
+   "pixels": 7087,
+   "xyxy": [
+    132,
+    1869,
+    230,
+    2139
+   ]
+  }
+ ],
+ "elbow_test": []
+}

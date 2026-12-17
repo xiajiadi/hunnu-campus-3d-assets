@@ -1,0 +1,50 @@
+{
+ "camera": 35,
+ "record_original": "21_逐张原图与预览/35.json",
+ "replay": {
+  "id": 35,
+  "name": "35  资产轴测 · 西北",
+  "active_devices": [
+   [
+    "Cycles CPU 8 threads",
+    "CPU"
+   ]
+  ],
+  "source": "19_湖南师范大学_江湾体育馆.blend",
+  "source_sha": "0cf4674246d852bbff14ae4dc15cb7cc2eef0ee5f20215055404dafb2e7ec793",
+  "device": "CPU",
+  "blender": "5.2.2 LTS",
+  "preset": "plain",
+  "wh": [
+   2688,
+   1700
+  ],
+  "nominal": [
+   2688,
+   1700
+  ],
+  "percent": 100,
+  "adaptive": true,
+  "threshold": 0.013000000268220901,
+  "samples": 22,
+  "min_samples": 7,
+  "seconds": 93.98,
+  "peak_MiB": -1,
+  "peak_pct": -1,
+  "peak_C": -1,
+  "png": "35  资产轴测 · 西北.png",
+  "sha": "86cf0ae427ea469ef1cf260b7f97d5c8686e39530f04ffa24fa11fc34cda4b96"
+ },
+ "conditions_match": true,
+ "main_sha": "33e337cc4a85ca86c029b2a23889c7a265f230b8ff2b2adf2aac0cb71c08c940",
+ "original_rgb": "b637bfb06b537de63d345c486d7d39645e91a7ddfc1132aaed83d986521e4fd1",
+ "replay_rgb": "79bb545b2469f5b5152acb4d9c2a7081db0926d4f89d99715d4907a5c296f50c",
+ "idat_equal": false,
+ "compared_pixels": 4569600,
+ "different_pixels": 282,
+ "max_channel_abs": 1,
+ "mean_channel_abs": 2.0716619981325863e-05,
+ "rms_channel": 0.004551551304757595,
+ "psnr": 94.96761476006239,
+ "study": "同版本同 CPU 资源，重新解压并从零复建后以第 35 号原机位同参数回渲。不以文件时间、附加数据或序列化顺序判定像素差异。"
+}

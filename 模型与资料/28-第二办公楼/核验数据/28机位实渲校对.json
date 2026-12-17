@@ -1,0 +1,1402 @@
+{
+  "verification": "正式 R04 二进制、独立脚本与 28 张 PNG 均核验原始 SHA-256、分辨率及完整解码。历史及近年屋盖对象互斥，列明每个模式和被排除的部件。",
+  "counts": {
+    "R04": 28
+  },
+  "total_render_time_s": 557.953,
+  "records": [
+    {
+      "file": "01 赫石坡树影 · 历史四券与两级台地.png",
+      "kind": "full",
+      "index": 1,
+      "mode": "beauty",
+      "width": 3840,
+      "height": 2160,
+      "adaptive_max": 128,
+      "adaptive_threshold": 0.013000000268220901,
+      "adaptive_min": 12,
+      "engine": "CYCLES",
+      "device": "OPTIX",
+      "devices": [
+        [
+          "NVIDIA GeForce RTX 3060",
+          "OPTIX"
+        ]
+      ],
+      "scene_compute": "GPU",
+      "denoiser": "OPENIMAGEDENOISE",
+      "denoise_gpu": true,
+      "denoise_quality": "HIGH",
+      "elapsed": 42.991,
+      "source_sha256": "438ffb2b8dfe9e7a197190d86cad30787003629f446cc6353d4b5da139f4c86b",
+      "renderer_sha256": "83c749dd8909107bd765a734b3f4c869dad0b146c3556879890d0d69ab09ae9d",
+      "sha256": "0cf01e6c02b429fe6a36f51b53bc80c19bc91c08b4b96c8b4defcb2743279e01",
+      "revision": "R04",
+      "blender": "5.2.2 LTS",
+      "hidden_sections": [
+        "D0",
+        "C0",
+        "C1",
+        "C2",
+        "C3",
+        "P3",
+        "H9"
+      ],
+      "exposure": 0.11999999731779099,
+      "preview_std": 52.898,
+      "clarity_baseline": "近年屋盖白模浅灰低对比允许8，其它模式10；此项仅是排除空白，不取代肉眼。",
+      "preview_RGBmean": [
+        69.73,
+        82.57,
+        82.87
+      ]
+    },
+    {
+      "file": "02 I174 · 贴近历史正面.png",
+      "kind": "full",
+      "index": 2,
+      "mode": "I174",
+      "width": 3000,
+      "height": 2250,
+      "adaptive_max": 128,
+      "adaptive_threshold": 0.013000000268220901,
+      "adaptive_min": 12,
+      "engine": "CYCLES",
+      "device": "OPTIX",
+      "devices": [
+        [
+          "NVIDIA GeForce RTX 3060",
+          "OPTIX"
+        ]
+      ],
+      "scene_compute": "GPU",
+      "denoiser": "OPENIMAGEDENOISE",
+      "denoise_gpu": true,
+      "denoise_quality": "HIGH",
+      "elapsed": 39.812,
+      "source_sha256": "438ffb2b8dfe9e7a197190d86cad30787003629f446cc6353d4b5da139f4c86b",
+      "renderer_sha256": "83c749dd8909107bd765a734b3f4c869dad0b146c3556879890d0d69ab09ae9d",
+      "sha256": "12d2f90858320dd056b0e5abe338170fa8afce6f7906cf777e2eb8e1ffd47cba",
+      "revision": "R04",
+      "blender": "5.2.2 LTS",
+      "hidden_sections": [
+        "D0",
+        "C0",
+        "C1",
+        "C2",
+        "C3",
+        "P3",
+        "H9"
+      ],
+      "exposure": 0.11999999731779099,
+      "preview_std": 67.7,
+      "clarity_baseline": "近年屋盖白模浅灰低对比允许8，其它模式10；此项仅是排除空白，不取代肉眼。",
+      "preview_RGBmean": [
+        82.07,
+        88.2,
+        81.09
+      ]
+    },
+    {
+      "file": "03 校方独立斜照 · 回折与暖叶.png",
+      "kind": "full",
+      "index": 3,
+      "mode": "oblique",
+      "width": 3200,
+      "height": 2132,
+      "adaptive_max": 128,
+      "adaptive_threshold": 0.013000000268220901,
+      "adaptive_min": 12,
+      "engine": "CYCLES",
+      "device": "OPTIX",
+      "devices": [
+        [
+          "NVIDIA GeForce RTX 3060",
+          "OPTIX"
+        ]
+      ],
+      "scene_compute": "GPU",
+      "denoiser": "OPENIMAGEDENOISE",
+      "denoise_gpu": true,
+      "denoise_quality": "HIGH",
+      "elapsed": 40.068,
+      "source_sha256": "438ffb2b8dfe9e7a197190d86cad30787003629f446cc6353d4b5da139f4c86b",
+      "renderer_sha256": "83c749dd8909107bd765a734b3f4c869dad0b146c3556879890d0d69ab09ae9d",
+      "sha256": "5986d1620c32d4ffe45ce11a33d81a331e5413075b6d10b6605dbe5f74a4c880",
+      "revision": "R04",
+      "blender": "5.2.2 LTS",
+      "hidden_sections": [
+        "D0",
+        "C0",
+        "C1",
+        "C2",
+        "C3",
+        "P2"
+      ],
+      "exposure": 0.11999999731779099,
+      "preview_std": 66.166,
+      "clarity_baseline": "近年屋盖白模浅灰低对比允许8，其它模式10；此项仅是排除空白，不取代肉眼。",
+      "preview_RGBmean": [
+        72.06,
+        80.46,
+        74.99
+      ]
+    },
+    {
+      "file": "04 I174 证据裸看 · 同机位.png",
+      "kind": "full",
+      "index": 4,
+      "mode": "bare174",
+      "width": 3000,
+      "height": 2250,
+      "adaptive_max": 112,
+      "adaptive_threshold": 0.013000000268220901,
+      "adaptive_min": 12,
+      "engine": "CYCLES",
+      "device": "OPTIX",
+      "devices": [
+        [
+          "NVIDIA GeForce RTX 3060",
+          "OPTIX"
+        ]
+      ],
+      "scene_compute": "GPU",
+      "denoiser": "OPENIMAGEDENOISE",
+      "denoise_gpu": true,
+      "denoise_quality": "HIGH",
+      "elapsed": 25.239,
+      "source_sha256": "438ffb2b8dfe9e7a197190d86cad30787003629f446cc6353d4b5da139f4c86b",
+      "renderer_sha256": "83c749dd8909107bd765a734b3f4c869dad0b146c3556879890d0d69ab09ae9d",
+      "sha256": "bac192548454ba38cc8e39f46cc42651b3717dac4fc29076ee5e02a30f28dbe9",
+      "revision": "R04",
+      "blender": "5.2.2 LTS",
+      "hidden_sections": [
+        "D0",
+        "C0",
+        "C1",
+        "C2",
+        "C3",
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "H9"
+      ],
+      "exposure": 0.5600000023841858,
+      "preview_std": 66.274,
+      "clarity_baseline": "近年屋盖白模浅灰低对比允许8，其它模式10；此项仅是排除空白，不取代肉眼。",
+      "preview_RGBmean": [
+        156.1,
+        161.93,
+        160.88
+      ]
+    },
+    {
+      "file": "05 校方独立斜照 · 去树核对.png",
+      "kind": "full",
+      "index": 5,
+      "mode": "bare2008",
+      "width": 3200,
+      "height": 2132,
+      "adaptive_max": 112,
+      "adaptive_threshold": 0.013000000268220901,
+      "adaptive_min": 12,
+      "engine": "CYCLES",
+      "device": "OPTIX",
+      "devices": [
+        [
+          "NVIDIA GeForce RTX 3060",
+          "OPTIX"
+        ]
+      ],
+      "scene_compute": "GPU",
+      "denoiser": "OPENIMAGEDENOISE",
+      "denoise_gpu": true,
+      "denoise_quality": "HIGH",
+      "elapsed": 20.468,
+      "source_sha256": "438ffb2b8dfe9e7a197190d86cad30787003629f446cc6353d4b5da139f4c86b",
+      "renderer_sha256": "83c749dd8909107bd765a734b3f4c869dad0b146c3556879890d0d69ab09ae9d",
+      "sha256": "a0f3f8a3698ebc55e1a972c8fdd0e69dd2ec6a1565c3515607976fb41336f424",
+      "revision": "R04",
+      "blender": "5.2.2 LTS",
+      "hidden_sections": [
+        "D0",
+        "C0",
+        "C1",
+        "C2",
+        "C3",
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "exposure": 0.5600000023841858,
+      "preview_std": 62.68,
+      "clarity_baseline": "近年屋盖白模浅灰低对比允许8，其它模式10；此项仅是排除空白，不取代肉眼。",
+      "preview_RGBmean": [
+        172.3,
+        180.55,
+        183.77
+      ]
+    },
+    {
+      "file": "06 精看四券 · 石廊层次.png",
+      "kind": "full",
+      "index": 6,
+      "mode": "bare",
+      "width": 2880,
+      "height": 1800,
+      "adaptive_max": 128,
+      "adaptive_threshold": 0.013000000268220901,
+      "adaptive_min": 12,
+      "engine": "CYCLES",
+      "device": "OPTIX",
+      "devices": [
+        [
+          "NVIDIA GeForce RTX 3060",
+          "OPTIX"
+        ]
+      ],
+      "scene_compute": "GPU",
+      "denoiser": "OPENIMAGEDENOISE",
+      "denoise_gpu": true,
+      "denoise_quality": "HIGH",
+      "elapsed": 25.687,
+      "source_sha256": "438ffb2b8dfe9e7a197190d86cad30787003629f446cc6353d4b5da139f4c86b",
+      "renderer_sha256": "83c749dd8909107bd765a734b3f4c869dad0b146c3556879890d0d69ab09ae9d",
+      "sha256": "ac5e3141792ea48027bac56c899df6ef1fc74d986f3a77530cf02c96f2343617",
+      "revision": "R04",
+      "blender": "5.2.2 LTS",
+      "hidden_sections": [
+        "D0",
+        "C0",
+        "C1",
+        "C2",
+        "C3",
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "H9"
+      ],
+      "exposure": 0.11999999731779099,
+      "preview_std": 54.013,
+      "clarity_baseline": "近年屋盖白模浅灰低对比允许8，其它模式10；此项仅是排除空白，不取代肉眼。",
+      "preview_RGBmean": [
+        117.12,
+        119.91,
+        115.44
+      ]
+    },
+    {
+      "file": "07 回折独立券 · 弧不并数.png",
+      "kind": "full",
+      "index": 7,
+      "mode": "bare",
+      "width": 2560,
+      "height": 1660,
+      "adaptive_max": 128,
+      "adaptive_threshold": 0.013000000268220901,
+      "adaptive_min": 12,
+      "engine": "CYCLES",
+      "device": "OPTIX",
+      "devices": [
+        [
+          "NVIDIA GeForce RTX 3060",
+          "OPTIX"
+        ]
+      ],
+      "scene_compute": "GPU",
+      "denoiser": "OPENIMAGEDENOISE",
+      "denoise_gpu": true,
+      "denoise_quality": "HIGH",
+      "elapsed": 21.674,
+      "source_sha256": "438ffb2b8dfe9e7a197190d86cad30787003629f446cc6353d4b5da139f4c86b",
+      "renderer_sha256": "83c749dd8909107bd765a734b3f4c869dad0b146c3556879890d0d69ab09ae9d",
+      "sha256": "33cf96c5252eb8e37834e4395ef8e08b878d4c38c9614cd25d0a82ebfd701884",
+      "revision": "R04",
+      "blender": "5.2.2 LTS",
+      "hidden_sections": [
+        "D0",
+        "C0",
+        "C1",
+        "C2",
+        "C3",
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "H9"
+      ],
+      "exposure": 0.11999999731779099,
+      "preview_std": 50.297,
+      "clarity_baseline": "近年屋盖白模浅灰低对比允许8，其它模式10；此项仅是排除空白，不取代肉眼。",
+      "preview_RGBmean": [
+        108.07,
+        112.74,
+        108.5
+      ]
+    },
+    {
+      "file": "08 柱腰、方冠和石脚.png",
+      "kind": "full",
+      "index": 8,
+      "mode": "bare",
+      "width": 2560,
+      "height": 1800,
+      "adaptive_max": 112,
+      "adaptive_threshold": 0.013000000268220901,
+      "adaptive_min": 12,
+      "engine": "CYCLES",
+      "device": "OPTIX",
+      "devices": [
+        [
+          "NVIDIA GeForce RTX 3060",
+          "OPTIX"
+        ]
+      ],
+      "scene_compute": "GPU",
+      "denoiser": "OPENIMAGEDENOISE",
+      "denoise_gpu": true,
+      "denoise_quality": "HIGH",
+      "elapsed": 23.428,
+      "source_sha256": "438ffb2b8dfe9e7a197190d86cad30787003629f446cc6353d4b5da139f4c86b",
+      "renderer_sha256": "83c749dd8909107bd765a734b3f4c869dad0b146c3556879890d0d69ab09ae9d",
+      "sha256": "c49cd566dbd845628979e21366f5ceb6de22350d996d0e0a91b3c60a6a9a3702",
+      "revision": "R04",
+      "blender": "5.2.2 LTS",
+      "hidden_sections": [
+        "D0",
+        "C0",
+        "C1",
+        "C2",
+        "C3",
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "H9"
+      ],
+      "exposure": 0.11999999731779099,
+      "preview_std": 57.574,
+      "clarity_baseline": "近年屋盖白模浅灰低对比允许8，其它模式10；此项仅是排除空白，不取代肉眼。",
+      "preview_RGBmean": [
+        91.19,
+        95.36,
+        91.1
+      ]
+    },
+    {
+      "file": "09 灰木门前 · 只拍门廊.png",
+      "kind": "full",
+      "index": 9,
+      "mode": "shade",
+      "width": 2560,
+      "height": 1660,
+      "adaptive_max": 118,
+      "adaptive_threshold": 0.013000000268220901,
+      "adaptive_min": 12,
+      "engine": "CYCLES",
+      "device": "OPTIX",
+      "devices": [
+        [
+          "NVIDIA GeForce RTX 3060",
+          "OPTIX"
+        ]
+      ],
+      "scene_compute": "GPU",
+      "denoiser": "OPENIMAGEDENOISE",
+      "denoise_gpu": true,
+      "denoise_quality": "HIGH",
+      "elapsed": 23.513,
+      "source_sha256": "438ffb2b8dfe9e7a197190d86cad30787003629f446cc6353d4b5da139f4c86b",
+      "renderer_sha256": "83c749dd8909107bd765a734b3f4c869dad0b146c3556879890d0d69ab09ae9d",
+      "sha256": "9dbad16f1c60c79ed40ccfc407ad64ee9dbfb81892448d14611e15a16c094fe1",
+      "revision": "R04",
+      "blender": "5.2.2 LTS",
+      "hidden_sections": [
+        "D0",
+        "C0",
+        "C1",
+        "C2",
+        "C3",
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "H9"
+      ],
+      "exposure": 0.5600000023841858,
+      "preview_std": 56.812,
+      "clarity_baseline": "近年屋盖白模浅灰低对比允许8，其它模式10；此项仅是排除空白，不取代肉眼。",
+      "preview_RGBmean": [
+        106.98,
+        114.48,
+        112.1
+      ]
+    },
+    {
+      "file": "10 露台 · 栏板与三处栏扇.png",
+      "kind": "full",
+      "index": 10,
+      "mode": "bare",
+      "width": 2880,
+      "height": 1630,
+      "adaptive_max": 118,
+      "adaptive_threshold": 0.013000000268220901,
+      "adaptive_min": 12,
+      "engine": "CYCLES",
+      "device": "OPTIX",
+      "devices": [
+        [
+          "NVIDIA GeForce RTX 3060",
+          "OPTIX"
+        ]
+      ],
+      "scene_compute": "GPU",
+      "denoiser": "OPENIMAGEDENOISE",
+      "denoise_gpu": true,
+      "denoise_quality": "HIGH",
+      "elapsed": 21.84,
+      "source_sha256": "438ffb2b8dfe9e7a197190d86cad30787003629f446cc6353d4b5da139f4c86b",
+      "renderer_sha256": "83c749dd8909107bd765a734b3f4c869dad0b146c3556879890d0d69ab09ae9d",
+      "sha256": "75b2772e808420e6f3fd5d0fe4152e5ccc00b50f6d201758e8893e93bde380f0",
+      "revision": "R04",
+      "blender": "5.2.2 LTS",
+      "hidden_sections": [
+        "D0",
+        "C0",
+        "C1",
+        "C2",
+        "C3",
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "H9"
+      ],
+      "exposure": 0.11999999731779099,
+      "preview_std": 51.732,
+      "clarity_baseline": "近年屋盖白模浅灰低对比允许8，其它模式10；此项仅是排除空白，不取代肉眼。",
+      "preview_RGBmean": [
+        116.62,
+        120.08,
+        116.32
+      ]
+    },
+    {
+      "file": "11 右凸角 · 旧窗三片与浅檐.png",
+      "kind": "full",
+      "index": 11,
+      "mode": "bare",
+      "width": 2880,
+      "height": 1730,
+      "adaptive_max": 112,
+      "adaptive_threshold": 0.013000000268220901,
+      "adaptive_min": 12,
+      "engine": "CYCLES",
+      "device": "OPTIX",
+      "devices": [
+        [
+          "NVIDIA GeForce RTX 3060",
+          "OPTIX"
+        ]
+      ],
+      "scene_compute": "GPU",
+      "denoiser": "OPENIMAGEDENOISE",
+      "denoise_gpu": true,
+      "denoise_quality": "HIGH",
+      "elapsed": 22.434,
+      "source_sha256": "438ffb2b8dfe9e7a197190d86cad30787003629f446cc6353d4b5da139f4c86b",
+      "renderer_sha256": "83c749dd8909107bd765a734b3f4c869dad0b146c3556879890d0d69ab09ae9d",
+      "sha256": "7999d948b10abed7be145ac781f4afc20b89dbfabc8d45e291829b3ada4f32aa",
+      "revision": "R04",
+      "blender": "5.2.2 LTS",
+      "hidden_sections": [
+        "D0",
+        "C0",
+        "C1",
+        "C2",
+        "C3",
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "H9"
+      ],
+      "exposure": 0.11999999731779099,
+      "preview_std": 44.08,
+      "clarity_baseline": "近年屋盖白模浅灰低对比允许8，其它模式10；此项仅是排除空白，不取代肉眼。",
+      "preview_RGBmean": [
+        110.73,
+        113.91,
+        109.4
+      ]
+    },
+    {
+      "file": "12 背退翼 · 三处弧窗.png",
+      "kind": "full",
+      "index": 12,
+      "mode": "bare",
+      "width": 2688,
+      "height": 1750,
+      "adaptive_max": 112,
+      "adaptive_threshold": 0.013000000268220901,
+      "adaptive_min": 12,
+      "engine": "CYCLES",
+      "device": "OPTIX",
+      "devices": [
+        [
+          "NVIDIA GeForce RTX 3060",
+          "OPTIX"
+        ]
+      ],
+      "scene_compute": "GPU",
+      "denoiser": "OPENIMAGEDENOISE",
+      "denoise_gpu": true,
+      "denoise_quality": "HIGH",
+      "elapsed": 20.162,
+      "source_sha256": "438ffb2b8dfe9e7a197190d86cad30787003629f446cc6353d4b5da139f4c86b",
+      "renderer_sha256": "83c749dd8909107bd765a734b3f4c869dad0b146c3556879890d0d69ab09ae9d",
+      "sha256": "8c470c1bbf1440c0900234b0aee976a6b0b4f69caeec5703ec6944b508dfb060",
+      "revision": "R04",
+      "blender": "5.2.2 LTS",
+      "hidden_sections": [
+        "D0",
+        "C0",
+        "C1",
+        "C2",
+        "C3",
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "H9"
+      ],
+      "exposure": 0.11999999731779099,
+      "preview_std": 45.411,
+      "clarity_baseline": "近年屋盖白模浅灰低对比允许8，其它模式10；此项仅是排除空白，不取代肉眼。",
+      "preview_RGBmean": [
+        103.22,
+        110.27,
+        108.73
+      ]
+    },
+    {
+      "file": "13 上挑檐 · 木腹中的暗矩形.png",
+      "kind": "full",
+      "index": 13,
+      "mode": "shade",
+      "width": 2560,
+      "height": 1600,
+      "adaptive_max": 112,
+      "adaptive_threshold": 0.013000000268220901,
+      "adaptive_min": 12,
+      "engine": "CYCLES",
+      "device": "OPTIX",
+      "devices": [
+        [
+          "NVIDIA GeForce RTX 3060",
+          "OPTIX"
+        ]
+      ],
+      "scene_compute": "GPU",
+      "denoiser": "OPENIMAGEDENOISE",
+      "denoise_gpu": true,
+      "denoise_quality": "HIGH",
+      "elapsed": 13.922,
+      "source_sha256": "438ffb2b8dfe9e7a197190d86cad30787003629f446cc6353d4b5da139f4c86b",
+      "renderer_sha256": "83c749dd8909107bd765a734b3f4c869dad0b146c3556879890d0d69ab09ae9d",
+      "sha256": "f5c74eab119d9455264b0828bbf3007427ba961ddb3f1612b18124506c1cc279",
+      "revision": "R04",
+      "blender": "5.2.2 LTS",
+      "hidden_sections": [
+        "D0",
+        "C0",
+        "C1",
+        "C2",
+        "C3",
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "H9"
+      ],
+      "exposure": 0.5600000023841858,
+      "preview_std": 52.638,
+      "clarity_baseline": "近年屋盖白模浅灰低对比允许8，其它模式10；此项仅是排除空白，不取代肉眼。",
+      "preview_RGBmean": [
+        108.21,
+        125.85,
+        141.79
+      ]
+    },
+    {
+      "file": "14 宽梯与平台 · 只复原可辨段.png",
+      "kind": "full",
+      "index": 14,
+      "mode": "bare",
+      "width": 2880,
+      "height": 1575,
+      "adaptive_max": 112,
+      "adaptive_threshold": 0.013000000268220901,
+      "adaptive_min": 12,
+      "engine": "CYCLES",
+      "device": "OPTIX",
+      "devices": [
+        [
+          "NVIDIA GeForce RTX 3060",
+          "OPTIX"
+        ]
+      ],
+      "scene_compute": "GPU",
+      "denoiser": "OPENIMAGEDENOISE",
+      "denoise_gpu": true,
+      "denoise_quality": "HIGH",
+      "elapsed": 19.793,
+      "source_sha256": "438ffb2b8dfe9e7a197190d86cad30787003629f446cc6353d4b5da139f4c86b",
+      "renderer_sha256": "83c749dd8909107bd765a734b3f4c869dad0b146c3556879890d0d69ab09ae9d",
+      "sha256": "2f06145c46737bdc5a17ce9c870e52580105397312af74f8db7737f3b0e95963",
+      "revision": "R04",
+      "blender": "5.2.2 LTS",
+      "hidden_sections": [
+        "D0",
+        "C0",
+        "C1",
+        "C2",
+        "C3",
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "H9"
+      ],
+      "exposure": 0.11999999731779099,
+      "preview_std": 50.012,
+      "clarity_baseline": "近年屋盖白模浅灰低对比允许8，其它模式10；此项仅是排除空白，不取代肉眼。",
+      "preview_RGBmean": [
+        126.34,
+        132.38,
+        124.39
+      ]
+    },
+    {
+      "file": "15 窄阶 · 两道斜压顶.png",
+      "kind": "full",
+      "index": 15,
+      "mode": "bare",
+      "width": 2720,
+      "height": 1785,
+      "adaptive_max": 112,
+      "adaptive_threshold": 0.013000000268220901,
+      "adaptive_min": 12,
+      "engine": "CYCLES",
+      "device": "OPTIX",
+      "devices": [
+        [
+          "NVIDIA GeForce RTX 3060",
+          "OPTIX"
+        ]
+      ],
+      "scene_compute": "GPU",
+      "denoiser": "OPENIMAGEDENOISE",
+      "denoise_gpu": true,
+      "denoise_quality": "HIGH",
+      "elapsed": 15.775,
+      "source_sha256": "438ffb2b8dfe9e7a197190d86cad30787003629f446cc6353d4b5da139f4c86b",
+      "renderer_sha256": "83c749dd8909107bd765a734b3f4c869dad0b146c3556879890d0d69ab09ae9d",
+      "sha256": "8ff225013dcfefe305e960d5a44df8493975829671e090d3320aefbfb9e31b17",
+      "revision": "R04",
+      "blender": "5.2.2 LTS",
+      "hidden_sections": [
+        "D0",
+        "C0",
+        "C1",
+        "C2",
+        "C3",
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "H9"
+      ],
+      "exposure": 0.11999999731779099,
+      "preview_std": 35.677,
+      "clarity_baseline": "近年屋盖白模浅灰低对比允许8，其它模式10；此项仅是排除空白，不取代肉眼。",
+      "preview_RGBmean": [
+        163.54,
+        167.06,
+        159.04
+      ]
+    },
+    {
+      "file": "16 夹墙 · 参差旧石接缝.png",
+      "kind": "full",
+      "index": 16,
+      "mode": "bare",
+      "width": 2400,
+      "height": 1600,
+      "adaptive_max": 104,
+      "adaptive_threshold": 0.013000000268220901,
+      "adaptive_min": 12,
+      "engine": "CYCLES",
+      "device": "OPTIX",
+      "devices": [
+        [
+          "NVIDIA GeForce RTX 3060",
+          "OPTIX"
+        ]
+      ],
+      "scene_compute": "GPU",
+      "denoiser": "OPENIMAGEDENOISE",
+      "denoise_gpu": true,
+      "denoise_quality": "HIGH",
+      "elapsed": 11.015,
+      "source_sha256": "438ffb2b8dfe9e7a197190d86cad30787003629f446cc6353d4b5da139f4c86b",
+      "renderer_sha256": "83c749dd8909107bd765a734b3f4c869dad0b146c3556879890d0d69ab09ae9d",
+      "sha256": "3d7a2796be6cab62d07268bec2a45f7371f1d27a8654f64ce63a1bf1bfea669c",
+      "revision": "R04",
+      "blender": "5.2.2 LTS",
+      "hidden_sections": [
+        "D0",
+        "C0",
+        "C1",
+        "C2",
+        "C3",
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "H9"
+      ],
+      "exposure": 0.11999999731779099,
+      "preview_std": 40.6,
+      "clarity_baseline": "近年屋盖白模浅灰低对比允许8，其它模式10；此项仅是排除空白，不取代肉眼。",
+      "preview_RGBmean": [
+        154.46,
+        158.09,
+        152.29
+      ]
+    },
+    {
+      "file": "17 四期屋盖 · 米制真俯.png",
+      "kind": "full",
+      "index": 17,
+      "mode": "roof",
+      "width": 3500,
+      "height": 1650,
+      "adaptive_max": 112,
+      "adaptive_threshold": 0.013000000268220901,
+      "adaptive_min": 12,
+      "engine": "CYCLES",
+      "device": "OPTIX",
+      "devices": [
+        [
+          "NVIDIA GeForce RTX 3060",
+          "OPTIX"
+        ]
+      ],
+      "scene_compute": "GPU",
+      "denoiser": "OPENIMAGEDENOISE",
+      "denoise_gpu": true,
+      "denoise_quality": "HIGH",
+      "elapsed": 9.321,
+      "source_sha256": "438ffb2b8dfe9e7a197190d86cad30787003629f446cc6353d4b5da139f4c86b",
+      "renderer_sha256": "83c749dd8909107bd765a734b3f4c869dad0b146c3556879890d0d69ab09ae9d",
+      "sha256": "8322e79e8d3f978f492be546d6f1a1128b4df08ba2cb3bf1848d67735bf3f55a",
+      "revision": "R04",
+      "blender": "5.2.2 LTS",
+      "hidden_sections": [
+        "H0",
+        "H1",
+        "H2",
+        "H3",
+        "H4",
+        "H5",
+        "H6",
+        "H7",
+        "H8",
+        "H9",
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P3"
+      ],
+      "exposure": 0.11999999731779099,
+      "preview_std": 35.535,
+      "clarity_baseline": "近年屋盖白模浅灰低对比允许8，其它模式10；此项仅是排除空白，不取代肉眼。",
+      "preview_RGBmean": [
+        183.78,
+        173.05,
+        170.15
+      ]
+    },
+    {
+      "file": "18 西半交脊与短段 · 近年屋盖.png",
+      "kind": "full",
+      "index": 18,
+      "mode": "roof",
+      "width": 3000,
+      "height": 1710,
+      "adaptive_max": 112,
+      "adaptive_threshold": 0.013000000268220901,
+      "adaptive_min": 12,
+      "engine": "CYCLES",
+      "device": "OPTIX",
+      "devices": [
+        [
+          "NVIDIA GeForce RTX 3060",
+          "OPTIX"
+        ]
+      ],
+      "scene_compute": "GPU",
+      "denoiser": "OPENIMAGEDENOISE",
+      "denoise_gpu": true,
+      "denoise_quality": "HIGH",
+      "elapsed": 11.213,
+      "source_sha256": "438ffb2b8dfe9e7a197190d86cad30787003629f446cc6353d4b5da139f4c86b",
+      "renderer_sha256": "83c749dd8909107bd765a734b3f4c869dad0b146c3556879890d0d69ab09ae9d",
+      "sha256": "6835fcddb014f4fcf1ba8bf926cc9d279884c2ca0d928e09826adbd75f3c3656",
+      "revision": "R04",
+      "blender": "5.2.2 LTS",
+      "hidden_sections": [
+        "H0",
+        "H1",
+        "H2",
+        "H3",
+        "H4",
+        "H5",
+        "H6",
+        "H7",
+        "H8",
+        "H9",
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P3"
+      ],
+      "exposure": 0.11999999731779099,
+      "preview_std": 31.116,
+      "clarity_baseline": "近年屋盖白模浅灰低对比允许8，其它模式10；此项仅是排除空白，不取代肉眼。",
+      "preview_RGBmean": [
+        186.19,
+        172.13,
+        167.3
+      ]
+    },
+    {
+      "file": "19 东部长坡 · 橙灰瓦级.png",
+      "kind": "full",
+      "index": 19,
+      "mode": "roof",
+      "width": 2688,
+      "height": 1612,
+      "adaptive_max": 108,
+      "adaptive_threshold": 0.013000000268220901,
+      "adaptive_min": 12,
+      "engine": "CYCLES",
+      "device": "OPTIX",
+      "devices": [
+        [
+          "NVIDIA GeForce RTX 3060",
+          "OPTIX"
+        ]
+      ],
+      "scene_compute": "GPU",
+      "denoiser": "OPENIMAGEDENOISE",
+      "denoise_gpu": true,
+      "denoise_quality": "HIGH",
+      "elapsed": 12.857,
+      "source_sha256": "438ffb2b8dfe9e7a197190d86cad30787003629f446cc6353d4b5da139f4c86b",
+      "renderer_sha256": "83c749dd8909107bd765a734b3f4c869dad0b146c3556879890d0d69ab09ae9d",
+      "sha256": "a3582a8121e51b1ed45254b33a8c45c684d27bde6f942fec7605aeed962efabb",
+      "revision": "R04",
+      "blender": "5.2.2 LTS",
+      "hidden_sections": [
+        "H0",
+        "H1",
+        "H2",
+        "H3",
+        "H4",
+        "H5",
+        "H6",
+        "H7",
+        "H8",
+        "H9",
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P3"
+      ],
+      "exposure": 0.11999999731779099,
+      "preview_std": 34.039,
+      "clarity_baseline": "近年屋盖白模浅灰低对比允许8，其它模式10；此项仅是排除空白，不取代肉眼。",
+      "preview_RGBmean": [
+        184.67,
+        153.22,
+        142.06
+      ]
+    },
+    {
+      "file": "20 错檐收口 · 瓦与灰脊帽.png",
+      "kind": "full",
+      "index": 20,
+      "mode": "roof",
+      "width": 2560,
+      "height": 1660,
+      "adaptive_max": 116,
+      "adaptive_threshold": 0.013000000268220901,
+      "adaptive_min": 12,
+      "engine": "CYCLES",
+      "device": "OPTIX",
+      "devices": [
+        [
+          "NVIDIA GeForce RTX 3060",
+          "OPTIX"
+        ]
+      ],
+      "scene_compute": "GPU",
+      "denoiser": "OPENIMAGEDENOISE",
+      "denoise_gpu": true,
+      "denoise_quality": "HIGH",
+      "elapsed": 16.109,
+      "source_sha256": "438ffb2b8dfe9e7a197190d86cad30787003629f446cc6353d4b5da139f4c86b",
+      "renderer_sha256": "83c749dd8909107bd765a734b3f4c869dad0b146c3556879890d0d69ab09ae9d",
+      "sha256": "c087537ab49c4ebed84578c85919a1ae68058648dbc3b7540427e5ee529637cb",
+      "revision": "R04",
+      "blender": "5.2.2 LTS",
+      "hidden_sections": [
+        "H0",
+        "H1",
+        "H2",
+        "H3",
+        "H4",
+        "H5",
+        "H6",
+        "H7",
+        "H8",
+        "H9",
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P3"
+      ],
+      "exposure": 0.11999999731779099,
+      "preview_std": 39.943,
+      "clarity_baseline": "近年屋盖白模浅灰低对比允许8，其它模式10；此项仅是排除空白，不取代肉眼。",
+      "preview_RGBmean": [
+        167.96,
+        128.65,
+        116.47
+      ]
+    },
+    {
+      "file": "21 不定背窗 · 只核全壳轮廓.png",
+      "kind": "full",
+      "index": 21,
+      "mode": "rear",
+      "width": 3200,
+      "height": 1536,
+      "adaptive_max": 108,
+      "adaptive_threshold": 0.013000000268220901,
+      "adaptive_min": 12,
+      "engine": "CYCLES",
+      "device": "OPTIX",
+      "devices": [
+        [
+          "NVIDIA GeForce RTX 3060",
+          "OPTIX"
+        ]
+      ],
+      "scene_compute": "GPU",
+      "denoiser": "OPENIMAGEDENOISE",
+      "denoise_gpu": true,
+      "denoise_quality": "HIGH",
+      "elapsed": 10.403,
+      "source_sha256": "438ffb2b8dfe9e7a197190d86cad30787003629f446cc6353d4b5da139f4c86b",
+      "renderer_sha256": "83c749dd8909107bd765a734b3f4c869dad0b146c3556879890d0d69ab09ae9d",
+      "sha256": "56a86dbc617fe19047e24e67657cf39dbc436d209a0c6ade265399a32a0ce19c",
+      "revision": "R04",
+      "blender": "5.2.2 LTS",
+      "hidden_sections": [
+        "H0",
+        "H1",
+        "H2",
+        "H3",
+        "H4",
+        "H5",
+        "H6",
+        "H7",
+        "H8",
+        "H9",
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P3"
+      ],
+      "exposure": 0.11999999731779099,
+      "preview_std": 23.441,
+      "clarity_baseline": "近年屋盖白模浅灰低对比允许8，其它模式10；此项仅是排除空白，不取代肉眼。",
+      "preview_RGBmean": [
+        183.27,
+        179.03,
+        175.7
+      ]
+    },
+    {
+      "file": "22 不黏东邻 · 两端关系.png",
+      "kind": "full",
+      "index": 22,
+      "mode": "roof",
+      "width": 2880,
+      "height": 1575,
+      "adaptive_max": 108,
+      "adaptive_threshold": 0.013000000268220901,
+      "adaptive_min": 12,
+      "engine": "CYCLES",
+      "device": "OPTIX",
+      "devices": [
+        [
+          "NVIDIA GeForce RTX 3060",
+          "OPTIX"
+        ]
+      ],
+      "scene_compute": "GPU",
+      "denoiser": "OPENIMAGEDENOISE",
+      "denoise_gpu": true,
+      "denoise_quality": "HIGH",
+      "elapsed": 5.747,
+      "source_sha256": "438ffb2b8dfe9e7a197190d86cad30787003629f446cc6353d4b5da139f4c86b",
+      "renderer_sha256": "83c749dd8909107bd765a734b3f4c869dad0b146c3556879890d0d69ab09ae9d",
+      "sha256": "9f49315461156ef1167efe5960b3ad7cd102277f0418ade13633c0190fae82c7",
+      "revision": "R04",
+      "blender": "5.2.2 LTS",
+      "hidden_sections": [
+        "H0",
+        "H1",
+        "H2",
+        "H3",
+        "H4",
+        "H5",
+        "H6",
+        "H7",
+        "H8",
+        "H9",
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P3"
+      ],
+      "exposure": 0.11999999731779099,
+      "preview_std": 33.658,
+      "clarity_baseline": "近年屋盖白模浅灰低对比允许8，其它模式10；此项仅是排除空白，不取代肉眼。",
+      "preview_RGBmean": [
+        183.93,
+        180.33,
+        180.23
+      ]
+    },
+    {
+      "file": "23 白模 · 历史拱廊结构.png",
+      "kind": "full",
+      "index": 23,
+      "mode": "clay",
+      "width": 3000,
+      "height": 1688,
+      "adaptive_max": 112,
+      "adaptive_threshold": 0.013000000268220901,
+      "adaptive_min": 12,
+      "engine": "CYCLES",
+      "device": "OPTIX",
+      "devices": [
+        [
+          "NVIDIA GeForce RTX 3060",
+          "OPTIX"
+        ]
+      ],
+      "scene_compute": "GPU",
+      "denoiser": "OPENIMAGEDENOISE",
+      "denoise_gpu": true,
+      "denoise_quality": "HIGH",
+      "elapsed": 21.504,
+      "source_sha256": "438ffb2b8dfe9e7a197190d86cad30787003629f446cc6353d4b5da139f4c86b",
+      "renderer_sha256": "83c749dd8909107bd765a734b3f4c869dad0b146c3556879890d0d69ab09ae9d",
+      "sha256": "28a43b6c6f5a884d0f1dd17467c1e4e3cb4cda84d6a060215fa5c2981d4d2a67",
+      "revision": "R04",
+      "blender": "5.2.2 LTS",
+      "hidden_sections": [
+        "D0",
+        "C0",
+        "C1",
+        "C2",
+        "C3",
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "H9"
+      ],
+      "exposure": -0.5799999833106995,
+      "preview_std": 18.79,
+      "clarity_baseline": "近年屋盖白模浅灰低对比允许8，其它模式10；此项仅是排除空白，不取代肉眼。",
+      "preview_RGBmean": [
+        182.76,
+        183.49,
+        182.03
+      ]
+    },
+    {
+      "file": "24 白模 · 现势屋盖分块.png",
+      "kind": "full",
+      "index": 24,
+      "mode": "roofclay",
+      "width": 2880,
+      "height": 1620,
+      "adaptive_max": 104,
+      "adaptive_threshold": 0.013000000268220901,
+      "adaptive_min": 12,
+      "engine": "CYCLES",
+      "device": "OPTIX",
+      "devices": [
+        [
+          "NVIDIA GeForce RTX 3060",
+          "OPTIX"
+        ]
+      ],
+      "scene_compute": "GPU",
+      "denoiser": "OPENIMAGEDENOISE",
+      "denoise_gpu": true,
+      "denoise_quality": "HIGH",
+      "elapsed": 8.01,
+      "source_sha256": "438ffb2b8dfe9e7a197190d86cad30787003629f446cc6353d4b5da139f4c86b",
+      "renderer_sha256": "83c749dd8909107bd765a734b3f4c869dad0b146c3556879890d0d69ab09ae9d",
+      "sha256": "83a1083fa0c8e48508673cc305ebdc46456a89cc4f2291d8a87741fab5745223",
+      "revision": "R04",
+      "blender": "5.2.2 LTS",
+      "hidden_sections": [
+        "H0",
+        "H1",
+        "H2",
+        "H3",
+        "H4",
+        "H5",
+        "H6",
+        "H7",
+        "H8",
+        "H9",
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P3"
+      ],
+      "exposure": -0.5799999833106995,
+      "preview_std": 9.74,
+      "clarity_baseline": "近年屋盖白模浅灰低对比允许8，其它模式10；此项仅是排除空白，不取代肉眼。",
+      "preview_RGBmean": [
+        176.42,
+        179.91,
+        181.05
+      ]
+    },
+    {
+      "file": "25 历史窗格 · 浅扇和青砖.png",
+      "kind": "full",
+      "index": 25,
+      "mode": "bare",
+      "width": 2400,
+      "height": 1600,
+      "adaptive_max": 108,
+      "adaptive_threshold": 0.013000000268220901,
+      "adaptive_min": 12,
+      "engine": "CYCLES",
+      "device": "OPTIX",
+      "devices": [
+        [
+          "NVIDIA GeForce RTX 3060",
+          "OPTIX"
+        ]
+      ],
+      "scene_compute": "GPU",
+      "denoiser": "OPENIMAGEDENOISE",
+      "denoise_gpu": true,
+      "denoise_quality": "HIGH",
+      "elapsed": 15.192,
+      "source_sha256": "438ffb2b8dfe9e7a197190d86cad30787003629f446cc6353d4b5da139f4c86b",
+      "renderer_sha256": "83c749dd8909107bd765a734b3f4c869dad0b146c3556879890d0d69ab09ae9d",
+      "sha256": "c2e095345804025d84709cd9574371c82351398bb61c5b10a6967ce7597f2056",
+      "revision": "R04",
+      "blender": "5.2.2 LTS",
+      "hidden_sections": [
+        "D0",
+        "C0",
+        "C1",
+        "C2",
+        "C3",
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "H9"
+      ],
+      "exposure": 0.11999999731779099,
+      "preview_std": 36.011,
+      "clarity_baseline": "近年屋盖白模浅灰低对比允许8，其它模式10；此项仅是排除空白，不取代肉眼。",
+      "preview_RGBmean": [
+        109.35,
+        116.26,
+        111.2
+      ]
+    },
+    {
+      "file": "26 弧券的倒肚和阴口.png",
+      "kind": "full",
+      "index": 26,
+      "mode": "shade",
+      "width": 2560,
+      "height": 1680,
+      "adaptive_max": 112,
+      "adaptive_threshold": 0.013000000268220901,
+      "adaptive_min": 12,
+      "engine": "CYCLES",
+      "device": "OPTIX",
+      "devices": [
+        [
+          "NVIDIA GeForce RTX 3060",
+          "OPTIX"
+        ]
+      ],
+      "scene_compute": "GPU",
+      "denoiser": "OPENIMAGEDENOISE",
+      "denoise_gpu": true,
+      "denoise_quality": "HIGH",
+      "elapsed": 21.947,
+      "source_sha256": "438ffb2b8dfe9e7a197190d86cad30787003629f446cc6353d4b5da139f4c86b",
+      "renderer_sha256": "83c749dd8909107bd765a734b3f4c869dad0b146c3556879890d0d69ab09ae9d",
+      "sha256": "7d940d445f6e206da9316d6342f1b688a6124045f747f1a94cbd8da5fecdf387",
+      "revision": "R04",
+      "blender": "5.2.2 LTS",
+      "hidden_sections": [
+        "D0",
+        "C0",
+        "C1",
+        "C2",
+        "C3",
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "H9"
+      ],
+      "exposure": 0.5600000023841858,
+      "preview_std": 62.717,
+      "clarity_baseline": "近年屋盖白模浅灰低对比允许8，其它模式10；此项仅是排除空白，不取代肉眼。",
+      "preview_RGBmean": [
+        115.93,
+        120.48,
+        116.13
+      ]
+    },
+    {
+      "file": "27 两楼不混 · 低斜光样景.png",
+      "kind": "full",
+      "index": 27,
+      "mode": "late",
+      "width": 3200,
+      "height": 1800,
+      "adaptive_max": 128,
+      "adaptive_threshold": 0.013000000268220901,
+      "adaptive_min": 12,
+      "engine": "CYCLES",
+      "device": "OPTIX",
+      "devices": [
+        [
+          "NVIDIA GeForce RTX 3060",
+          "OPTIX"
+        ]
+      ],
+      "scene_compute": "GPU",
+      "denoiser": "OPENIMAGEDENOISE",
+      "denoise_gpu": true,
+      "denoise_quality": "HIGH",
+      "elapsed": 27.628,
+      "source_sha256": "438ffb2b8dfe9e7a197190d86cad30787003629f446cc6353d4b5da139f4c86b",
+      "renderer_sha256": "83c749dd8909107bd765a734b3f4c869dad0b146c3556879890d0d69ab09ae9d",
+      "sha256": "e0ee2c52098aeac4b8259bca2bcd48faa1dfcc839fa82bb5ccd4dc4127b641c5",
+      "revision": "R04",
+      "blender": "5.2.2 LTS",
+      "hidden_sections": [
+        "D0",
+        "C0",
+        "C1",
+        "C2",
+        "C3",
+        "P3",
+        "H9"
+      ],
+      "exposure": 0.2199999988079071,
+      "preview_std": 52.684,
+      "clarity_baseline": "近年屋盖白模浅灰低对比允许8，其它模式10；此项仅是排除空白，不取代肉眼。",
+      "preview_RGBmean": [
+        72.35,
+        77.99,
+        74.24
+      ]
+    },
+    {
+      "file": "28 北侧试立面 · 历史件和弱证段.png",
+      "kind": "full",
+      "index": 28,
+      "mode": "historicall",
+      "width": 3600,
+      "height": 1350,
+      "adaptive_max": 112,
+      "adaptive_threshold": 0.013000000268220901,
+      "adaptive_min": 12,
+      "engine": "CYCLES",
+      "device": "OPTIX",
+      "devices": [
+        [
+          "NVIDIA GeForce RTX 3060",
+          "OPTIX"
+        ]
+      ],
+      "scene_compute": "GPU",
+      "denoiser": "OPENIMAGEDENOISE",
+      "denoise_gpu": true,
+      "denoise_quality": "HIGH",
+      "elapsed": 10.201,
+      "source_sha256": "438ffb2b8dfe9e7a197190d86cad30787003629f446cc6353d4b5da139f4c86b",
+      "renderer_sha256": "83c749dd8909107bd765a734b3f4c869dad0b146c3556879890d0d69ab09ae9d",
+      "sha256": "c6fd1b655b8832805ad834d862025c7ada5260982e18186daeb7a371bdd2c5bc",
+      "revision": "R04",
+      "blender": "5.2.2 LTS",
+      "hidden_sections": [
+        "D0",
+        "C0",
+        "C1",
+        "C2",
+        "C3",
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "H9"
+      ],
+      "exposure": 0.11999999731779099,
+      "preview_std": 38.531,
+      "clarity_baseline": "近年屋盖白模浅灰低对比允许8，其它模式10；此项仅是排除空白，不取代肉眼。",
+      "preview_RGBmean": [
+        169.85,
+        172.44,
+        171.88
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10702 @@
+{
+ "collection": "07｜湖南师大 · 江湾体育馆（独立外壳）",
+ "anchor": "07｜校园锚 · 仅平移",
+ "draft": "07｜局部施工轴 · 转角已含",
+ "geom": {
+  "origin": [
+   112.9439,
+   28.19045
+  ],
+  "lonlat": [
+   [
+    112.9438975,
+    28.1886485
+   ],
+   [
+    112.9434105,
+    28.1886315
+   ],
+   [
+    112.9434175,
+    28.1884752
+   ],
+   [
+    112.9432519,
+    28.1884694
+   ],
+   [
+    112.9432826,
+    28.1877907
+   ],
+   [
+    112.943935,
+    28.1878136
+   ],
+   [
+    112.9438975,
+    28.1886485
+   ]
+  ],
+  "source": {
+   "building": "yes",
+   "check_date": "2023-7-14",
+   "leisure": "sports_hall",
+   "name": "江湾体育场",
+   "operator": "湖南师范大学"
+  },
+  "xy": [
+   [
+    -0.24547508987581068,
+    -199.6467591229089
+   ],
+   [
+    -48.06403026299139,
+    -201.53064462179006
+   ],
+   [
+    -47.37676880596701,
+    -218.85220379968405
+   ],
+   [
+    -63.63706843446295,
+    -219.4948984922171
+   ],
+   [
+    -60.62301215471413,
+    -294.71013887633603
+   ],
+   [
+    3.436677961507556,
+    -292.1724577575486
+   ],
+   [
+    -0.24547508987581068,
+    -199.6467591229089
+   ]
+  ],
+  "axis": [
+   [
+    64.12756611565428,
+    -17.32333707088146
+   ],
+   [
+    16.27191717915075,
+    -17.333742998155977
+   ],
+   [
+    16.272995986865364,
+    0.001444901020905027
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.034428609499069986,
+    75.27559854274915
+   ],
+   [
+    64.14436327837079,
+    75.27559854274915
+   ],
+   [
+    64.12756611565428,
+    -17.32333707088146
+   ]
+  ],
+  "heading": 2.2685472172125913,
+  "anchor": [
+   -30.100195236477695,
+   -247.17844899962245
+  ],
+  "axis_anchor": [
+   32.41478394635351,
+   28.989353464764058
+  ],
+  "roofXY": [
+   [
+    376.9830968827009,
+    84.74713347107172
+   ],
+   [
+    195.41633707284927,
+    91.93805704265833
+   ],
+   [
+    198.02612622082233,
+    158.05220077186823
+   ],
+   [
+    136.2859713435173,
+    160.5055708438158
+   ],
+   [
+    147.73176091909409,
+    447.5912501886487
+   ],
+   [
+    390.9641102254391,
+    437.9047290533781
+   ],
+   [
+    376.9830968827009,
+    84.74713347107172
+   ]
+  ],
+  "osm_sha": "a025371f5d7c503c4d2e8ea387a6d9f548b6447e16c1586391b20218f92ebe4e"
+ },
+ "records": [
+  {
+   "group": "Wg",
+   "ob": "A · 顶压、窗台与排水折边",
+   "verts": 56,
+   "polygons": 42,
+   "solids": 7
+  },
+  {
+   "group": "Wg",
+   "ob": "B · 顶压、窗台与排水折边",
+   "verts": 56,
+   "polygons": 42,
+   "solids": 7
+  },
+  {
+   "group": "Wg",
+   "ob": "C · 顶压、窗台与排水折边",
+   "verts": 56,
+   "polygons": 42,
+   "solids": 7
+  },
+  {
+   "group": "Wg",
+   "ob": "D · 顶压、窗台与排水折边",
+   "verts": 56,
+   "polygons": 42,
+   "solids": 7
+  },
+  {
+   "group": "Wg",
+   "ob": "E · 顶压、窗台与排水折边",
+   "verts": 56,
+   "polygons": 42,
+   "solids": 7
+  },
+  {
+   "group": "Ng",
+   "ob": "上檐内 · 局部遮背与截口",
+   "verts": 192,
+   "polygons": 144,
+   "solids": 24
+  },
+  {
+   "group": "Re",
+   "ob": "东侧小间 · 压边和百叶",
+   "verts": 200,
+   "polygons": 150,
+   "solids": 25
+  },
+  {
+   "group": "Re",
+   "ob": "东侧小间 · 方箱与阴影缝",
+   "verts": 16,
+   "polygons": 12,
+   "solids": 2
+  },
+  {
+   "group": "Gt",
+   "ob": "东侧暂平",
+   "verts": 5824,
+   "polygons": 4368,
+   "solids": 728
+  },
+  {
+   "group": "Lo",
+   "ob": "东地坪带 · 未见窗排 · 分板",
+   "verts": 10720,
+   "polygons": 8040,
+   "solids": 1340
+  },
+  {
+   "group": "Lo",
+   "ob": "东地坪带 · 未见窗排 · 背托",
+   "verts": 1072,
+   "polygons": 804,
+   "solids": 134
+  },
+  {
+   "group": "Lo",
+   "ob": "东端 · 临时踢脚与压缝",
+   "verts": 16,
+   "polygons": 12,
+   "solids": 2
+  },
+  {
+   "group": "Re",
+   "ob": "东边遮罩 · 压边和百叶",
+   "verts": 160,
+   "polygons": 120,
+   "solids": 20
+  },
+  {
+   "group": "Re",
+   "ob": "东边遮罩 · 方箱与阴影缝",
+   "verts": 16,
+   "polygons": 12,
+   "solids": 2
+  },
+  {
+   "group": "E",
+   "ob": "东面 01 · 上段 · 分板",
+   "verts": 576,
+   "polygons": 432,
+   "solids": 72
+  },
+  {
+   "group": "E",
+   "ob": "东面 01 · 上段 · 收边",
+   "verts": 96,
+   "polygons": 72,
+   "solids": 12
+  },
+  {
+   "group": "E",
+   "ob": "东面 01 · 上段 · 背托",
+   "verts": 48,
+   "polygons": 36,
+   "solids": 6
+  },
+  {
+   "group": "E",
+   "ob": "东面 01 · 暗折框",
+   "verts": 64,
+   "polygons": 48,
+   "solids": 8
+  },
+  {
+   "group": "E",
+   "ob": "东面 02 · 上段 · 分板",
+   "verts": 576,
+   "polygons": 432,
+   "solids": 72
+  },
+  {
+   "group": "E",
+   "ob": "东面 02 · 上段 · 收边",
+   "verts": 96,
+   "polygons": 72,
+   "solids": 12
+  },
+  {
+   "group": "E",
+   "ob": "东面 02 · 上段 · 背托",
+   "verts": 48,
+   "polygons": 36,
+   "solids": 6
+  },
+  {
+   "group": "E",
+   "ob": "东面 02 · 暗折框",
+   "verts": 64,
+   "polygons": 48,
+   "solids": 8
+  },
+  {
+   "group": "E",
+   "ob": "东面 03 · 上段 · 分板",
+   "verts": 480,
+   "polygons": 360,
+   "solids": 60
+  },
+  {
+   "group": "E",
+   "ob": "东面 03 · 上段 · 收边",
+   "verts": 80,
+   "polygons": 60,
+   "solids": 10
+  },
+  {
+   "group": "E",
+   "ob": "东面 03 · 上段 · 背托",
+   "verts": 40,
+   "polygons": 30,
+   "solids": 5
+  },
+  {
+   "group": "E",
+   "ob": "东面 03 · 暗折框",
+   "verts": 64,
+   "polygons": 48,
+   "solids": 8
+  },
+  {
+   "group": "Lo",
+   "ob": "东面 04 · 上段 · 分板",
+   "verts": 1152,
+   "polygons": 864,
+   "solids": 144
+  },
+  {
+   "group": "Lo",
+   "ob": "东面 04 · 上段 · 收边",
+   "verts": 192,
+   "polygons": 144,
+   "solids": 24
+  },
+  {
+   "group": "Lo",
+   "ob": "东面 04 · 上段 · 背托",
+   "verts": 96,
+   "polygons": 72,
+   "solids": 12
+  },
+  {
+   "group": "Lo",
+   "ob": "东面 04 · 明暗候补",
+   "verts": 64,
+   "polygons": 48,
+   "solids": 8
+  },
+  {
+   "group": "Lo",
+   "ob": "东面 05 · 上段 · 分板",
+   "verts": 1056,
+   "polygons": 792,
+   "solids": 132
+  },
+  {
+   "group": "Lo",
+   "ob": "东面 05 · 上段 · 收边",
+   "verts": 176,
+   "polygons": 132,
+   "solids": 22
+  },
+  {
+   "group": "Lo",
+   "ob": "东面 05 · 上段 · 背托",
+   "verts": 88,
+   "polygons": 66,
+   "solids": 11
+  },
+  {
+   "group": "Lo",
+   "ob": "东面 05 · 明暗候补",
+   "verts": 64,
+   "polygons": 48,
+   "solids": 8
+  },
+  {
+   "group": "Lo",
+   "ob": "东面 06 · 上段 · 分板",
+   "verts": 1632,
+   "polygons": 1224,
+   "solids": 204
+  },
+  {
+   "group": "Lo",
+   "ob": "东面 06 · 上段 · 收边",
+   "verts": 272,
+   "polygons": 204,
+   "solids": 34
+  },
+  {
+   "group": "Lo",
+   "ob": "东面 06 · 上段 · 背托",
+   "verts": 136,
+   "polygons": 102,
+   "solids": 17
+  },
+  {
+   "group": "Lo",
+   "ob": "东面 06 · 明暗候补",
+   "verts": 64,
+   "polygons": 48,
+   "solids": 8
+  },
+  {
+   "group": "Lo",
+   "ob": "东面 07 · 上段 · 分板",
+   "verts": 2592,
+   "polygons": 1944,
+   "solids": 324
+  },
+  {
+   "group": "Lo",
+   "ob": "东面 07 · 上段 · 收边",
+   "verts": 432,
+   "polygons": 324,
+   "solids": 54
+  },
+  {
+   "group": "Lo",
+   "ob": "东面 07 · 上段 · 背托",
+   "verts": 216,
+   "polygons": 162,
+   "solids": 27
+  },
+  {
+   "group": "Lo",
+   "ob": "东面 07 · 明暗候补",
+   "verts": 64,
+   "polygons": 48,
+   "solids": 8
+  },
+  {
+   "group": "Lo",
+   "ob": "东面 08 · 上段 · 分板",
+   "verts": 1632,
+   "polygons": 1224,
+   "solids": 204
+  },
+  {
+   "group": "Lo",
+   "ob": "东面 08 · 上段 · 收边",
+   "verts": 272,
+   "polygons": 204,
+   "solids": 34
+  },
+  {
+   "group": "Lo",
+   "ob": "东面 08 · 上段 · 背托",
+   "verts": 136,
+   "polygons": 102,
+   "solids": 17
+  },
+  {
+   "group": "Lo",
+   "ob": "东面 08 · 明暗候补",
+   "verts": 64,
+   "polygons": 48,
+   "solids": 8
+  },
+  {
+   "group": "Lo",
+   "ob": "东面 09 · 上段 · 分板",
+   "verts": 480,
+   "polygons": 360,
+   "solids": 60
+  },
+  {
+   "group": "Lo",
+   "ob": "东面 09 · 上段 · 收边",
+   "verts": 80,
+   "polygons": 60,
+   "solids": 10
+  },
+  {
+   "group": "Lo",
+   "ob": "东面 09 · 上段 · 背托",
+   "verts": 40,
+   "polygons": 30,
+   "solids": 5
+  },
+  {
+   "group": "Lo",
+   "ob": "东面 09 · 明暗候补",
+   "verts": 64,
+   "polygons": 48,
+   "solids": 8
+  },
+  {
+   "group": "Lo",
+   "ob": "东面 10 · 上段 · 分板",
+   "verts": 960,
+   "polygons": 720,
+   "solids": 120
+  },
+  {
+   "group": "Lo",
+   "ob": "东面 10 · 上段 · 收边",
+   "verts": 160,
+   "polygons": 120,
+   "solids": 20
+  },
+  {
+   "group": "Lo",
+   "ob": "东面 10 · 上段 · 背托",
+   "verts": 80,
+   "polygons": 60,
+   "solids": 10
+  },
+  {
+   "group": "M",
+   "ob": "主阶 · 旧 25×14 石板重新投影",
+   "verts": 2800,
+   "polygons": 2100,
+   "solids": 350
+  },
+  {
+   "group": "M",
+   "ob": "主阶 · 止滑分线与沟槽",
+   "verts": 400,
+   "polygons": 300,
+   "solids": 50
+  },
+  {
+   "group": "M",
+   "ob": "主阶 · 浅石鼻",
+   "verts": 200,
+   "polygons": 150,
+   "solids": 25
+  },
+  {
+   "group": "M",
+   "ob": "主阶 · 连续架空斜板",
+   "verts": 200,
+   "polygons": 150,
+   "solids": 25
+  },
+  {
+   "group": "No",
+   "ob": "体操剪影 · 折角面",
+   "verts": 360,
+   "polygons": 536,
+   "solids": 3
+  },
+  {
+   "group": "Wb",
+   "ob": "侧庭横跨 · 分板",
+   "verts": 440,
+   "polygons": 330,
+   "solids": 55
+  },
+  {
+   "group": "Wb",
+   "ob": "侧庭横跨 · 背托",
+   "verts": 88,
+   "polygons": 66,
+   "solids": 11
+  },
+  {
+   "group": "N",
+   "ob": "内墙短段 · 分板",
+   "verts": 352,
+   "polygons": 264,
+   "solids": 44
+  },
+  {
+   "group": "N",
+   "ob": "内墙短段 · 背托",
+   "verts": 88,
+   "polygons": 66,
+   "solids": 11
+  },
+  {
+   "group": "Re",
+   "ob": "分区管道 · 立管与水平汇带",
+   "verts": 3144,
+   "polygons": 1916,
+   "solids": 172
+  },
+  {
+   "group": "Ng",
+   "ob": "前幅一列 · 型材",
+   "verts": 96,
+   "polygons": 72,
+   "solids": 12
+  },
+  {
+   "group": "Ng",
+   "ob": "前幅一列 · 开扇及压线",
+   "verts": 96,
+   "polygons": 72,
+   "solids": 12
+  },
+  {
+   "group": "Ng",
+   "ob": "前幅一列 · 玻璃",
+   "verts": 24,
+   "polygons": 18,
+   "solids": 3
+  },
+  {
+   "group": "Ng",
+   "ob": "前幅球馆挑空 · 型材",
+   "verts": 128,
+   "polygons": 96,
+   "solids": 16
+  },
+  {
+   "group": "Ng",
+   "ob": "前幅球馆挑空 · 开扇及压线",
+   "verts": 128,
+   "polygons": 96,
+   "solids": 16
+  },
+  {
+   "group": "Ng",
+   "ob": "前幅球馆挑空 · 玻璃",
+   "verts": 32,
+   "polygons": 24,
+   "solids": 4
+  },
+  {
+   "group": "Re",
+   "ob": "北侧机房 · 压边和百叶",
+   "verts": 328,
+   "polygons": 246,
+   "solids": 41
+  },
+  {
+   "group": "Re",
+   "ob": "北侧机房 · 方箱与阴影缝",
+   "verts": 16,
+   "polygons": 12,
+   "solids": 2
+  },
+  {
+   "group": "Gt",
+   "ob": "北侧铺地",
+   "verts": 4032,
+   "polygons": 3024,
+   "solids": 504
+  },
+  {
+   "group": "Gt",
+   "ob": "北凹口铺石",
+   "verts": 9120,
+   "polygons": 6840,
+   "solids": 1140
+  },
+  {
+   "group": "A",
+   "ob": "北回 · 三级阶段石铺",
+   "verts": 936,
+   "polygons": 702,
+   "solids": 117
+  },
+  {
+   "group": "A",
+   "ob": "北回 · 侧梯斜底",
+   "verts": 240,
+   "polygons": 180,
+   "solids": 30
+  },
+  {
+   "group": "A",
+   "ob": "北回 · 侧面矮边",
+   "verts": 312,
+   "polygons": 234,
+   "solids": 39
+  },
+  {
+   "group": "A",
+   "ob": "北回 · 踏边压条",
+   "verts": 464,
+   "polygons": 348,
+   "solids": 58
+  },
+  {
+   "group": "P",
+   "ob": "北回梯矮丛 · 支承",
+   "verts": 272,
+   "polygons": 204,
+   "solids": 34
+  },
+  {
+   "group": "P",
+   "ob": "北回梯矮丛 · 石材压边",
+   "verts": 136,
+   "polygons": 102,
+   "solids": 17
+  },
+  {
+   "group": "P",
+   "ob": "北回梯矮丛 · 种植槽立板",
+   "verts": 144,
+   "polygons": 108,
+   "solids": 18
+  },
+  {
+   "group": "Gv",
+   "ob": "北回梯矮丛 · 花条与叶尖",
+   "verts": 6800,
+   "polygons": 4760,
+   "solids": 680
+  },
+  {
+   "group": "Gv",
+   "ob": "北回梯矮丛 · 草甸",
+   "verts": 136,
+   "polygons": 102,
+   "solids": 17
+  },
+  {
+   "group": "N",
+   "ob": "北块西转面 · 分板",
+   "verts": 3536,
+   "polygons": 2652,
+   "solids": 442
+  },
+  {
+   "group": "N",
+   "ob": "北块西转面 · 收边",
+   "verts": 416,
+   "polygons": 312,
+   "solids": 52
+  },
+  {
+   "group": "N",
+   "ob": "北块西转面 · 背托",
+   "verts": 208,
+   "polygons": 156,
+   "solids": 26
+  },
+  {
+   "group": "N",
+   "ob": "北块西边柱 · 分板",
+   "verts": 96,
+   "polygons": 72,
+   "solids": 12
+  },
+  {
+   "group": "N",
+   "ob": "北块西边柱 · 背托",
+   "verts": 24,
+   "polygons": 18,
+   "solids": 3
+  },
+  {
+   "group": "F",
+   "ob": "北坡 1 · 压顶",
+   "verts": 152,
+   "polygons": 114,
+   "solids": 19
+  },
+  {
+   "group": "F",
+   "ob": "北坡 1 · 白色护板",
+   "verts": 288,
+   "polygons": 216,
+   "solids": 36
+  },
+  {
+   "group": "F",
+   "ob": "北坡 1 · 红色斜梁",
+   "verts": 152,
+   "polygons": 114,
+   "solids": 19
+  },
+  {
+   "group": "F",
+   "ob": "北坡 1 · 背衬",
+   "verts": 248,
+   "polygons": 186,
+   "solids": 31
+  },
+  {
+   "group": "F",
+   "ob": "北坡 2 · 压顶",
+   "verts": 16,
+   "polygons": 12,
+   "solids": 2
+  },
+  {
+   "group": "F",
+   "ob": "北坡 2 · 白色护板",
+   "verts": 16,
+   "polygons": 12,
+   "solids": 2
+  },
+  {
+   "group": "F",
+   "ob": "北坡 2 · 红色斜梁",
+   "verts": 16,
+   "polygons": 12,
+   "solids": 2
+  },
+  {
+   "group": "F",
+   "ob": "北坡 2 · 背衬",
+   "verts": 32,
+   "polygons": 24,
+   "solids": 4
+  },
+  {
+   "group": "F",
+   "ob": "北坡 3 · 压顶",
+   "verts": 72,
+   "polygons": 54,
+   "solids": 9
+  },
+  {
+   "group": "F",
+   "ob": "北坡 3 · 白色护板",
+   "verts": 72,
+   "polygons": 54,
+   "solids": 9
+  },
+  {
+   "group": "F",
+   "ob": "北坡 3 · 红色斜梁",
+   "verts": 72,
+   "polygons": 54,
+   "solids": 9
+  },
+  {
+   "group": "F",
+   "ob": "北坡 3 · 背衬",
+   "verts": 144,
+   "polygons": 108,
+   "solids": 18
+  },
+  {
+   "group": "F",
+   "ob": "北坡 4 · 压顶",
+   "verts": 144,
+   "polygons": 108,
+   "solids": 18
+  },
+  {
+   "group": "F",
+   "ob": "北坡 4 · 白色护板",
+   "verts": 264,
+   "polygons": 198,
+   "solids": 33
+  },
+  {
+   "group": "F",
+   "ob": "北坡 4 · 红色斜梁",
+   "verts": 144,
+   "polygons": 108,
+   "solids": 18
+  },
+  {
+   "group": "F",
+   "ob": "北坡 4 · 背衬",
+   "verts": 232,
+   "polygons": 174,
+   "solids": 29
+  },
+  {
+   "group": "Lo",
+   "ob": "北墙树后 · 待实证 · 分板",
+   "verts": 2680,
+   "polygons": 2010,
+   "solids": 335
+  },
+  {
+   "group": "Lo",
+   "ob": "北墙树后 · 待实证 · 背托",
+   "verts": 536,
+   "polygons": 402,
+   "solids": 67
+  },
+  {
+   "group": "P",
+   "ob": "北广阶花带 · 支承",
+   "verts": 336,
+   "polygons": 252,
+   "solids": 42
+  },
+  {
+   "group": "P",
+   "ob": "北广阶花带 · 石材压边",
+   "verts": 168,
+   "polygons": 126,
+   "solids": 21
+  },
+  {
+   "group": "P",
+   "ob": "北广阶花带 · 种植槽立板",
+   "verts": 176,
+   "polygons": 132,
+   "solids": 22
+  },
+  {
+   "group": "Gv",
+   "ob": "北广阶花带 · 花条与叶尖",
+   "verts": 17000,
+   "polygons": 11900,
+   "solids": 1700
+  },
+  {
+   "group": "Gv",
+   "ob": "北广阶花带 · 草甸",
+   "verts": 400,
+   "polygons": 300,
+   "solids": 50
+  },
+  {
+   "group": "N",
+   "ob": "北端 1 · 分板",
+   "verts": 640,
+   "polygons": 480,
+   "solids": 80
+  },
+  {
+   "group": "N",
+   "ob": "北端 1 · 折背与导槽",
+   "verts": 272,
+   "polygons": 204,
+   "solids": 34
+  },
+  {
+   "group": "N",
+   "ob": "北端 1 · 收边",
+   "verts": 80,
+   "polygons": 60,
+   "solids": 10
+  },
+  {
+   "group": "N",
+   "ob": "北端 1 · 背托",
+   "verts": 40,
+   "polygons": 30,
+   "solids": 5
+  },
+  {
+   "group": "N",
+   "ob": "北端 2 · 分板",
+   "verts": 2048,
+   "polygons": 1536,
+   "solids": 256
+  },
+  {
+   "group": "N",
+   "ob": "北端 2 · 折背与导槽",
+   "verts": 272,
+   "polygons": 204,
+   "solids": 34
+  },
+  {
+   "group": "N",
+   "ob": "北端 2 · 收边",
+   "verts": 256,
+   "polygons": 192,
+   "solids": 32
+  },
+  {
+   "group": "N",
+   "ob": "北端 2 · 背托",
+   "verts": 128,
+   "polygons": 96,
+   "solids": 16
+  },
+  {
+   "group": "N",
+   "ob": "北端 3 · 分板",
+   "verts": 2560,
+   "polygons": 1920,
+   "solids": 320
+  },
+  {
+   "group": "N",
+   "ob": "北端 3 · 折背与导槽",
+   "verts": 272,
+   "polygons": 204,
+   "solids": 34
+  },
+  {
+   "group": "N",
+   "ob": "北端 3 · 收边",
+   "verts": 320,
+   "polygons": 240,
+   "solids": 40
+  },
+  {
+   "group": "N",
+   "ob": "北端 3 · 背托",
+   "verts": 160,
+   "polygons": 120,
+   "solids": 20
+  },
+  {
+   "group": "N",
+   "ob": "北端 4 · 分板",
+   "verts": 2688,
+   "polygons": 2016,
+   "solids": 336
+  },
+  {
+   "group": "N",
+   "ob": "北端 4 · 折背与导槽",
+   "verts": 272,
+   "polygons": 204,
+   "solids": 34
+  },
+  {
+   "group": "N",
+   "ob": "北端 4 · 收边",
+   "verts": 336,
+   "polygons": 252,
+   "solids": 42
+  },
+  {
+   "group": "N",
+   "ob": "北端 4 · 背托",
+   "verts": 168,
+   "polygons": 126,
+   "solids": 21
+  },
+  {
+   "group": "N",
+   "ob": "北端竖凹 1 · 仅定大带",
+   "verts": 48,
+   "polygons": 36,
+   "solids": 6
+  },
+  {
+   "group": "N",
+   "ob": "北端竖凹 2 · 仅定大带",
+   "verts": 48,
+   "polygons": 36,
+   "solids": 6
+  },
+  {
+   "group": "N",
+   "ob": "北端竖凹 3 · 仅定大带",
+   "verts": 48,
+   "polygons": 36,
+   "solids": 6
+  },
+  {
+   "group": "W",
+   "ob": "北缝 · 管卡复线",
+   "verts": 524,
+   "polygons": 338,
+   "solids": 38
+  },
+  {
+   "group": "Ag",
+   "ob": "南侧 · 后衬",
+   "verts": 568,
+   "polygons": 426,
+   "solids": 71
+  },
+  {
+   "group": "Ag",
+   "ob": "南侧 · 弧口压缘",
+   "verts": 960,
+   "polygons": 720,
+   "solids": 120
+  },
+  {
+   "group": "Ag",
+   "ob": "南侧 · 竖梃和横压线",
+   "verts": 624,
+   "polygons": 468,
+   "solids": 78
+  },
+  {
+   "group": "Ag",
+   "ob": "南侧 · 顺弧玻层",
+   "verts": 80,
+   "polygons": 60,
+   "solids": 10
+  },
+  {
+   "group": "F1",
+   "ob": "南侧上段｜凹缝 1 · 两边盖线",
+   "verts": 32,
+   "polygons": 24,
+   "solids": 4
+  },
+  {
+   "group": "F1",
+   "ob": "南侧上段｜凹缝 1 · 退衬",
+   "verts": 24,
+   "polygons": 18,
+   "solids": 3
+  },
+  {
+   "group": "F1",
+   "ob": "南侧上段｜凹缝 1 · 金属压条",
+   "verts": 100,
+   "polygons": 70,
+   "solids": 10
+  },
+  {
+   "group": "F1",
+   "ob": "南侧上段｜凹缝 2 · 两边盖线",
+   "verts": 32,
+   "polygons": 24,
+   "solids": 4
+  },
+  {
+   "group": "F1",
+   "ob": "南侧上段｜凹缝 2 · 退衬",
+   "verts": 24,
+   "polygons": 18,
+   "solids": 3
+  },
+  {
+   "group": "F1",
+   "ob": "南侧上段｜凹缝 2 · 金属压条",
+   "verts": 100,
+   "polygons": 70,
+   "solids": 10
+  },
+  {
+   "group": "F1",
+   "ob": "南侧上段｜凹缝 3 · 两边盖线",
+   "verts": 32,
+   "polygons": 24,
+   "solids": 4
+  },
+  {
+   "group": "F1",
+   "ob": "南侧上段｜凹缝 3 · 退衬",
+   "verts": 24,
+   "polygons": 18,
+   "solids": 3
+  },
+  {
+   "group": "F1",
+   "ob": "南侧上段｜凹缝 3 · 金属压条",
+   "verts": 100,
+   "polygons": 70,
+   "solids": 10
+  },
+  {
+   "group": "F1",
+   "ob": "南侧上段｜凹缝 4 · 两边盖线",
+   "verts": 32,
+   "polygons": 24,
+   "solids": 4
+  },
+  {
+   "group": "F1",
+   "ob": "南侧上段｜凹缝 4 · 退衬",
+   "verts": 24,
+   "polygons": 18,
+   "solids": 3
+  },
+  {
+   "group": "F1",
+   "ob": "南侧上段｜凹缝 4 · 金属压条",
+   "verts": 100,
+   "polygons": 70,
+   "solids": 10
+  },
+  {
+   "group": "F1",
+   "ob": "南侧上段｜凹缝 5 · 两边盖线",
+   "verts": 32,
+   "polygons": 24,
+   "solids": 4
+  },
+  {
+   "group": "F1",
+   "ob": "南侧上段｜凹缝 5 · 退衬",
+   "verts": 24,
+   "polygons": 18,
+   "solids": 3
+  },
+  {
+   "group": "F1",
+   "ob": "南侧上段｜凹缝 5 · 金属压条",
+   "verts": 100,
+   "polygons": 70,
+   "solids": 10
+  },
+  {
+   "group": "F1",
+   "ob": "南侧上段｜弧折 01 · 下卷折片",
+   "verts": 272,
+   "polygons": 204,
+   "solids": 34
+  },
+  {
+   "group": "F1",
+   "ob": "南侧上段｜弧折 01 · 分板",
+   "verts": 1360,
+   "polygons": 1020,
+   "solids": 170
+  },
+  {
+   "group": "F1",
+   "ob": "南侧上段｜弧折 01 · 变宽扣压",
+   "verts": 272,
+   "polygons": 204,
+   "solids": 34
+  },
+  {
+   "group": "F1",
+   "ob": "南侧上段｜弧折 01 · 收口与沿槽",
+   "verts": 176,
+   "polygons": 132,
+   "solids": 22
+  },
+  {
+   "group": "F1",
+   "ob": "南侧上段｜弧折 01 · 背托",
+   "verts": 136,
+   "polygons": 102,
+   "solids": 17
+  },
+  {
+   "group": "F1",
+   "ob": "南侧上段｜弧折 02 · 下卷折片",
+   "verts": 224,
+   "polygons": 168,
+   "solids": 28
+  },
+  {
+   "group": "F1",
+   "ob": "南侧上段｜弧折 02 · 分板",
+   "verts": 1120,
+   "polygons": 840,
+   "solids": 140
+  },
+  {
+   "group": "F1",
+   "ob": "南侧上段｜弧折 02 · 变宽扣压",
+   "verts": 224,
+   "polygons": 168,
+   "solids": 28
+  },
+  {
+   "group": "F1",
+   "ob": "南侧上段｜弧折 02 · 收口与沿槽",
+   "verts": 176,
+   "polygons": 132,
+   "solids": 22
+  },
+  {
+   "group": "F1",
+   "ob": "南侧上段｜弧折 02 · 背托",
+   "verts": 112,
+   "polygons": 84,
+   "solids": 14
+  },
+  {
+   "group": "F1",
+   "ob": "南侧上段｜弧折 03 · 下卷折片",
+   "verts": 144,
+   "polygons": 108,
+   "solids": 18
+  },
+  {
+   "group": "F1",
+   "ob": "南侧上段｜弧折 03 · 分板",
+   "verts": 720,
+   "polygons": 540,
+   "solids": 90
+  },
+  {
+   "group": "F1",
+   "ob": "南侧上段｜弧折 03 · 变宽扣压",
+   "verts": 144,
+   "polygons": 108,
+   "solids": 18
+  },
+  {
+   "group": "F1",
+   "ob": "南侧上段｜弧折 03 · 收口与沿槽",
+   "verts": 176,
+   "polygons": 132,
+   "solids": 22
+  },
+  {
+   "group": "F1",
+   "ob": "南侧上段｜弧折 03 · 背托",
+   "verts": 72,
+   "polygons": 54,
+   "solids": 9
+  },
+  {
+   "group": "F1",
+   "ob": "南侧上段｜弧折 04 · 下卷折片",
+   "verts": 224,
+   "polygons": 168,
+   "solids": 28
+  },
+  {
+   "group": "F1",
+   "ob": "南侧上段｜弧折 04 · 分板",
+   "verts": 1120,
+   "polygons": 840,
+   "solids": 140
+  },
+  {
+   "group": "F1",
+   "ob": "南侧上段｜弧折 04 · 变宽扣压",
+   "verts": 224,
+   "polygons": 168,
+   "solids": 28
+  },
+  {
+   "group": "F1",
+   "ob": "南侧上段｜弧折 04 · 收口与沿槽",
+   "verts": 176,
+   "polygons": 132,
+   "solids": 22
+  },
+  {
+   "group": "F1",
+   "ob": "南侧上段｜弧折 04 · 背托",
+   "verts": 112,
+   "polygons": 84,
+   "solids": 14
+  },
+  {
+   "group": "F1",
+   "ob": "南侧上段｜弧折 05 · 下卷折片",
+   "verts": 160,
+   "polygons": 120,
+   "solids": 20
+  },
+  {
+   "group": "F1",
+   "ob": "南侧上段｜弧折 05 · 分板",
+   "verts": 800,
+   "polygons": 600,
+   "solids": 100
+  },
+  {
+   "group": "F1",
+   "ob": "南侧上段｜弧折 05 · 变宽扣压",
+   "verts": 160,
+   "polygons": 120,
+   "solids": 20
+  },
+  {
+   "group": "F1",
+   "ob": "南侧上段｜弧折 05 · 收口与沿槽",
+   "verts": 176,
+   "polygons": 132,
+   "solids": 22
+  },
+  {
+   "group": "F1",
+   "ob": "南侧上段｜弧折 05 · 背托",
+   "verts": 80,
+   "polygons": 60,
+   "solids": 10
+  },
+  {
+   "group": "F1",
+   "ob": "南侧上段｜弧折 06 · 下卷折片",
+   "verts": 224,
+   "polygons": 168,
+   "solids": 28
+  },
+  {
+   "group": "F1",
+   "ob": "南侧上段｜弧折 06 · 分板",
+   "verts": 1120,
+   "polygons": 840,
+   "solids": 140
+  },
+  {
+   "group": "F1",
+   "ob": "南侧上段｜弧折 06 · 变宽扣压",
+   "verts": 224,
+   "polygons": 168,
+   "solids": 28
+  },
+  {
+   "group": "F1",
+   "ob": "南侧上段｜弧折 06 · 收口与沿槽",
+   "verts": 176,
+   "polygons": 132,
+   "solids": 22
+  },
+  {
+   "group": "F1",
+   "ob": "南侧上段｜弧折 06 · 背托",
+   "verts": 112,
+   "polygons": 84,
+   "solids": 14
+  },
+  {
+   "group": "F2",
+   "ob": "南侧基座｜下带留白 · 分板",
+   "verts": 1800,
+   "polygons": 1350,
+   "solids": 225
+  },
+  {
+   "group": "F2",
+   "ob": "南侧基座｜下带留白 · 背托",
+   "verts": 360,
+   "polygons": 270,
+   "solids": 45
+  },
+  {
+   "group": "F2",
+   "ob": "南侧基座｜下沿踢脚和接角",
+   "verts": 24,
+   "polygons": 18,
+   "solids": 3
+  },
+  {
+   "group": "F2",
+   "ob": "南侧基座｜末端折回 · 分板",
+   "verts": 80,
+   "polygons": 60,
+   "solids": 10
+  },
+  {
+   "group": "F2",
+   "ob": "南侧基座｜末端折回 · 背托",
+   "verts": 16,
+   "polygons": 12,
+   "solids": 2
+  },
+  {
+   "group": "F2",
+   "ob": "南侧基座｜横向暗退与高光",
+   "verts": 1848,
+   "polygons": 1386,
+   "solids": 231
+  },
+  {
+   "group": "F2",
+   "ob": "南侧基座｜滴水槽 · 折下收边",
+   "verts": 1040,
+   "polygons": 780,
+   "solids": 130
+  },
+  {
+   "group": "F2",
+   "ob": "南侧基座｜由退台至端角 · 分板",
+   "verts": 1720,
+   "polygons": 1290,
+   "solids": 215
+  },
+  {
+   "group": "F2",
+   "ob": "南侧基座｜由退台至端角 · 背托",
+   "verts": 344,
+   "polygons": 258,
+   "solids": 43
+  },
+  {
+   "group": "F2",
+   "ob": "南侧基座｜门边转折",
+   "verts": 152,
+   "polygons": 114,
+   "solids": 19
+  },
+  {
+   "group": "Ag",
+   "ob": "南侧窄气窗",
+   "verts": 112,
+   "polygons": 84,
+   "solids": 14
+  },
+  {
+   "group": "F2",
+   "ob": "南侧近梯｜入槽折面 · 分板",
+   "verts": 256,
+   "polygons": 192,
+   "solids": 32
+  },
+  {
+   "group": "F2",
+   "ob": "南侧近梯｜入槽折面 · 背托",
+   "verts": 128,
+   "polygons": 96,
+   "solids": 16
+  },
+  {
+   "group": "F2",
+   "ob": "南侧近梯｜短面基脚 · 分板",
+   "verts": 560,
+   "polygons": 420,
+   "solids": 70
+  },
+  {
+   "group": "F2",
+   "ob": "南侧近梯｜短面基脚 · 背托",
+   "verts": 112,
+   "polygons": 84,
+   "solids": 14
+  },
+  {
+   "group": "F2",
+   "ob": "南侧近梯｜退面颊板 · 分板",
+   "verts": 512,
+   "polygons": 384,
+   "solids": 64
+  },
+  {
+   "group": "F2",
+   "ob": "南侧近梯｜退面颊板 · 背托",
+   "verts": 128,
+   "polygons": 96,
+   "solids": 16
+  },
+  {
+   "group": "S1",
+   "ob": "南内嵌阶｜上跑 · 侧下闭合",
+   "verts": 8,
+   "polygons": 6,
+   "solids": 1
+  },
+  {
+   "group": "S1",
+   "ob": "南内嵌阶｜上跑 · 分段托板",
+   "verts": 136,
+   "polygons": 102,
+   "solids": 17
+  },
+  {
+   "group": "S1",
+   "ob": "南内嵌阶｜上跑 · 分片花岗石",
+   "verts": 1360,
+   "polygons": 1020,
+   "solids": 170
+  },
+  {
+   "group": "S1",
+   "ob": "南内嵌阶｜上跑 · 嵌槽止滑",
+   "verts": 1360,
+   "polygons": 1020,
+   "solids": 170
+  },
+  {
+   "group": "S1",
+   "ob": "南内嵌阶｜上跑 · 踏鼻与滴线",
+   "verts": 1360,
+   "polygons": 1020,
+   "solids": 170
+  },
+  {
+   "group": "S3",
+   "ob": "南内嵌阶｜下端玻璃 · 基脚",
+   "verts": 32,
+   "polygons": 24,
+   "solids": 4
+  },
+  {
+   "group": "S3",
+   "ob": "南内嵌阶｜下端玻璃 · 托夹与压顶",
+   "verts": 288,
+   "polygons": 192,
+   "solids": 24
+  },
+  {
+   "group": "S3",
+   "ob": "南内嵌阶｜下端玻璃 · 护片",
+   "verts": 32,
+   "polygons": 24,
+   "solids": 4
+  },
+  {
+   "group": "S1",
+   "ob": "南内嵌阶｜下跑 · 侧下闭合",
+   "verts": 8,
+   "polygons": 6,
+   "solids": 1
+  },
+  {
+   "group": "S1",
+   "ob": "南内嵌阶｜下跑 · 分段托板",
+   "verts": 136,
+   "polygons": 102,
+   "solids": 17
+  },
+  {
+   "group": "S1",
+   "ob": "南内嵌阶｜下跑 · 分片花岗石",
+   "verts": 1360,
+   "polygons": 1020,
+   "solids": 170
+  },
+  {
+   "group": "S1",
+   "ob": "南内嵌阶｜下跑 · 嵌槽止滑",
+   "verts": 1360,
+   "polygons": 1020,
+   "solids": 170
+  },
+  {
+   "group": "S1",
+   "ob": "南内嵌阶｜下跑 · 踏鼻与滴线",
+   "verts": 1360,
+   "polygons": 1020,
+   "solids": 170
+  },
+  {
+   "group": "S3",
+   "ob": "南内嵌阶｜坡缘夹墙 · 侧托",
+   "verts": 736,
+   "polygons": 552,
+   "solids": 92
+  },
+  {
+   "group": "S3",
+   "ob": "南内嵌阶｜坡顶 · 清水压缘",
+   "verts": 752,
+   "polygons": 564,
+   "solids": 94
+  },
+  {
+   "group": "S3",
+   "ob": "南内嵌阶｜外侧浅挂板 · 踢脚",
+   "verts": 1792,
+   "polygons": 1344,
+   "solids": 224
+  },
+  {
+   "group": "G2",
+   "ob": "南内嵌阶｜实景近绿示意",
+   "verts": 16560,
+   "polygons": 11064,
+   "solids": 1392
+  },
+  {
+   "group": "S1",
+   "ob": "南内嵌阶｜梯间休息台 · 托梁",
+   "verts": 8,
+   "polygons": 6,
+   "solids": 1
+  },
+  {
+   "group": "S1",
+   "ob": "南内嵌阶｜梯间休息台 · 槽收边",
+   "verts": 16,
+   "polygons": 12,
+   "solids": 2
+  },
+  {
+   "group": "S1",
+   "ob": "南内嵌阶｜梯间休息台 · 缝板",
+   "verts": 144,
+   "polygons": 108,
+   "solids": 18
+  },
+  {
+   "group": "S3",
+   "ob": "南内嵌阶｜槽床 · 不含树木",
+   "verts": 288,
+   "polygons": 216,
+   "solids": 36
+  },
+  {
+   "group": "S1",
+   "ob": "南内嵌阶｜门前内平台 · 托梁",
+   "verts": 8,
+   "polygons": 6,
+   "solids": 1
+  },
+  {
+   "group": "S1",
+   "ob": "南内嵌阶｜门前内平台 · 槽收边",
+   "verts": 16,
+   "polygons": 12,
+   "solids": 2
+  },
+  {
+   "group": "S1",
+   "ob": "南内嵌阶｜门前内平台 · 缝板",
+   "verts": 720,
+   "polygons": 540,
+   "solids": 90
+  },
+  {
+   "group": "B",
+   "ob": "南口矮挡墙与背阴平台",
+   "verts": 40,
+   "polygons": 30,
+   "solids": 5
+  },
+  {
+   "group": "S2",
+   "ob": "南口｜上过梁 · 分板",
+   "verts": 128,
+   "polygons": 96,
+   "solids": 16
+  },
+  {
+   "group": "S2",
+   "ob": "南口｜上过梁 · 背托",
+   "verts": 128,
+   "polygons": 96,
+   "solids": 16
+  },
+  {
+   "group": "S2",
+   "ob": "南口｜折回门套与深窗台",
+   "verts": 56,
+   "polygons": 42,
+   "solids": 7
+  },
+  {
+   "group": "S2",
+   "ob": "南口｜檐下槽及端角",
+   "verts": 128,
+   "polygons": 96,
+   "solids": 16
+  },
+  {
+   "group": "S2",
+   "ob": "南口｜退入门组 · 双扇框",
+   "verts": 408,
+   "polygons": 306,
+   "solids": 51
+  },
+  {
+   "group": "S2",
+   "ob": "南口｜退入门组 · 双排拉手与轴件",
+   "verts": 1792,
+   "polygons": 1104,
+   "solids": 104
+  },
+  {
+   "group": "S2",
+   "ob": "南口｜退入门组 · 玻扇",
+   "verts": 128,
+   "polygons": 96,
+   "solids": 16
+  },
+  {
+   "group": "S2",
+   "ob": "南口｜退入门组 · 遮背",
+   "verts": 104,
+   "polygons": 78,
+   "solids": 13
+  },
+  {
+   "group": "S2",
+   "ob": "南口｜门上字牌 · 非原字拓样",
+   "verts": 250,
+   "polygons": 355,
+   "solids": 5
+  },
+  {
+   "group": "S2",
+   "ob": "南口｜门前台下挡与远端收边",
+   "verts": 312,
+   "polygons": 234,
+   "solids": 39
+  },
+  {
+   "group": "S2",
+   "ob": "南口｜门槛下闭合 · 分板",
+   "verts": 600,
+   "polygons": 450,
+   "solids": 75
+  },
+  {
+   "group": "S2",
+   "ob": "南口｜门槛下闭合 · 背托",
+   "verts": 120,
+   "polygons": 90,
+   "solids": 15
+  },
+  {
+   "group": "A",
+   "ob": "南回 · 三级阶段石铺",
+   "verts": 936,
+   "polygons": 702,
+   "solids": 117
+  },
+  {
+   "group": "A",
+   "ob": "南回 · 侧梯斜底",
+   "verts": 240,
+   "polygons": 180,
+   "solids": 30
+  },
+  {
+   "group": "A",
+   "ob": "南回 · 侧面矮边",
+   "verts": 384,
+   "polygons": 288,
+   "solids": 48
+  },
+  {
+   "group": "A",
+   "ob": "南回 · 踏边压条",
+   "verts": 464,
+   "polygons": 348,
+   "solids": 58
+  },
+  {
+   "group": "P",
+   "ob": "南回梯矮丛 · 支承",
+   "verts": 256,
+   "polygons": 192,
+   "solids": 32
+  },
+  {
+   "group": "P",
+   "ob": "南回梯矮丛 · 石材压边",
+   "verts": 128,
+   "polygons": 96,
+   "solids": 16
+  },
+  {
+   "group": "P",
+   "ob": "南回梯矮丛 · 种植槽立板",
+   "verts": 136,
+   "polygons": 102,
+   "solids": 17
+  },
+  {
+   "group": "Gv",
+   "ob": "南回梯矮丛 · 花条与叶尖",
+   "verts": 6800,
+   "polygons": 4760,
+   "solids": 680
+  },
+  {
+   "group": "Gv",
+   "ob": "南回梯矮丛 · 草甸",
+   "verts": 128,
+   "polygons": 96,
+   "solids": 16
+  },
+  {
+   "group": "F",
+   "ob": "南坡 1 · 压顶",
+   "verts": 152,
+   "polygons": 114,
+   "solids": 19
+  },
+  {
+   "group": "F",
+   "ob": "南坡 1 · 白色护板",
+   "verts": 288,
+   "polygons": 216,
+   "solids": 36
+  },
+  {
+   "group": "F",
+   "ob": "南坡 1 · 红色斜梁",
+   "verts": 152,
+   "polygons": 114,
+   "solids": 19
+  },
+  {
+   "group": "F",
+   "ob": "南坡 1 · 背衬",
+   "verts": 248,
+   "polygons": 186,
+   "solids": 31
+  },
+  {
+   "group": "F",
+   "ob": "南坡 2 · 压顶",
+   "verts": 16,
+   "polygons": 12,
+   "solids": 2
+  },
+  {
+   "group": "F",
+   "ob": "南坡 2 · 白色护板",
+   "verts": 16,
+   "polygons": 12,
+   "solids": 2
+  },
+  {
+   "group": "F",
+   "ob": "南坡 2 · 红色斜梁",
+   "verts": 16,
+   "polygons": 12,
+   "solids": 2
+  },
+  {
+   "group": "F",
+   "ob": "南坡 2 · 背衬",
+   "verts": 32,
+   "polygons": 24,
+   "solids": 4
+  },
+  {
+   "group": "F",
+   "ob": "南坡 3 · 压顶",
+   "verts": 72,
+   "polygons": 54,
+   "solids": 9
+  },
+  {
+   "group": "F",
+   "ob": "南坡 3 · 白色护板",
+   "verts": 72,
+   "polygons": 54,
+   "solids": 9
+  },
+  {
+   "group": "F",
+   "ob": "南坡 3 · 红色斜梁",
+   "verts": 72,
+   "polygons": 54,
+   "solids": 9
+  },
+  {
+   "group": "F",
+   "ob": "南坡 3 · 背衬",
+   "verts": 144,
+   "polygons": 108,
+   "solids": 18
+  },
+  {
+   "group": "F",
+   "ob": "南坡 4 · 压顶",
+   "verts": 136,
+   "polygons": 102,
+   "solids": 17
+  },
+  {
+   "group": "F",
+   "ob": "南坡 4 · 白色护板",
+   "verts": 256,
+   "polygons": 192,
+   "solids": 32
+  },
+  {
+   "group": "F",
+   "ob": "南坡 4 · 红色斜梁",
+   "verts": 136,
+   "polygons": 102,
+   "solids": 17
+  },
+  {
+   "group": "F",
+   "ob": "南坡 4 · 背衬",
+   "verts": 216,
+   "polygons": 162,
+   "solids": 27
+  },
+  {
+   "group": "Gt",
+   "ob": "南坪石带 1",
+   "verts": 480,
+   "polygons": 360,
+   "solids": 60
+  },
+  {
+   "group": "Gt",
+   "ob": "南坪石带 10",
+   "verts": 480,
+   "polygons": 360,
+   "solids": 60
+  },
+  {
+   "group": "Gt",
+   "ob": "南坪石带 11",
+   "verts": 480,
+   "polygons": 360,
+   "solids": 60
+  },
+  {
+   "group": "Gt",
+   "ob": "南坪石带 12",
+   "verts": 480,
+   "polygons": 360,
+   "solids": 60
+  },
+  {
+   "group": "Gt",
+   "ob": "南坪石带 13",
+   "verts": 480,
+   "polygons": 360,
+   "solids": 60
+  },
+  {
+   "group": "Gt",
+   "ob": "南坪石带 14",
+   "verts": 480,
+   "polygons": 360,
+   "solids": 60
+  },
+  {
+   "group": "Gt",
+   "ob": "南坪石带 15",
+   "verts": 480,
+   "polygons": 360,
+   "solids": 60
+  },
+  {
+   "group": "Gt",
+   "ob": "南坪石带 16",
+   "verts": 480,
+   "polygons": 360,
+   "solids": 60
+  },
+  {
+   "group": "Gt",
+   "ob": "南坪石带 17",
+   "verts": 480,
+   "polygons": 360,
+   "solids": 60
+  },
+  {
+   "group": "Gt",
+   "ob": "南坪石带 18",
+   "verts": 480,
+   "polygons": 360,
+   "solids": 60
+  },
+  {
+   "group": "Gt",
+   "ob": "南坪石带 19",
+   "verts": 480,
+   "polygons": 360,
+   "solids": 60
+  },
+  {
+   "group": "Gt",
+   "ob": "南坪石带 2",
+   "verts": 480,
+   "polygons": 360,
+   "solids": 60
+  },
+  {
+   "group": "Gt",
+   "ob": "南坪石带 3",
+   "verts": 480,
+   "polygons": 360,
+   "solids": 60
+  },
+  {
+   "group": "Gt",
+   "ob": "南坪石带 4",
+   "verts": 480,
+   "polygons": 360,
+   "solids": 60
+  },
+  {
+   "group": "Gt",
+   "ob": "南坪石带 5",
+   "verts": 480,
+   "polygons": 360,
+   "solids": 60
+  },
+  {
+   "group": "Gt",
+   "ob": "南坪石带 6",
+   "verts": 480,
+   "polygons": 360,
+   "solids": 60
+  },
+  {
+   "group": "Gt",
+   "ob": "南坪石带 7",
+   "verts": 480,
+   "polygons": 360,
+   "solids": 60
+  },
+  {
+   "group": "Gt",
+   "ob": "南坪石带 8",
+   "verts": 480,
+   "polygons": 360,
+   "solids": 60
+  },
+  {
+   "group": "Gt",
+   "ob": "南坪石带 9",
+   "verts": 480,
+   "polygons": 360,
+   "solids": 60
+  },
+  {
+   "group": "P",
+   "ob": "南广阶花带 · 支承",
+   "verts": 336,
+   "polygons": 252,
+   "solids": 42
+  },
+  {
+   "group": "P",
+   "ob": "南广阶花带 · 石材压边",
+   "verts": 168,
+   "polygons": 126,
+   "solids": 21
+  },
+  {
+   "group": "P",
+   "ob": "南广阶花带 · 种植槽立板",
+   "verts": 176,
+   "polygons": 132,
+   "solids": 22
+  },
+  {
+   "group": "Gv",
+   "ob": "南广阶花带 · 花条与叶尖",
+   "verts": 17000,
+   "polygons": 11900,
+   "solids": 1700
+  },
+  {
+   "group": "Gv",
+   "ob": "南广阶花带 · 草甸",
+   "verts": 400,
+   "polygons": 300,
+   "solids": 50
+  },
+  {
+   "group": "S",
+   "ob": "南短面 01 · 分板",
+   "verts": 1024,
+   "polygons": 768,
+   "solids": 128
+  },
+  {
+   "group": "S",
+   "ob": "南短面 01 · 折背与导槽",
+   "verts": 272,
+   "polygons": 204,
+   "solids": 34
+  },
+  {
+   "group": "S",
+   "ob": "南短面 01 · 收边",
+   "verts": 128,
+   "polygons": 96,
+   "solids": 16
+  },
+  {
+   "group": "S",
+   "ob": "南短面 01 · 背托",
+   "verts": 64,
+   "polygons": 48,
+   "solids": 8
+  },
+  {
+   "group": "Ar",
+   "ob": "南角 ‖ 张帆 · 分板",
+   "verts": 1816,
+   "polygons": 1362,
+   "solids": 227
+  },
+  {
+   "group": "Ar",
+   "ob": "南角 ‖ 张帆 · 折背与导槽",
+   "verts": 136,
+   "polygons": 102,
+   "solids": 17
+  },
+  {
+   "group": "Ar",
+   "ob": "南角 ‖ 张帆 · 收边",
+   "verts": 512,
+   "polygons": 384,
+   "solids": 64
+  },
+  {
+   "group": "Ar",
+   "ob": "南角 ‖ 张帆 · 背托",
+   "verts": 128,
+   "polygons": 96,
+   "solids": 16
+  },
+  {
+   "group": "Re",
+   "ob": "南角高起 · 可见小间 · 压边和百叶",
+   "verts": 320,
+   "polygons": 240,
+   "solids": 40
+  },
+  {
+   "group": "Re",
+   "ob": "南角高起 · 可见小间 · 方箱与阴影缝",
+   "verts": 16,
+   "polygons": 12,
+   "solids": 2
+  },
+  {
+   "group": "S",
+   "ob": "南近窗带 · 型材",
+   "verts": 160,
+   "polygons": 120,
+   "solids": 20
+  },
+  {
+   "group": "S",
+   "ob": "南近窗带 · 幕后",
+   "verts": 80,
+   "polygons": 60,
+   "solids": 10
+  },
+  {
+   "group": "S",
+   "ob": "南近窗带 · 开扇及压线",
+   "verts": 192,
+   "polygons": 144,
+   "solids": 24
+  },
+  {
+   "group": "S",
+   "ob": "南近窗带 · 玻璃",
+   "verts": 48,
+   "polygons": 36,
+   "solids": 6
+  },
+  {
+   "group": "R",
+   "ob": "双坡汇脊、头尾铝条",
+   "verts": 2008,
+   "polygons": 1290,
+   "solids": 143
+  },
+  {
+   "group": "No",
+   "ob": "双球 · 导视圆线",
+   "verts": 696,
+   "polygons": 464,
+   "solids": 58
+  },
+  {
+   "group": "Ws",
+   "ob": "右上边 · 缩缝立管",
+   "verts": 524,
+   "polygons": 338,
+   "solids": 38
+  },
+  {
+   "group": "R",
+   "ob": "屋面 · 内收压顶与止水",
+   "verts": 7496,
+   "polygons": 5480,
+   "solids": 866
+  },
+  {
+   "group": "R",
+   "ob": "屋面 · 双坡基面",
+   "verts": 32,
+   "polygons": 24,
+   "solids": 4
+  },
+  {
+   "group": "R",
+   "ob": "屋面 · 暗沟及女儿墙内折封口",
+   "verts": 984,
+   "polygons": 738,
+   "solids": 123
+  },
+  {
+   "group": "Gt",
+   "ob": "展台 · 初始平面与路面",
+   "verts": 200,
+   "polygons": 150,
+   "solids": 25
+  },
+  {
+   "group": "W",
+   "ob": "帆列 01 · 分板",
+   "verts": 880,
+   "polygons": 660,
+   "solids": 110
+  },
+  {
+   "group": "W",
+   "ob": "帆列 01 · 折背与导槽",
+   "verts": 96,
+   "polygons": 72,
+   "solids": 12
+  },
+  {
+   "group": "W",
+   "ob": "帆列 01 · 收边",
+   "verts": 160,
+   "polygons": 120,
+   "solids": 20
+  },
+  {
+   "group": "W",
+   "ob": "帆列 01 · 背托",
+   "verts": 80,
+   "polygons": 60,
+   "solids": 10
+  },
+  {
+   "group": "W",
+   "ob": "帆列 02 · 分板",
+   "verts": 352,
+   "polygons": 264,
+   "solids": 44
+  },
+  {
+   "group": "W",
+   "ob": "帆列 02 · 折背与导槽",
+   "verts": 192,
+   "polygons": 144,
+   "solids": 24
+  },
+  {
+   "group": "W",
+   "ob": "帆列 02 · 收边",
+   "verts": 64,
+   "polygons": 48,
+   "solids": 8
+  },
+  {
+   "group": "W",
+   "ob": "帆列 02 · 背托",
+   "verts": 32,
+   "polygons": 24,
+   "solids": 4
+  },
+  {
+   "group": "W",
+   "ob": "帆列 03 · 分板",
+   "verts": 176,
+   "polygons": 132,
+   "solids": 22
+  },
+  {
+   "group": "W",
+   "ob": "帆列 03 · 折背与导槽",
+   "verts": 96,
+   "polygons": 72,
+   "solids": 12
+  },
+  {
+   "group": "W",
+   "ob": "帆列 03 · 收边",
+   "verts": 32,
+   "polygons": 24,
+   "solids": 4
+  },
+  {
+   "group": "W",
+   "ob": "帆列 03 · 背托",
+   "verts": 16,
+   "polygons": 12,
+   "solids": 2
+  },
+  {
+   "group": "W",
+   "ob": "帆列 04 · 分板",
+   "verts": 1056,
+   "polygons": 792,
+   "solids": 132
+  },
+  {
+   "group": "W",
+   "ob": "帆列 04 · 折背与导槽",
+   "verts": 96,
+   "polygons": 72,
+   "solids": 12
+  },
+  {
+   "group": "W",
+   "ob": "帆列 04 · 收边",
+   "verts": 192,
+   "polygons": 144,
+   "solids": 24
+  },
+  {
+   "group": "W",
+   "ob": "帆列 04 · 背托",
+   "verts": 96,
+   "polygons": 72,
+   "solids": 12
+  },
+  {
+   "group": "W",
+   "ob": "帆列 05 · 分板",
+   "verts": 616,
+   "polygons": 462,
+   "solids": 77
+  },
+  {
+   "group": "W",
+   "ob": "帆列 05 · 折背与导槽",
+   "verts": 192,
+   "polygons": 144,
+   "solids": 24
+  },
+  {
+   "group": "W",
+   "ob": "帆列 05 · 收边",
+   "verts": 112,
+   "polygons": 84,
+   "solids": 14
+  },
+  {
+   "group": "W",
+   "ob": "帆列 05 · 背托",
+   "verts": 56,
+   "polygons": 42,
+   "solids": 7
+  },
+  {
+   "group": "W",
+   "ob": "帆列 06 · 分板",
+   "verts": 792,
+   "polygons": 594,
+   "solids": 99
+  },
+  {
+   "group": "W",
+   "ob": "帆列 06 · 折背与导槽",
+   "verts": 192,
+   "polygons": 144,
+   "solids": 24
+  },
+  {
+   "group": "W",
+   "ob": "帆列 06 · 收边",
+   "verts": 144,
+   "polygons": 108,
+   "solids": 18
+  },
+  {
+   "group": "W",
+   "ob": "帆列 06 · 背托",
+   "verts": 72,
+   "polygons": 54,
+   "solids": 9
+  },
+  {
+   "group": "W",
+   "ob": "帆列 07 · 分板",
+   "verts": 1232,
+   "polygons": 924,
+   "solids": 154
+  },
+  {
+   "group": "W",
+   "ob": "帆列 07 · 折背与导槽",
+   "verts": 192,
+   "polygons": 144,
+   "solids": 24
+  },
+  {
+   "group": "W",
+   "ob": "帆列 07 · 收边",
+   "verts": 224,
+   "polygons": 168,
+   "solids": 28
+  },
+  {
+   "group": "W",
+   "ob": "帆列 07 · 背托",
+   "verts": 112,
+   "polygons": 84,
+   "solids": 14
+  },
+  {
+   "group": "W",
+   "ob": "帆列 08 · 分板",
+   "verts": 968,
+   "polygons": 726,
+   "solids": 121
+  },
+  {
+   "group": "W",
+   "ob": "帆列 08 · 折背与导槽",
+   "verts": 192,
+   "polygons": 144,
+   "solids": 24
+  },
+  {
+   "group": "W",
+   "ob": "帆列 08 · 收边",
+   "verts": 176,
+   "polygons": 132,
+   "solids": 22
+  },
+  {
+   "group": "W",
+   "ob": "帆列 08 · 背托",
+   "verts": 88,
+   "polygons": 66,
+   "solids": 11
+  },
+  {
+   "group": "W",
+   "ob": "帆列 09 · 分板",
+   "verts": 704,
+   "polygons": 528,
+   "solids": 88
+  },
+  {
+   "group": "W",
+   "ob": "帆列 09 · 折背与导槽",
+   "verts": 192,
+   "polygons": 144,
+   "solids": 24
+  },
+  {
+   "group": "W",
+   "ob": "帆列 09 · 收边",
+   "verts": 128,
+   "polygons": 96,
+   "solids": 16
+  },
+  {
+   "group": "W",
+   "ob": "帆列 09 · 背托",
+   "verts": 64,
+   "polygons": 48,
+   "solids": 8
+  },
+  {
+   "group": "W",
+   "ob": "帆间退槽 1 · 分板",
+   "verts": 264,
+   "polygons": 198,
+   "solids": 33
+  },
+  {
+   "group": "W",
+   "ob": "帆间退槽 1 · 收边",
+   "verts": 48,
+   "polygons": 36,
+   "solids": 6
+  },
+  {
+   "group": "W",
+   "ob": "帆间退槽 1 · 背托",
+   "verts": 24,
+   "polygons": 18,
+   "solids": 3
+  },
+  {
+   "group": "W",
+   "ob": "帆间退槽 2 · 分板",
+   "verts": 264,
+   "polygons": 198,
+   "solids": 33
+  },
+  {
+   "group": "W",
+   "ob": "帆间退槽 2 · 收边",
+   "verts": 48,
+   "polygons": 36,
+   "solids": 6
+  },
+  {
+   "group": "W",
+   "ob": "帆间退槽 2 · 背托",
+   "verts": 24,
+   "polygons": 18,
+   "solids": 3
+  },
+  {
+   "group": "W",
+   "ob": "帆间退槽 3 · 分板",
+   "verts": 264,
+   "polygons": 198,
+   "solids": 33
+  },
+  {
+   "group": "W",
+   "ob": "帆间退槽 3 · 收边",
+   "verts": 48,
+   "polygons": 36,
+   "solids": 6
+  },
+  {
+   "group": "W",
+   "ob": "帆间退槽 3 · 背托",
+   "verts": 24,
+   "polygons": 18,
+   "solids": 3
+  },
+  {
+   "group": "R0",
+   "ob": "带 1 · 双侧座架",
+   "verts": 48,
+   "polygons": 36,
+   "solids": 6
+  },
+  {
+   "group": "R0",
+   "ob": "带 1 · 明暗盖",
+   "verts": 72,
+   "polygons": 54,
+   "solids": 9
+  },
+  {
+   "group": "R0",
+   "ob": "带 1 · 端部螺座",
+   "verts": 640,
+   "polygons": 400,
+   "solids": 40
+  },
+  {
+   "group": "R0",
+   "ob": "带 1 · 边槽和扣条",
+   "verts": 712,
+   "polygons": 534,
+   "solids": 89
+  },
+  {
+   "group": "R1",
+   "ob": "带 2 · 双侧座架",
+   "verts": 48,
+   "polygons": 36,
+   "solids": 6
+  },
+  {
+   "group": "R1",
+   "ob": "带 2 · 明暗盖",
+   "verts": 72,
+   "polygons": 54,
+   "solids": 9
+  },
+  {
+   "group": "R1",
+   "ob": "带 2 · 端部螺座",
+   "verts": 640,
+   "polygons": 400,
+   "solids": 40
+  },
+  {
+   "group": "R1",
+   "ob": "带 2 · 边槽和扣条",
+   "verts": 712,
+   "polygons": 534,
+   "solids": 89
+  },
+  {
+   "group": "R2",
+   "ob": "带 3 · 双侧座架",
+   "verts": 48,
+   "polygons": 36,
+   "solids": 6
+  },
+  {
+   "group": "R2",
+   "ob": "带 3 · 明暗盖",
+   "verts": 72,
+   "polygons": 54,
+   "solids": 9
+  },
+  {
+   "group": "R2",
+   "ob": "带 3 · 端部螺座",
+   "verts": 640,
+   "polygons": 400,
+   "solids": 40
+  },
+  {
+   "group": "R2",
+   "ob": "带 3 · 边槽和扣条",
+   "verts": 712,
+   "polygons": 534,
+   "solids": 89
+  },
+  {
+   "group": "R3",
+   "ob": "带 4 · 双侧座架",
+   "verts": 48,
+   "polygons": 36,
+   "solids": 6
+  },
+  {
+   "group": "R3",
+   "ob": "带 4 · 明暗盖",
+   "verts": 72,
+   "polygons": 54,
+   "solids": 9
+  },
+  {
+   "group": "R3",
+   "ob": "带 4 · 端部螺座",
+   "verts": 640,
+   "polygons": 400,
+   "solids": 40
+  },
+  {
+   "group": "R3",
+   "ob": "带 4 · 边槽和扣条",
+   "verts": 712,
+   "polygons": 534,
+   "solids": 89
+  },
+  {
+   "group": "R4",
+   "ob": "带 5 · 双侧座架",
+   "verts": 48,
+   "polygons": 36,
+   "solids": 6
+  },
+  {
+   "group": "R4",
+   "ob": "带 5 · 明暗盖",
+   "verts": 72,
+   "polygons": 54,
+   "solids": 9
+  },
+  {
+   "group": "R4",
+   "ob": "带 5 · 端部螺座",
+   "verts": 640,
+   "polygons": 400,
+   "solids": 40
+  },
+  {
+   "group": "R4",
+   "ob": "带 5 · 边槽和扣条",
+   "verts": 712,
+   "polygons": 534,
+   "solids": 89
+  },
+  {
+   "group": "R5",
+   "ob": "带 6 · 双侧座架",
+   "verts": 48,
+   "polygons": 36,
+   "solids": 6
+  },
+  {
+   "group": "R5",
+   "ob": "带 6 · 明暗盖",
+   "verts": 72,
+   "polygons": 54,
+   "solids": 9
+  },
+  {
+   "group": "R5",
+   "ob": "带 6 · 端部螺座",
+   "verts": 640,
+   "polygons": 400,
+   "solids": 40
+  },
+  {
+   "group": "R5",
+   "ob": "带 6 · 边槽和扣条",
+   "verts": 712,
+   "polygons": 534,
+   "solids": 89
+  },
+  {
+   "group": "R6",
+   "ob": "带 7 · 双侧座架",
+   "verts": 48,
+   "polygons": 36,
+   "solids": 6
+  },
+  {
+   "group": "R6",
+   "ob": "带 7 · 明暗盖",
+   "verts": 72,
+   "polygons": 54,
+   "solids": 9
+  },
+  {
+   "group": "R6",
+   "ob": "带 7 · 端部螺座",
+   "verts": 640,
+   "polygons": 400,
+   "solids": 40
+  },
+  {
+   "group": "R6",
+   "ob": "带 7 · 边槽和扣条",
+   "verts": 712,
+   "polygons": 534,
+   "solids": 89
+  },
+  {
+   "group": "B",
+   "ob": "平台下 · 立柱和柱帽",
+   "verts": 208,
+   "polygons": 156,
+   "solids": 26
+  },
+  {
+   "group": "Gd",
+   "ob": "广场 · 排水条与地灯",
+   "verts": 10896,
+   "polygons": 8172,
+   "solids": 1362
+  },
+  {
+   "group": "Gv",
+   "ob": "广场绿岛 01 · 折边基座",
+   "verts": 410,
+   "polygons": 307,
+   "solids": 51
+  },
+  {
+   "group": "Gv",
+   "ob": "广场绿岛 01 · 枝叶",
+   "verts": 301176,
+   "polygons": 201348,
+   "solids": 25380
+  },
+  {
+   "group": "Gv",
+   "ob": "广场绿岛 01 · 镶带",
+   "verts": 20,
+   "polygons": 14,
+   "solids": 2
+  },
+  {
+   "group": "Gv",
+   "ob": "广场绿岛 02 · 折边基座",
+   "verts": 296,
+   "polygons": 222,
+   "solids": 37
+  },
+  {
+   "group": "Gv",
+   "ob": "广场绿岛 02 · 枝叶",
+   "verts": 101460,
+   "polygons": 67830,
+   "solids": 8550
+  },
+  {
+   "group": "Gv",
+   "ob": "广场绿岛 02 · 镶带",
+   "verts": 16,
+   "polygons": 12,
+   "solids": 2
+  },
+  {
+   "group": "Gv",
+   "ob": "广场绿岛 03 · 折边基座",
+   "verts": 376,
+   "polygons": 282,
+   "solids": 47
+  },
+  {
+   "group": "Gv",
+   "ob": "广场绿岛 03 · 枝叶",
+   "verts": 122108,
+   "polygons": 81634,
+   "solids": 10290
+  },
+  {
+   "group": "Gv",
+   "ob": "广场绿岛 03 · 镶带",
+   "verts": 16,
+   "polygons": 12,
+   "solids": 2
+  },
+  {
+   "group": "Gv",
+   "ob": "广场绿岛 04 · 折边基座",
+   "verts": 600,
+   "polygons": 450,
+   "solids": 75
+  },
+  {
+   "group": "Gv",
+   "ob": "广场绿岛 04 · 枝叶",
+   "verts": 226772,
+   "polygons": 151606,
+   "solids": 19110
+  },
+  {
+   "group": "Gv",
+   "ob": "广场绿岛 04 · 镶带",
+   "verts": 16,
+   "polygons": 12,
+   "solids": 2
+  },
+  {
+   "group": "Gv",
+   "ob": "广场绿岛 05 · 折边基座",
+   "verts": 248,
+   "polygons": 186,
+   "solids": 31
+  },
+  {
+   "group": "Gv",
+   "ob": "广场绿岛 05 · 枝叶",
+   "verts": 77608,
+   "polygons": 51884,
+   "solids": 6540
+  },
+  {
+   "group": "Gv",
+   "ob": "广场绿岛 05 · 镶带",
+   "verts": 16,
+   "polygons": 12,
+   "solids": 2
+  },
+  {
+   "group": "Gv",
+   "ob": "广场绿岛 06 · 折边基座",
+   "verts": 194,
+   "polygons": 145,
+   "solids": 24
+  },
+  {
+   "group": "Gv",
+   "ob": "广场绿岛 06 · 枝叶",
+   "verts": 47170,
+   "polygons": 31535,
+   "solids": 3975
+  },
+  {
+   "group": "Gv",
+   "ob": "广场绿岛 06 · 镶带",
+   "verts": 20,
+   "polygons": 14,
+   "solids": 2
+  },
+  {
+   "group": "Gv",
+   "ob": "广场绿岛 07 · 折边基座",
+   "verts": 268,
+   "polygons": 200,
+   "solids": 33
+  },
+  {
+   "group": "Gv",
+   "ob": "广场绿岛 07 · 枝叶",
+   "verts": 120150,
+   "polygons": 80325,
+   "solids": 10125
+  },
+  {
+   "group": "Gv",
+   "ob": "广场绿岛 07 · 镶带",
+   "verts": 24,
+   "polygons": 16,
+   "solids": 2
+  },
+  {
+   "group": "Gv",
+   "ob": "广场绿岛 08 · 折边基座",
+   "verts": 370,
+   "polygons": 277,
+   "solids": 46
+  },
+  {
+   "group": "Gv",
+   "ob": "广场绿岛 08 · 枝叶",
+   "verts": 189036,
+   "polygons": 126378,
+   "solids": 15930
+  },
+  {
+   "group": "Gv",
+   "ob": "广场绿岛 08 · 镶带",
+   "verts": 20,
+   "polygons": 14,
+   "solids": 2
+  },
+  {
+   "group": "Gv",
+   "ob": "广场绿岛 09 · 折边基座",
+   "verts": 296,
+   "polygons": 222,
+   "solids": 37
+  },
+  {
+   "group": "Gv",
+   "ob": "广场绿岛 09 · 枝叶",
+   "verts": 111072,
+   "polygons": 74256,
+   "solids": 9360
+  },
+  {
+   "group": "Gv",
+   "ob": "广场绿岛 09 · 镶带",
+   "verts": 16,
+   "polygons": 12,
+   "solids": 2
+  },
+  {
+   "group": "Gv",
+   "ob": "广场绿岛 10 · 折边基座",
+   "verts": 392,
+   "polygons": 294,
+   "solids": 49
+  },
+  {
+   "group": "Gv",
+   "ob": "广场绿岛 10 · 枝叶",
+   "verts": 168388,
+   "polygons": 112574,
+   "solids": 14190
+  },
+  {
+   "group": "Gv",
+   "ob": "广场绿岛 10 · 镶带",
+   "verts": 16,
+   "polygons": 12,
+   "solids": 2
+  },
+  {
+   "group": "Gv",
+   "ob": "广场绿岛 11 · 折边基座",
+   "verts": 290,
+   "polygons": 217,
+   "solids": 36
+  },
+  {
+   "group": "Gv",
+   "ob": "广场绿岛 11 · 枝叶",
+   "verts": 119794,
+   "polygons": 80087,
+   "solids": 10095
+  },
+  {
+   "group": "Gv",
+   "ob": "广场绿岛 11 · 镶带",
+   "verts": 20,
+   "polygons": 14,
+   "solids": 2
+  },
+  {
+   "group": "Gv",
+   "ob": "广场绿岛 12 · 折边基座",
+   "verts": 336,
+   "polygons": 252,
+   "solids": 42
+  },
+  {
+   "group": "Gv",
+   "ob": "广场绿岛 12 · 枝叶",
+   "verts": 98790,
+   "polygons": 66045,
+   "solids": 8325
+  },
+  {
+   "group": "Gv",
+   "ob": "广场绿岛 12 · 镶带",
+   "verts": 16,
+   "polygons": 12,
+   "solids": 2
+  },
+  {
+   "group": "Gt",
+   "ob": "广场铺地 01",
+   "verts": 2376,
+   "polygons": 1782,
+   "solids": 297
+  },
+  {
+   "group": "Gt",
+   "ob": "广场铺地 02",
+   "verts": 6600,
+   "polygons": 4950,
+   "solids": 825
+  },
+  {
+   "group": "Gt",
+   "ob": "广场铺地 03",
+   "verts": 17160,
+   "polygons": 12870,
+   "solids": 2145
+  },
+  {
+   "group": "Gt",
+   "ob": "广场铺地 04",
+   "verts": 1584,
+   "polygons": 1188,
+   "solids": 198
+  },
+  {
+   "group": "Gt",
+   "ob": "广场铺地 05",
+   "verts": 14520,
+   "polygons": 10890,
+   "solids": 1815
+  },
+  {
+   "group": "Gt",
+   "ob": "广场铺地 06",
+   "verts": 1584,
+   "polygons": 1188,
+   "solids": 198
+  },
+  {
+   "group": "Gt",
+   "ob": "广场铺地 07",
+   "verts": 15840,
+   "polygons": 11880,
+   "solids": 1980
+  },
+  {
+   "group": "Gt",
+   "ob": "广场铺地 08",
+   "verts": 1584,
+   "polygons": 1188,
+   "solids": 198
+  },
+  {
+   "group": "Gt",
+   "ob": "广场铺地 09",
+   "verts": 15858,
+   "polygons": 11893,
+   "solids": 1982
+  },
+  {
+   "group": "Gt",
+   "ob": "广场铺地 10",
+   "verts": 1600,
+   "polygons": 1200,
+   "solids": 200
+  },
+  {
+   "group": "Gt",
+   "ob": "广场铺地 11",
+   "verts": 15808,
+   "polygons": 11856,
+   "solids": 1976
+  },
+  {
+   "group": "Gt",
+   "ob": "广场铺地 12",
+   "verts": 1584,
+   "polygons": 1188,
+   "solids": 198
+  },
+  {
+   "group": "Gt",
+   "ob": "广场铺地 13",
+   "verts": 16022,
+   "polygons": 12017,
+   "solids": 2003
+  },
+  {
+   "group": "Gt",
+   "ob": "广场铺地 14",
+   "verts": 1504,
+   "polygons": 1128,
+   "solids": 188
+  },
+  {
+   "group": "Gd",
+   "ob": "庭院路缘 · 白杆",
+   "verts": 880,
+   "polygons": 540,
+   "solids": 50
+  },
+  {
+   "group": "Ag",
+   "ob": "弧下南面气窗",
+   "verts": 184,
+   "polygons": 138,
+   "solids": 23
+  },
+  {
+   "group": "Ar",
+   "ob": "弧底小配件 · 南",
+   "verts": 104,
+   "polygons": 62,
+   "solids": 5
+  },
+  {
+   "group": "Ar",
+   "ob": "弧底小配件 · 西",
+   "verts": 104,
+   "polygons": 62,
+   "solids": 5
+  },
+  {
+   "group": "Ar",
+   "ob": "弧腹 · 翼下折板和角尖反边",
+   "verts": 254,
+   "polygons": 191,
+   "solids": 32
+  },
+  {
+   "group": "Wd",
+   "ob": "悬挑横楣 · 分板",
+   "verts": 712,
+   "polygons": 534,
+   "solids": 89
+  },
+  {
+   "group": "Wd",
+   "ob": "悬挑横楣 · 收边",
+   "verts": 1424,
+   "polygons": 1068,
+   "solids": 178
+  },
+  {
+   "group": "Wd",
+   "ob": "悬挑横楣 · 背托",
+   "verts": 712,
+   "polygons": 534,
+   "solids": 89
+  },
+  {
+   "group": "Ng",
+   "ob": "斜折 01 · 型材",
+   "verts": 96,
+   "polygons": 72,
+   "solids": 12
+  },
+  {
+   "group": "Ng",
+   "ob": "斜折 01 · 开扇及压线",
+   "verts": 96,
+   "polygons": 72,
+   "solids": 12
+  },
+  {
+   "group": "Ng",
+   "ob": "斜折 01 · 玻璃",
+   "verts": 24,
+   "polygons": 18,
+   "solids": 3
+  },
+  {
+   "group": "Ng",
+   "ob": "斜折 02 · 型材",
+   "verts": 80,
+   "polygons": 60,
+   "solids": 10
+  },
+  {
+   "group": "Ng",
+   "ob": "斜折 02 · 开扇及压线",
+   "verts": 96,
+   "polygons": 72,
+   "solids": 12
+  },
+  {
+   "group": "Ng",
+   "ob": "斜折 02 · 玻璃",
+   "verts": 24,
+   "polygons": 18,
+   "solids": 3
+  },
+  {
+   "group": "Ng",
+   "ob": "斜折 03 · 型材",
+   "verts": 96,
+   "polygons": 72,
+   "solids": 12
+  },
+  {
+   "group": "Ng",
+   "ob": "斜折 03 · 开扇及压线",
+   "verts": 96,
+   "polygons": 72,
+   "solids": 12
+  },
+  {
+   "group": "Ng",
+   "ob": "斜折 03 · 玻璃",
+   "verts": 24,
+   "polygons": 18,
+   "solids": 3
+  },
+  {
+   "group": "Ng",
+   "ob": "斜折 04 · 型材",
+   "verts": 96,
+   "polygons": 72,
+   "solids": 12
+  },
+  {
+   "group": "Ng",
+   "ob": "斜折 04 · 开扇及压线",
+   "verts": 96,
+   "polygons": 72,
+   "solids": 12
+  },
+  {
+   "group": "Ng",
+   "ob": "斜折 04 · 玻璃",
+   "verts": 24,
+   "polygons": 18,
+   "solids": 3
+  },
+  {
+   "group": "Ng",
+   "ob": "斜折 05 · 型材",
+   "verts": 96,
+   "polygons": 72,
+   "solids": 12
+  },
+  {
+   "group": "Ng",
+   "ob": "斜折 05 · 开扇及压线",
+   "verts": 96,
+   "polygons": 72,
+   "solids": 12
+  },
+  {
+   "group": "Ng",
+   "ob": "斜折 05 · 玻璃",
+   "verts": 24,
+   "polygons": 18,
+   "solids": 3
+  },
+  {
+   "group": "Ng",
+   "ob": "斜折 06 · 型材",
+   "verts": 96,
+   "polygons": 72,
+   "solids": 12
+  },
+  {
+   "group": "Ng",
+   "ob": "斜折 06 · 开扇及压线",
+   "verts": 96,
+   "polygons": 72,
+   "solids": 12
+  },
+  {
+   "group": "Ng",
+   "ob": "斜折 06 · 玻璃",
+   "verts": 24,
+   "polygons": 18,
+   "solids": 3
+  },
+  {
+   "group": "Ng",
+   "ob": "斜折 07 · 型材",
+   "verts": 96,
+   "polygons": 72,
+   "solids": 12
+  },
+  {
+   "group": "Ng",
+   "ob": "斜折 07 · 开扇及压线",
+   "verts": 96,
+   "polygons": 72,
+   "solids": 12
+  },
+  {
+   "group": "Ng",
+   "ob": "斜折 07 · 玻璃",
+   "verts": 24,
+   "polygons": 18,
+   "solids": 3
+  },
+  {
+   "group": "Ng",
+   "ob": "斜折 08 · 型材",
+   "verts": 80,
+   "polygons": 60,
+   "solids": 10
+  },
+  {
+   "group": "Ng",
+   "ob": "斜折 08 · 开扇及压线",
+   "verts": 96,
+   "polygons": 72,
+   "solids": 12
+  },
+  {
+   "group": "Ng",
+   "ob": "斜折 08 · 玻璃",
+   "verts": 24,
+   "polygons": 18,
+   "solids": 3
+  },
+  {
+   "group": "C",
+   "ob": "无内景 · 遮光与基础内侧",
+   "verts": 152,
+   "polygons": 114,
+   "solids": 19
+  },
+  {
+   "group": "R",
+   "ob": "机铝 · 东坡站边卷口",
+   "verts": 2288,
+   "polygons": 1716,
+   "solids": 286
+  },
+  {
+   "group": "R",
+   "ob": "机铝 · 东坡顺缝",
+   "verts": 1144,
+   "polygons": 858,
+   "solids": 143
+  },
+  {
+   "group": "R",
+   "ob": "机铝 · 西坡站边卷口",
+   "verts": 2288,
+   "polygons": 1716,
+   "solids": 286
+  },
+  {
+   "group": "R",
+   "ob": "机铝 · 西坡顺缝",
+   "verts": 1144,
+   "polygons": 858,
+   "solids": 143
+  },
+  {
+   "group": "B",
+   "ob": "架空下沿 · 南侧转角栏杆",
+   "verts": 2968,
+   "polygons": 2210,
+   "solids": 363
+  },
+  {
+   "group": "Wb",
+   "ob": "架空层 · I251 门扇片段 · 双扇框",
+   "verts": 320,
+   "polygons": 240,
+   "solids": 40
+  },
+  {
+   "group": "Wb",
+   "ob": "架空层 · I251 门扇片段 · 双排拉手与轴件",
+   "verts": 1344,
+   "polygons": 828,
+   "solids": 78
+  },
+  {
+   "group": "Wb",
+   "ob": "架空层 · I251 门扇片段 · 玻扇",
+   "verts": 96,
+   "polygons": 72,
+   "solids": 12
+  },
+  {
+   "group": "Wb",
+   "ob": "架空层 · I251 门扇片段 · 遮背",
+   "verts": 88,
+   "polygons": 66,
+   "solids": 11
+  },
+  {
+   "group": "grey",
+   "ob": "检查台 · 白底",
+   "verts": 296,
+   "polygons": 160,
+   "solids": 6
+  },
+  {
+   "group": "Gv",
+   "ob": "樟树3 · 叶片",
+   "verts": 337920,
+   "polygons": 225280,
+   "solids": 28160
+  },
+  {
+   "group": "Gv",
+   "ob": "樟树3 · 枝架",
+   "verts": 4726,
+   "polygons": 3121,
+   "solids": 379
+  },
+  {
+   "group": "Gv",
+   "ob": "樟树4 · 叶片",
+   "verts": 337920,
+   "polygons": 225280,
+   "solids": 28160
+  },
+  {
+   "group": "Gv",
+   "ob": "樟树4 · 枝架",
+   "verts": 4726,
+   "polygons": 3121,
+   "solids": 379
+  },
+  {
+   "group": "Gv",
+   "ob": "樟树5 · 叶片",
+   "verts": 337920,
+   "polygons": 225280,
+   "solids": 28160
+  },
+  {
+   "group": "Gv",
+   "ob": "樟树5 · 枝架",
+   "verts": 4726,
+   "polygons": 3121,
+   "solids": 379
+  },
+  {
+   "group": "Wd",
+   "ob": "檐下 · 小灯架",
+   "verts": 104,
+   "polygons": 62,
+   "solids": 5
+  },
+  {
+   "group": "Wd",
+   "ob": "正西 · 玻璃门组 · 双扇框",
+   "verts": 760,
+   "polygons": 570,
+   "solids": 95
+  },
+  {
+   "group": "Wd",
+   "ob": "正西 · 玻璃门组 · 双排拉手与轴件",
+   "verts": 3584,
+   "polygons": 2208,
+   "solids": 208
+  },
+  {
+   "group": "Wd",
+   "ob": "正西 · 玻璃门组 · 玻扇",
+   "verts": 256,
+   "polygons": 192,
+   "solids": 32
+  },
+  {
+   "group": "Wd",
+   "ob": "正西 · 玻璃门组 · 遮背",
+   "verts": 168,
+   "polygons": 126,
+   "solids": 21
+  },
+  {
+   "group": "Gf",
+   "ob": "气氛地平线 1 · 非测地",
+   "verts": 2888,
+   "polygons": 2166,
+   "solids": 361
+  },
+  {
+   "group": "Gf",
+   "ob": "气氛地平线 2 · 非测地",
+   "verts": 2888,
+   "polygons": 2166,
+   "solids": 361
+  },
+  {
+   "group": "Gf",
+   "ob": "气氛地平线 3 · 非测地",
+   "verts": 2888,
+   "polygons": 2166,
+   "solids": 361
+  },
+  {
+   "group": "Gd",
+   "ob": "灯柱 · 展示位置",
+   "verts": 640,
+   "polygons": 480,
+   "solids": 80
+  },
+  {
+   "group": "No",
+   "ob": "球类剪影 · 局部实景图形",
+   "verts": 410,
+   "polygons": 615,
+   "solids": 1
+  },
+  {
+   "group": "No",
+   "ob": "球馆入口下缘及横额",
+   "verts": 56,
+   "polygons": 42,
+   "solids": 7
+  },
+  {
+   "group": "No",
+   "ob": "球馆横额 · 中文",
+   "verts": 1382,
+   "polygons": 2017,
+   "solids": 23
+  },
+  {
+   "group": "No",
+   "ob": "球馆横额 · 英文",
+   "verts": 2546,
+   "polygons": 3759,
+   "solids": 27
+  },
+  {
+   "group": "S",
+   "ob": "短面折缝",
+   "verts": 564,
+   "polygons": 364,
+   "solids": 41
+  },
+  {
+   "group": "Wb",
+   "ob": "西下窗带 1 · 型材",
+   "verts": 464,
+   "polygons": 348,
+   "solids": 58
+  },
+  {
+   "group": "Wb",
+   "ob": "西下窗带 1 · 幕后",
+   "verts": 176,
+   "polygons": 132,
+   "solids": 22
+  },
+  {
+   "group": "Wb",
+   "ob": "西下窗带 1 · 开扇及压线",
+   "verts": 448,
+   "polygons": 336,
+   "solids": 56
+  },
+  {
+   "group": "Wb",
+   "ob": "西下窗带 1 · 玻璃",
+   "verts": 112,
+   "polygons": 84,
+   "solids": 14
+  },
+  {
+   "group": "Wb",
+   "ob": "西下窗带 2 · 型材",
+   "verts": 400,
+   "polygons": 300,
+   "solids": 50
+  },
+  {
+   "group": "Wb",
+   "ob": "西下窗带 2 · 幕后",
+   "verts": 152,
+   "polygons": 114,
+   "solids": 19
+  },
+  {
+   "group": "Wb",
+   "ob": "西下窗带 2 · 开扇及压线",
+   "verts": 384,
+   "polygons": 288,
+   "solids": 48
+  },
+  {
+   "group": "Wb",
+   "ob": "西下窗带 2 · 玻璃",
+   "verts": 96,
+   "polygons": 72,
+   "solids": 12
+  },
+  {
+   "group": "Wb",
+   "ob": "西低段 1 · 分板",
+   "verts": 160,
+   "polygons": 120,
+   "solids": 20
+  },
+  {
+   "group": "Wb",
+   "ob": "西低段 1 · 背托",
+   "verts": 16,
+   "polygons": 12,
+   "solids": 2
+  },
+  {
+   "group": "Wb",
+   "ob": "西低段 2 · 分板",
+   "verts": 240,
+   "polygons": 180,
+   "solids": 30
+  },
+  {
+   "group": "Wb",
+   "ob": "西低段 2 · 背托",
+   "verts": 24,
+   "polygons": 18,
+   "solids": 3
+  },
+  {
+   "group": "Wb",
+   "ob": "西低段 3 · 分板",
+   "verts": 240,
+   "polygons": 180,
+   "solids": 30
+  },
+  {
+   "group": "Wb",
+   "ob": "西低段 3 · 背托",
+   "verts": 24,
+   "polygons": 18,
+   "solids": 3
+  },
+  {
+   "group": "Wb",
+   "ob": "西低段 4 · 分板",
+   "verts": 400,
+   "polygons": 300,
+   "solids": 50
+  },
+  {
+   "group": "Wb",
+   "ob": "西低段 4 · 背托",
+   "verts": 80,
+   "polygons": 60,
+   "solids": 10
+  },
+  {
+   "group": "Wb",
+   "ob": "西低段 5 · 分板",
+   "verts": 1120,
+   "polygons": 840,
+   "solids": 140
+  },
+  {
+   "group": "Wb",
+   "ob": "西低段 5 · 背托",
+   "verts": 112,
+   "polygons": 84,
+   "solids": 14
+  },
+  {
+   "group": "Wb",
+   "ob": "西低段 6 · 分板",
+   "verts": 1280,
+   "polygons": 960,
+   "solids": 160
+  },
+  {
+   "group": "Wb",
+   "ob": "西低段 6 · 背托",
+   "verts": 128,
+   "polygons": 96,
+   "solids": 16
+  },
+  {
+   "group": "Wb",
+   "ob": "西低段 7 · 分板",
+   "verts": 480,
+   "polygons": 360,
+   "solids": 60
+  },
+  {
+   "group": "Wb",
+   "ob": "西低段 7 · 背托",
+   "verts": 48,
+   "polygons": 36,
+   "solids": 6
+  },
+  {
+   "group": "Ag",
+   "ob": "西侧 · 后衬",
+   "verts": 376,
+   "polygons": 282,
+   "solids": 47
+  },
+  {
+   "group": "Ag",
+   "ob": "西侧 · 弧口压缘",
+   "verts": 576,
+   "polygons": 432,
+   "solids": 72
+  },
+  {
+   "group": "Ag",
+   "ob": "西侧 · 竖梃和横压线",
+   "verts": 400,
+   "polygons": 300,
+   "solids": 50
+  },
+  {
+   "group": "Ag",
+   "ob": "西侧 · 顺弧玻层",
+   "verts": 48,
+   "polygons": 36,
+   "solids": 6
+  },
+  {
+   "group": "No",
+   "ob": "西北 · 玻璃字",
+   "verts": 1072,
+   "polygons": 1576,
+   "solids": 12
+  },
+  {
+   "group": "No",
+   "ob": "西北入口 · 折角内 · 双扇框",
+   "verts": 232,
+   "polygons": 174,
+   "solids": 29
+  },
+  {
+   "group": "No",
+   "ob": "西北入口 · 折角内 · 双排拉手与轴件",
+   "verts": 896,
+   "polygons": 552,
+   "solids": 52
+  },
+  {
+   "group": "No",
+   "ob": "西北入口 · 折角内 · 玻扇",
+   "verts": 64,
+   "polygons": 48,
+   "solids": 8
+  },
+  {
+   "group": "No",
+   "ob": "西北入口 · 折角内 · 遮背",
+   "verts": 72,
+   "polygons": 54,
+   "solids": 9
+  },
+  {
+   "group": "Ar",
+   "ob": "西南共角 · 亮棱",
+   "verts": 444,
+   "polygons": 286,
+   "solids": 32
+  },
+  {
+   "group": "N",
+   "ob": "西块北转面 · 分板",
+   "verts": 3200,
+   "polygons": 2400,
+   "solids": 400
+  },
+  {
+   "group": "N",
+   "ob": "西块北转面 · 收边",
+   "verts": 400,
+   "polygons": 300,
+   "solids": 50
+  },
+  {
+   "group": "N",
+   "ob": "西块北转面 · 背托",
+   "verts": 200,
+   "polygons": 150,
+   "solids": 25
+  },
+  {
+   "group": "W1",
+   "ob": "西折檐｜低位折角 · 双列挂板",
+   "verts": 792,
+   "polygons": 594,
+   "solids": 99
+  },
+  {
+   "group": "W1",
+   "ob": "西折檐｜低位折角 · 背托",
+   "verts": 88,
+   "polygons": 66,
+   "solids": 11
+  },
+  {
+   "group": "W1",
+   "ob": "西折檐｜低位收头 · 滴水棱与转角",
+   "verts": 64,
+   "polygons": 48,
+   "solids": 8
+  },
+  {
+   "group": "W2",
+   "ob": "西折檐｜低口侧界 · 未测墙深",
+   "verts": 304,
+   "polygons": 228,
+   "solids": 38
+  },
+  {
+   "group": "W1",
+   "ob": "西折檐｜低口端部短栏 · 压扶",
+   "verts": 28,
+   "polygons": 16,
+   "solids": 1
+  },
+  {
+   "group": "W1",
+   "ob": "西折檐｜低口端部短栏 · 柱脚",
+   "verts": 248,
+   "polygons": 166,
+   "solids": 21
+  },
+  {
+   "group": "W1",
+   "ob": "西折檐｜低口端部短栏 · 竖栅",
+   "verts": 384,
+   "polygons": 288,
+   "solids": 48
+  },
+  {
+   "group": "W1",
+   "ob": "西折檐｜内回栏 · 压扶",
+   "verts": 28,
+   "polygons": 16,
+   "solids": 1
+  },
+  {
+   "group": "W1",
+   "ob": "西折檐｜内回栏 · 柱脚",
+   "verts": 584,
+   "polygons": 390,
+   "solids": 49
+  },
+  {
+   "group": "W1",
+   "ob": "西折檐｜内回栏 · 竖栅",
+   "verts": 1056,
+   "polygons": 792,
+   "solids": 132
+  },
+  {
+   "group": "W2",
+   "ob": "西折檐｜可拆闭合 · 非地下楼板",
+   "verts": 24,
+   "polygons": 18,
+   "solids": 3
+  },
+  {
+   "group": "W2",
+   "ob": "西折檐｜既有柱脚下接示意",
+   "verts": 32,
+   "polygons": 24,
+   "solids": 4
+  },
+  {
+   "group": "W1",
+   "ob": "西折檐｜近端暗段 · 竖挺与压线",
+   "verts": 432,
+   "polygons": 324,
+   "solids": 54
+  },
+  {
+   "group": "W1",
+   "ob": "西折檐｜近端暗段 · 退玻",
+   "verts": 72,
+   "polygons": 54,
+   "solids": 9
+  },
+  {
+   "group": "Wd",
+   "ob": "西楣 · 卷折顶底和内侧受托",
+   "verts": 512,
+   "polygons": 384,
+   "solids": 64
+  },
+  {
+   "group": "Wg",
+   "ob": "西竖带 A · 型材",
+   "verts": 288,
+   "polygons": 216,
+   "solids": 36
+  },
+  {
+   "group": "Wg",
+   "ob": "西竖带 A · 幕后",
+   "verts": 152,
+   "polygons": 114,
+   "solids": 19
+  },
+  {
+   "group": "Wg",
+   "ob": "西竖带 A · 开扇及压线",
+   "verts": 464,
+   "polygons": 348,
+   "solids": 58
+  },
+  {
+   "group": "Wg",
+   "ob": "西竖带 A · 玻璃",
+   "verts": 96,
+   "polygons": 72,
+   "solids": 12
+  },
+  {
+   "group": "Wg",
+   "ob": "西竖带 B · 型材",
+   "verts": 160,
+   "polygons": 120,
+   "solids": 20
+  },
+  {
+   "group": "Wg",
+   "ob": "西竖带 B · 幕后",
+   "verts": 376,
+   "polygons": 278,
+   "solids": 45
+  },
+  {
+   "group": "Wg",
+   "ob": "西竖带 B · 开扇及压线",
+   "verts": 232,
+   "polygons": 174,
+   "solids": 29
+  },
+  {
+   "group": "Wg",
+   "ob": "西竖带 B · 玻璃",
+   "verts": 48,
+   "polygons": 36,
+   "solids": 6
+  },
+  {
+   "group": "Wg",
+   "ob": "西竖带 C · 型材",
+   "verts": 464,
+   "polygons": 348,
+   "solids": 58
+  },
+  {
+   "group": "Wg",
+   "ob": "西竖带 C · 幕后",
+   "verts": 2480,
+   "polygons": 1842,
+   "solids": 301
+  },
+  {
+   "group": "Wg",
+   "ob": "西竖带 C · 开扇及压线",
+   "verts": 792,
+   "polygons": 594,
+   "solids": 99
+  },
+  {
+   "group": "Wg",
+   "ob": "西竖带 C · 玻璃",
+   "verts": 168,
+   "polygons": 126,
+   "solids": 21
+  },
+  {
+   "group": "Wg",
+   "ob": "西竖带 D · 型材",
+   "verts": 160,
+   "polygons": 120,
+   "solids": 20
+  },
+  {
+   "group": "Wg",
+   "ob": "西竖带 D · 幕后",
+   "verts": 712,
+   "polygons": 528,
+   "solids": 86
+  },
+  {
+   "group": "Wg",
+   "ob": "西竖带 D · 开扇及压线",
+   "verts": 232,
+   "polygons": 174,
+   "solids": 29
+  },
+  {
+   "group": "Wg",
+   "ob": "西竖带 D · 玻璃",
+   "verts": 48,
+   "polygons": 36,
+   "solids": 6
+  },
+  {
+   "group": "Wg",
+   "ob": "西竖带 E · 型材",
+   "verts": 288,
+   "polygons": 216,
+   "solids": 36
+  },
+  {
+   "group": "Wg",
+   "ob": "西竖带 E · 幕后",
+   "verts": 984,
+   "polygons": 728,
+   "solids": 118
+  },
+  {
+   "group": "Wg",
+   "ob": "西竖带 E · 开扇及压线",
+   "verts": 464,
+   "polygons": 348,
+   "solids": 58
+  },
+  {
+   "group": "Wg",
+   "ob": "西竖带 E · 玻璃",
+   "verts": 96,
+   "polygons": 72,
+   "solids": 12
+  },
+  {
+   "group": "Ar",
+   "ob": "西角 ‖ 张帆 · 分板",
+   "verts": 1968,
+   "polygons": 1476,
+   "solids": 246
+  },
+  {
+   "group": "Ar",
+   "ob": "西角 ‖ 张帆 · 收边",
+   "verts": 544,
+   "polygons": 408,
+   "solids": 68
+  },
+  {
+   "group": "Ar",
+   "ob": "西角 ‖ 张帆 · 背托",
+   "verts": 136,
+   "polygons": 102,
+   "solids": 17
+  },
+  {
+   "group": "Wb",
+   "ob": "西贴槛 1 · 分板",
+   "verts": 56,
+   "polygons": 42,
+   "solids": 7
+  },
+  {
+   "group": "Wb",
+   "ob": "西贴槛 1 · 背托",
+   "verts": 56,
+   "polygons": 42,
+   "solids": 7
+  },
+  {
+   "group": "Wb",
+   "ob": "西贴槛 2 · 分板",
+   "verts": 48,
+   "polygons": 36,
+   "solids": 6
+  },
+  {
+   "group": "Wb",
+   "ob": "西贴槛 2 · 背托",
+   "verts": 48,
+   "polygons": 36,
+   "solids": 6
+  },
+  {
+   "group": "Re",
+   "ob": "西边机箱 01 · 压边和百叶",
+   "verts": 152,
+   "polygons": 114,
+   "solids": 19
+  },
+  {
+   "group": "Re",
+   "ob": "西边机箱 01 · 方箱与阴影缝",
+   "verts": 16,
+   "polygons": 12,
+   "solids": 2
+  },
+  {
+   "group": "Re",
+   "ob": "西边机箱 02 · 压边和百叶",
+   "verts": 152,
+   "polygons": 114,
+   "solids": 19
+  },
+  {
+   "group": "Re",
+   "ob": "西边机箱 02 · 方箱与阴影缝",
+   "verts": 16,
+   "polygons": 12,
+   "solids": 2
+  },
+  {
+   "group": "Wd",
+   "ob": "西门 · 字牌",
+   "verts": 216,
+   "polygons": 324,
+   "solids": 4
+  },
+  {
+   "group": "Wd",
+   "ob": "西门 · 英文",
+   "verts": 496,
+   "polygons": 716,
+   "solids": 8
+  },
+  {
+   "group": "M",
+   "ob": "西门平台 · 压梁与滴水线",
+   "verts": 32,
+   "polygons": 24,
+   "solids": 4
+  },
+  {
+   "group": "M",
+   "ob": "西门平台 · 拉缝铺石",
+   "verts": 2896,
+   "polygons": 2172,
+   "solids": 362
+  },
+  {
+   "group": "Re",
+   "ob": "设备平台 · 中部机架和泵组",
+   "verts": 784,
+   "polygons": 588,
+   "solids": 98
+  },
+  {
+   "group": "Re",
+   "ob": "设备平台 · 共用管桥",
+   "verts": 3024,
+   "polygons": 1764,
+   "solids": 126
+  },
+  {
+   "group": "Re",
+   "ob": "设备平台 · 北排双行风面",
+   "verts": 2880,
+   "polygons": 1560,
+   "solids": 60
+  },
+  {
+   "group": "Re",
+   "ob": "设备平台 · 北排框座和侧面百叶",
+   "verts": 240,
+   "polygons": 180,
+   "solids": 30
+  },
+  {
+   "group": "Re",
+   "ob": "设备平台 · 北排细杆件",
+   "verts": 18648,
+   "polygons": 13056,
+   "solids": 1866
+  },
+  {
+   "group": "Re",
+   "ob": "设备平台 · 罩面与格栅",
+   "verts": 2688,
+   "polygons": 1456,
+   "solids": 56
+  },
+  {
+   "group": "Re",
+   "ob": "设备平台 · 翼叶与压条",
+   "verts": 23296,
+   "polygons": 16464,
+   "solids": 2408
+  },
+  {
+   "group": "N",
+   "ob": "转面内侧 · 分板",
+   "verts": 720,
+   "polygons": 540,
+   "solids": 90
+  },
+  {
+   "group": "N",
+   "ob": "转面内侧 · 背托",
+   "verts": 144,
+   "polygons": 108,
+   "solids": 18
+  },
+  {
+   "group": "N",
+   "ob": "转面端柱 · 分板",
+   "verts": 80,
+   "polygons": 60,
+   "solids": 10
+  },
+  {
+   "group": "N",
+   "ob": "转面端柱 · 背托",
+   "verts": 16,
+   "polygons": 12,
+   "solids": 2
+  },
+  {
+   "group": "S",
+   "ob": "近窗口上翻 · 分板",
+   "verts": 16,
+   "polygons": 12,
+   "solids": 2
+  },
+  {
+   "group": "S",
+   "ob": "近窗口上翻 · 收边",
+   "verts": 32,
+   "polygons": 24,
+   "solids": 4
+  },
+  {
+   "group": "S",
+   "ob": "近窗口上翻 · 背托",
+   "verts": 16,
+   "polygons": 12,
+   "solids": 2
+  },
+  {
+   "group": "S",
+   "ob": "近窗脚白板 · 分板",
+   "verts": 64,
+   "polygons": 48,
+   "solids": 8
+  },
+  {
+   "group": "S",
+   "ob": "近窗脚白板 · 背托",
+   "verts": 16,
+   "polygons": 12,
+   "solids": 2
+  },
+  {
+   "group": "Gf",
+   "ob": "远树0 · 叶片",
+   "verts": 34560,
+   "polygons": 23040,
+   "solids": 2880
+  },
+  {
+   "group": "Gf",
+   "ob": "远树0 · 枝架",
+   "verts": 2806,
+   "polygons": 1841,
+   "solids": 219
+  },
+  {
+   "group": "Gf",
+   "ob": "远树1 · 叶片",
+   "verts": 34560,
+   "polygons": 23040,
+   "solids": 2880
+  },
+  {
+   "group": "Gf",
+   "ob": "远树1 · 枝架",
+   "verts": 2806,
+   "polygons": 1841,
+   "solids": 219
+  },
+  {
+   "group": "Ng",
+   "ob": "退台 · 后托与底槛",
+   "verts": 768,
+   "polygons": 576,
+   "solids": 96
+  },
+  {
+   "group": "Ng",
+   "ob": "退台 · 玻璃顶与厚边",
+   "verts": 256,
+   "polygons": 192,
+   "solids": 32
+  },
+  {
+   "group": "W",
+   "ob": "退槽扣边 1",
+   "verts": 524,
+   "polygons": 338,
+   "solids": 38
+  },
+  {
+   "group": "W",
+   "ob": "退槽扣边 2",
+   "verts": 524,
+   "polygons": 338,
+   "solids": 38
+  },
+  {
+   "group": "W",
+   "ob": "退槽扣边 3",
+   "verts": 524,
+   "polygons": 338,
+   "solids": 38
+  },
+  {
+   "group": "N",
+   "ob": "退角北侧下槛 · 分板",
+   "verts": 56,
+   "polygons": 42,
+   "solids": 7
+  },
+  {
+   "group": "N",
+   "ob": "退角北侧下槛 · 背托",
+   "verts": 56,
+   "polygons": 42,
+   "solids": 7
+  },
+  {
+   "group": "Ng",
+   "ob": "退角北侧底窗 · 型材",
+   "verts": 304,
+   "polygons": 228,
+   "solids": 38
+  },
+  {
+   "group": "Ng",
+   "ob": "退角北侧底窗 · 幕后",
+   "verts": 56,
+   "polygons": 42,
+   "solids": 7
+  },
+  {
+   "group": "Ng",
+   "ob": "退角北侧底窗 · 开扇及压线",
+   "verts": 192,
+   "polygons": 144,
+   "solids": 24
+  },
+  {
+   "group": "Ng",
+   "ob": "退角北侧底窗 · 玻璃",
+   "verts": 48,
+   "polygons": 36,
+   "solids": 6
+  },
+  {
+   "group": "No",
+   "ob": "门上 · 运动中心小标",
+   "verts": 1072,
+   "polygons": 1576,
+   "solids": 12
+  },
+  {
+   "group": "No",
+   "ob": "门口 · 斜光带与导向板",
+   "verts": 24,
+   "polygons": 18,
+   "solids": 3
+  },
+  {
+   "group": "Wd",
+   "ob": "门头 · W 记号和分隔线",
+   "verts": 536,
+   "polygons": 310,
+   "solids": 21
+  },
+  {
+   "group": "Wb",
+   "ob": "阶侧横跨 · 分板",
+   "verts": 400,
+   "polygons": 300,
+   "solids": 50
+  },
+  {
+   "group": "Wb",
+   "ob": "阶侧横跨 · 背托",
+   "verts": 80,
+   "polygons": 60,
+   "solids": 10
+  },
+  {
+   "group": "Ws",
+   "ob": "馆名 1 · 江 / 依门头笔形",
+   "verts": 238,
+   "polygons": 341,
+   "solids": 4
+  },
+  {
+   "group": "Ws",
+   "ob": "馆名 1 · 江 / 立边与脚码",
+   "verts": 398,
+   "polygons": 437,
+   "solids": 12
+  },
+  {
+   "group": "Ws",
+   "ob": "馆名 2 · 湾 / 依门头笔形",
+   "verts": 492,
+   "polygons": 718,
+   "solids": 5
+  },
+  {
+   "group": "Ws",
+   "ob": "馆名 2 · 湾 / 立边与脚码",
+   "verts": 692,
+   "polygons": 838,
+   "solids": 15
+  },
+  {
+   "group": "Ws",
+   "ob": "馆名 3 · 体 / 依门头笔形",
+   "verts": 348,
+   "polygons": 514,
+   "solids": 2
+  },
+  {
+   "group": "Ws",
+   "ob": "馆名 3 · 体 / 立边与脚码",
+   "verts": 428,
+   "polygons": 562,
+   "solids": 6
+  },
+  {
+   "group": "Ws",
+   "ob": "馆名 4 · 育 / 依门头笔形",
+   "verts": 378,
+   "polygons": 559,
+   "solids": 3
+  },
+  {
+   "group": "Ws",
+   "ob": "馆名 4 · 育 / 立边与脚码",
+   "verts": 498,
+   "polygons": 631,
+   "solids": 9
+  },
+  {
+   "group": "Ws",
+   "ob": "馆名 5 · 馆 / 依门头笔形",
+   "verts": 434,
+   "polygons": 643,
+   "solids": 3
+  },
+  {
+   "group": "Ws",
+   "ob": "馆名 5 · 馆 / 立边与脚码",
+   "verts": 554,
+   "polygons": 715,
+   "solids": 9
+  },
+  {
+   "group": "Ws",
+   "ob": "馆名高板 · 分板",
+   "verts": 2184,
+   "polygons": 1638,
+   "solids": 273
+  },
+  {
+   "group": "Ws",
+   "ob": "馆名高板 · 收边",
+   "verts": 208,
+   "polygons": 156,
+   "solids": 26
+  },
+  {
+   "group": "Ws",
+   "ob": "馆名高板 · 背托",
+   "verts": 104,
+   "polygons": 78,
+   "solids": 13
+  },
+  {
+   "group": "Ws",
+   "ob": "馆字右 · 进排风格栅",
+   "verts": 152,
+   "polygons": 114,
+   "solids": 19
+  }
+ ],
+ "marks": {
+  "skins": [
+   {
+    "name": "帆列 01",
+    "group": "W",
+    "cols": 10,
+    "n": 110,
+    "rows": 11,
+    "start": 0,
+    "end": 5.95,
+    "lo": 8.41,
+    "hi": 17.95
+   },
+   {
+    "name": "帆列 02",
+    "group": "W",
+    "cols": 4,
+    "n": 44,
+    "rows": 11,
+    "start": 7.1,
+    "end": 9.37,
+    "lo": 8.41,
+    "hi": 17.95
+   },
+   {
+    "name": "帆列 03",
+    "group": "W",
+    "cols": 2,
+    "n": 22,
+    "rows": 11,
+    "start": 10.13,
+    "end": 11.11,
+    "lo": 8.41,
+    "hi": 17.95
+   },
+   {
+    "name": "帆列 04",
+    "group": "W",
+    "cols": 12,
+    "n": 132,
+    "rows": 11,
+    "start": 11.11,
+    "end": 17.76,
+    "lo": 8.41,
+    "hi": 17.95
+   },
+   {
+    "name": "帆列 05",
+    "group": "W",
+    "cols": 7,
+    "n": 77,
+    "rows": 11,
+    "start": 21.18,
+    "end": 25.49,
+    "lo": 8.41,
+    "hi": 17.95
+   },
+   {
+    "name": "帆列 06",
+    "group": "W",
+    "cols": 9,
+    "n": 99,
+    "rows": 11,
+    "start": 26.49,
+    "end": 32.09,
+    "lo": 8.41,
+    "hi": 17.95
+   },
+   {
+    "name": "帆列 07",
+    "group": "W",
+    "cols": 14,
+    "n": 154,
+    "rows": 11,
+    "start": 33.63,
+    "end": 42.34,
+    "lo": 8.41,
+    "hi": 17.95
+   },
+   {
+    "name": "帆列 08",
+    "group": "W",
+    "cols": 11,
+    "n": 121,
+    "rows": 11,
+    "start": 43.77,
+    "end": 50.65,
+    "lo": 8.41,
+    "hi": 17.95
+   },
+   {
+    "name": "帆列 09",
+    "group": "W",
+    "cols": 8,
+    "n": 88,
+    "rows": 11,
+    "start": 52.06,
+    "end": 57.12,
+    "lo": 8.41,
+    "hi": 17.95
+   },
+   {
+    "name": "帆间退槽 1",
+    "group": "W",
+    "cols": 3,
+    "n": 33,
+    "rows": 11,
+    "start": 32.09,
+    "end": 33.63,
+    "lo": 8.41,
+    "hi": 17.852999999999998
+   },
+   {
+    "name": "帆间退槽 2",
+    "group": "W",
+    "cols": 3,
+    "n": 33,
+    "rows": 11,
+    "start": 42.34,
+    "end": 43.77,
+    "lo": 8.41,
+    "hi": 17.852999999999998
+   },
+   {
+    "name": "帆间退槽 3",
+    "group": "W",
+    "cols": 3,
+    "n": 33,
+    "rows": 11,
+    "start": 50.65,
+    "end": 52.06,
+    "lo": 8.41,
+    "hi": 17.852999999999998
+   },
+   {
+    "name": "西低段 1",
+    "group": "Wb",
+    "cols": 2,
+    "n": 20,
+    "rows": 10,
+    "start": 0,
+    "end": 1.5,
+    "lo": 0,
+    "hi": 7.63
+   },
+   {
+    "name": "西低段 2",
+    "group": "Wb",
+    "cols": 3,
+    "n": 30,
+    "rows": 10,
+    "start": 7.61,
+    "end": 9.27,
+    "lo": 0,
+    "hi": 7.63
+   },
+   {
+    "name": "西低段 3",
+    "group": "Wb",
+    "cols": 3,
+    "n": 30,
+    "rows": 10,
+    "start": 15.82,
+    "end": 17.71,
+    "lo": 0,
+    "hi": 7.63
+   },
+   {
+    "name": "西低段 4",
+    "group": "Wb",
+    "cols": 10,
+    "n": 50,
+    "rows": 5,
+    "start": 17.71,
+    "end": 23.53,
+    "lo": 3.35,
+    "hi": 7.63
+   },
+   {
+    "name": "西低段 5",
+    "group": "Wb",
+    "cols": 14,
+    "n": 140,
+    "rows": 10,
+    "start": 23.53,
+    "end": 32.27,
+    "lo": 0,
+    "hi": 7.63
+   },
+   {
+    "name": "西低段 6",
+    "group": "Wb",
+    "cols": 16,
+    "n": 160,
+    "rows": 10,
+    "start": 45.04,
+    "end": 54.83,
+    "lo": 0,
+    "hi": 7.63
+   },
+   {
+    "name": "西低段 7",
+    "group": "Wb",
+    "cols": 6,
+    "n": 60,
+    "rows": 10,
+    "start": 54.83,
+    "end": 58.65,
+    "lo": 0,
+    "hi": 7.63
+   },
+   {
+    "name": "阶侧横跨",
+    "group": "Wb",
+    "cols": 10,
+    "n": 50,
+    "rows": 5,
+    "start": 1.5,
+    "end": 7.61,
+    "lo": 3.35,
+    "hi": 7.63
+   },
+   {
+    "name": "侧庭横跨",
+    "group": "Wb",
+    "cols": 11,
+    "n": 55,
+    "rows": 5,
+    "start": 9.27,
+    "end": 15.82,
+    "lo": 3.35,
+    "hi": 7.63
+   },
+   {
+    "name": "西贴槛 1",
+    "group": "Wb",
+    "cols": 7,
+    "n": 7,
+    "rows": 1,
+    "start": 1.5,
+    "end": 7.61,
+    "lo": 0,
+    "hi": 0.354
+   },
+   {
+    "name": "西贴槛 2",
+    "group": "Wb",
+    "cols": 6,
+    "n": 6,
+    "rows": 1,
+    "start": 9.27,
+    "end": 15.82,
+    "lo": 0,
+    "hi": 0.354
+   },
+   {
+    "name": "悬挑横楣",
+    "group": "Wd",
+    "cols": 89,
+    "n": 89,
+    "rows": 1,
+    "start": 0.13,
+    "end": 58.96,
+    "lo": 7.63,
+    "hi": 8.41
+   },
+   {
+    "name": "馆名高板",
+    "group": "Ws",
+    "cols": 13,
+    "n": 273,
+    "rows": 21,
+    "start": 58.65,
+    "end": 66.42,
+    "lo": 0.0,
+    "hi": 17.95
+   },
+   {
+    "name": "西角 ‖ 张帆",
+    "group": "Ar",
+    "cols": 17,
+    "n": 246,
+    "rows": 16,
+    "start": 66.42,
+    "end": 75.27,
+    "lo": 4.06,
+    "hi": 17.95
+   },
+   {
+    "name": "南角 ‖ 张帆",
+    "group": "Ar",
+    "cols": 16,
+    "n": 227,
+    "rows": 16,
+    "start": 0,
+    "end": 8.37,
+    "lo": 4.06,
+    "hi": 17.95
+   },
+   {
+    "name": "南短面 01",
+    "group": "S",
+    "cols": 8,
+    "n": 128,
+    "rows": 16,
+    "start": 8.37,
+    "end": 13.02,
+    "lo": 4.06,
+    "hi": 17.95
+   },
+   {
+    "name": "近窗脚白板",
+    "group": "S",
+    "cols": 2,
+    "n": 8,
+    "rows": 4,
+    "start": 13.02,
+    "end": 14.1,
+    "lo": 4.06,
+    "hi": 7.81
+   },
+   {
+    "name": "近窗口上翻",
+    "group": "S",
+    "cols": 2,
+    "n": 2,
+    "rows": 1,
+    "start": 13.02,
+    "end": 14.1,
+    "lo": 17.51,
+    "hi": 17.95
+   },
+   {
+    "name": "北块西转面",
+    "group": "N",
+    "cols": 26,
+    "n": 442,
+    "rows": 17,
+    "start": -17.33,
+    "end": 0.0,
+    "lo": 3.47,
+    "hi": 17.95
+   },
+   {
+    "name": "北块西边柱",
+    "group": "N",
+    "cols": 3,
+    "n": 12,
+    "rows": 4,
+    "start": -17.33,
+    "end": -15.31,
+    "lo": 0.0,
+    "hi": 3.47
+   },
+   {
+    "name": "退角北侧下槛",
+    "group": "N",
+    "cols": 7,
+    "n": 7,
+    "rows": 1,
+    "start": -15.31,
+    "end": -7.84,
+    "lo": 0.0,
+    "hi": 0.257
+   },
+   {
+    "name": "内墙短段",
+    "group": "N",
+    "cols": 11,
+    "n": 44,
+    "rows": 4,
+    "start": -7.84,
+    "end": 0.0,
+    "lo": 0.0,
+    "hi": 3.47
+   },
+   {
+    "name": "西块北转面",
+    "group": "N",
+    "cols": 25,
+    "n": 400,
+    "rows": 16,
+    "start": 0.0,
+    "end": 16.27,
+    "lo": 4.18,
+    "hi": 17.95
+   },
+   {
+    "name": "转面端柱",
+    "group": "N",
+    "cols": 2,
+    "n": 10,
+    "rows": 5,
+    "start": 0,
+    "end": 1.28,
+    "lo": 0.0,
+    "hi": 4.18
+   },
+   {
+    "name": "转面内侧",
+    "group": "N",
+    "cols": 18,
+    "n": 90,
+    "rows": 5,
+    "start": 4.16,
+    "end": 16.27,
+    "lo": 0.0,
+    "hi": 4.18
+   },
+   {
+    "name": "北墙树后 · 待实证",
+    "group": "Lo",
+    "cols": 67,
+    "n": 335,
+    "rows": 5,
+    "start": 16.27,
+    "end": 64.13,
+    "lo": 0.0,
+    "hi": 4.15
+   },
+   {
+    "name": "北端 1",
+    "group": "N",
+    "cols": 5,
+    "n": 80,
+    "rows": 16,
+    "start": 16.27,
+    "end": 19.66,
+    "lo": 4.15,
+    "hi": 17.95
+   },
+   {
+    "name": "北端 2",
+    "group": "N",
+    "cols": 16,
+    "n": 256,
+    "rows": 16,
+    "start": 20.96,
+    "end": 31.53,
+    "lo": 4.15,
+    "hi": 17.95
+   },
+   {
+    "name": "北端 3",
+    "group": "N",
+    "cols": 20,
+    "n": 320,
+    "rows": 16,
+    "start": 34.14,
+    "end": 47.64,
+    "lo": 4.15,
+    "hi": 17.95
+   },
+   {
+    "name": "北端 4",
+    "group": "N",
+    "cols": 21,
+    "n": 336,
+    "rows": 16,
+    "start": 50.04,
+    "end": 64.13,
+    "lo": 4.15,
+    "hi": 17.95
+   },
+   {
+    "name": "东地坪带 · 未见窗排",
+    "group": "Lo",
+    "cols": 134,
+    "n": 1340,
+    "rows": 10,
+    "start": -17.33,
+    "end": 75.27,
+    "lo": 0,
+    "hi": 7.76
+   },
+   {
+    "name": "东面 01 · 上段",
+    "group": "E",
+    "cols": 6,
+    "n": 72,
+    "rows": 12,
+    "start": -17.33,
+    "end": -13.19,
+    "lo": 7.76,
+    "hi": 17.95
+   },
+   {
+    "name": "东面 02 · 上段",
+    "group": "E",
+    "cols": 6,
+    "n": 72,
+    "rows": 12,
+    "start": -9.64,
+    "end": -6.01,
+    "lo": 7.76,
+    "hi": 17.95
+   },
+   {
+    "name": "东面 03 · 上段",
+    "group": "E",
+    "cols": 5,
+    "n": 60,
+    "rows": 12,
+    "start": -4.27,
+    "end": -0.98,
+    "lo": 7.76,
+    "hi": 17.95
+   },
+   {
+    "name": "东面 04 · 上段",
+    "group": "Lo",
+    "cols": 12,
+    "n": 144,
+    "rows": 12,
+    "start": 0.64,
+    "end": 8.28,
+    "lo": 7.76,
+    "hi": 17.95
+   },
+   {
+    "name": "东面 05 · 上段",
+    "group": "Lo",
+    "cols": 11,
+    "n": 132,
+    "rows": 12,
+    "start": 9.62,
+    "end": 17.12,
+    "lo": 7.76,
+    "hi": 17.95
+   },
+   {
+    "name": "东面 06 · 上段",
+    "group": "Lo",
+    "cols": 17,
+    "n": 204,
+    "rows": 12,
+    "start": 18.39,
+    "end": 29.72,
+    "lo": 7.76,
+    "hi": 17.95
+   },
+   {
+    "name": "东面 07 · 上段",
+    "group": "Lo",
+    "cols": 27,
+    "n": 324,
+    "rows": 12,
+    "start": 31.28,
+    "end": 48.77,
+    "lo": 7.76,
+    "hi": 17.95
+   },
+   {
+    "name": "东面 08 · 上段",
+    "group": "Lo",
+    "cols": 17,
+    "n": 204,
+    "rows": 12,
+    "start": 51.62,
+    "end": 62.88,
+    "lo": 7.76,
+    "hi": 17.95
+   },
+   {
+    "name": "东面 09 · 上段",
+    "group": "Lo",
+    "cols": 5,
+    "n": 60,
+    "rows": 12,
+    "start": 64.23,
+    "end": 67.35,
+    "lo": 7.76,
+    "hi": 17.95
+   },
+   {
+    "name": "东面 10 · 上段",
+    "group": "Lo",
+    "cols": 10,
+    "n": 120,
+    "rows": 12,
+    "start": 68.69,
+    "end": 75.27,
+    "lo": 7.76,
+    "hi": 17.95
+   },
+   {
+    "name": "南口｜上过梁",
+    "group": "S2",
+    "cols": 16,
+    "n": 16,
+    "rows": 1,
+    "start": 24.43,
+    "end": 34.43,
+    "lo": 8.163,
+    "hi": 9.022
+   },
+   {
+    "name": "南口｜门槛下闭合",
+    "group": "S2",
+    "cols": 15,
+    "n": 75,
+    "rows": 5,
+    "start": 24.43,
+    "end": 34.734,
+    "lo": 0.0,
+    "hi": 4.686
+   },
+   {
+    "name": "南侧上段｜弧折 01",
+    "group": "F1",
+    "cols": 17,
+    "n": 170,
+    "rows": 10,
+    "start": 14.1,
+    "end": 24.879,
+    "lo": 9.047,
+    "hi": 17.95
+   },
+   {
+    "name": "南侧上段｜弧折 02",
+    "group": "F1",
+    "cols": 14,
+    "n": 140,
+    "rows": 10,
+    "start": 25.321,
+    "end": 33.6845,
+    "lo": 9.047,
+    "hi": 17.95
+   },
+   {
+    "name": "南侧上段｜弧折 03",
+    "group": "F1",
+    "cols": 9,
+    "n": 90,
+    "rows": 10,
+    "start": 34.0355,
+    "end": 39.414,
+    "lo": 9.047,
+    "hi": 17.95
+   },
+   {
+    "name": "南侧上段｜弧折 04",
+    "group": "F1",
+    "cols": 14,
+    "n": 140,
+    "rows": 10,
+    "start": 39.726,
+    "end": 48.5215,
+    "lo": 9.047,
+    "hi": 17.95
+   },
+   {
+    "name": "南侧上段｜弧折 05",
+    "group": "F1",
+    "cols": 10,
+    "n": 100,
+    "rows": 10,
+    "start": 48.9785,
+    "end": 55.077999999999996,
+    "lo": 9.047,
+    "hi": 17.95
+   },
+   {
+    "name": "南侧上段｜弧折 06",
+    "group": "F1",
+    "cols": 14,
+    "n": 140,
+    "rows": 10,
+    "start": 55.382,
+    "end": 64.13,
+    "lo": 9.047,
+    "hi": 17.95
+   },
+   {
+    "name": "南侧近梯｜短面基脚",
+    "group": "F2",
+    "cols": 14,
+    "n": 70,
+    "rows": 5,
+    "start": 15.46,
+    "end": 24.43,
+    "lo": 0.0,
+    "hi": 4.06
+   },
+   {
+    "name": "南侧近梯｜退面颊板",
+    "group": "F2",
+    "cols": 16,
+    "n": 64,
+    "rows": 4,
+    "start": 14.1,
+    "end": 24.43,
+    "lo": 4.06,
+    "hi": 7.321
+   },
+   {
+    "name": "南侧近梯｜入槽折面",
+    "group": "F2",
+    "cols": 16,
+    "n": 32,
+    "rows": 2,
+    "start": 14.1,
+    "end": 24.43,
+    "lo": 7.322,
+    "hi": 9.022
+   },
+   {
+    "name": "南侧基座｜下带留白",
+    "group": "F2",
+    "cols": 45,
+    "n": 225,
+    "rows": 5,
+    "start": 34.647,
+    "end": 64.13,
+    "lo": 0.145,
+    "hi": 4.123
+   },
+   {
+    "name": "南侧基座｜由退台至端角",
+    "group": "F2",
+    "cols": 43,
+    "n": 215,
+    "rows": 5,
+    "start": 34.43,
+    "end": 63.494,
+    "lo": 4.184,
+    "hi": 9.022
+   },
+   {
+    "name": "南侧基座｜末端折回",
+    "group": "F2",
+    "cols": 2,
+    "n": 10,
+    "rows": 5,
+    "start": 63.494,
+    "end": 64.13,
+    "lo": 4.184,
+    "hi": 9.022
+   }
+  ],
+  "rebands": [
+   {
+    "name": "A",
+    "old": [
+     9.033,
+     10.867
+    ],
+    "new": [
+     5.95,
+     7.1
+    ],
+    "nx": 2
+   },
+   {
+    "name": "B",
+    "old": [
+     15.733,
+     16.927
+    ],
+    "new": [
+     9.37,
+     10.13
+    ],
+    "nx": 1
+   },
+   {
+    "name": "C",
+    "old": [
+     27.033,
+     31.217
+    ],
+    "new": [
+     17.76,
+     21.18
+    ],
+    "nx": 3
+   },
+   {
+    "name": "D",
+    "old": [
+     37.933,
+     39.117
+    ],
+    "new": [
+     25.49,
+     26.49
+    ],
+    "nx": 1
+   },
+   {
+    "name": "E",
+    "old": [
+     56.533,
+     58.167
+    ],
+    "new": [
+     57.12,
+     58.65
+    ],
+    "nx": 2
+   }
+  ],
+  "glazing": [
+   {
+    "name": "西竖带 A",
+    "k": "Wg",
+    "cols": 2,
+    "rows": 6,
+    "span": [
+     5.95,
+     7.1,
+     8.52,
+     17.48
+    ],
+    "d": 0.39999999999999997,
+    "area": 10.303999999999997,
+    "glass": 12
+   },
+   {
+    "name": "西竖带 B",
+    "k": "Wg",
+    "cols": 1,
+    "rows": 6,
+    "span": [
+     9.37,
+     10.13,
+     8.52,
+     17.48
+    ],
+    "d": 0.39999999999999997,
+    "area": 6.809600000000015,
+    "glass": 6
+   },
+   {
+    "name": "西竖带 C",
+    "k": "Wg",
+    "cols": 3,
+    "rows": 7,
+    "span": [
+     17.76,
+     21.18,
+     8.494,
+     17.5
+    ],
+    "d": 0.39999999999999997,
+    "area": 30.800519999999985,
+    "glass": 21
+   },
+   {
+    "name": "西竖带 D",
+    "k": "Wg",
+    "cols": 1,
+    "rows": 6,
+    "span": [
+     25.49,
+     26.49,
+     8.52,
+     17.48
+    ],
+    "d": 0.39999999999999997,
+    "area": 8.96,
+    "glass": 6
+   },
+   {
+    "name": "西竖带 E",
+    "k": "Wg",
+    "cols": 2,
+    "rows": 6,
+    "span": [
+     57.12,
+     58.65,
+     8.52,
+     17.48
+    ],
+    "d": 0.39999999999999997,
+    "area": 13.70880000000001,
+    "glass": 12
+   },
+   {
+    "name": "西下窗带 1",
+    "k": "Wb",
+    "cols": 7,
+    "rows": 2,
+    "span": [
+     1.5,
+     7.61,
+     0.354,
+     3.35
+    ],
+    "d": 0.138,
+    "area": 18.30556,
+    "glass": 14
+   },
+   {
+    "name": "西下窗带 2",
+    "k": "Wb",
+    "cols": 6,
+    "rows": 2,
+    "span": [
+     9.27,
+     15.82,
+     0.354,
+     3.35
+    ],
+    "d": 0.138,
+    "area": 19.623800000000003,
+    "glass": 12
+   },
+   {
+    "name": "南近窗带",
+    "k": "S",
+    "cols": 1,
+    "rows": 6,
+    "span": [
+     13.02,
+     14.1,
+     7.81,
+     17.51
+    ],
+    "d": 0.399,
+    "area": 10.476000000000004,
+    "glass": 6
+   },
+   {
+    "name": "退角北侧底窗",
+    "k": "Ng",
+    "cols": 6,
+    "rows": 1,
+    "span": [
+     -15.31,
+     -7.84,
+     0.24,
+     3.45
+    ],
+    "d": 0.172,
+    "area": 23.978700000000003,
+    "glass": 6
+   },
+   {
+    "name": "前幅一列",
+    "k": "Ng",
+    "cols": 1,
+    "rows": 3,
+    "span": [
+     -3.83,
+     -2.53,
+     0.148,
+     11.95
+    ],
+    "d": 0.0,
+    "area": 15.342600000000003,
+    "glass": 3
+   },
+   {
+    "name": "前幅球馆挑空",
+    "k": "Ng",
+    "cols": 2,
+    "rows": 2,
+    "span": [
+     -2.53,
+     0.0,
+     4.18,
+     11.95
+    ],
+    "d": 0.0,
+    "area": 19.658099999999997,
+    "glass": 4
+   },
+   {
+    "name": "斜折 01",
+    "k": "Ng",
+    "cols": 1,
+    "rows": 3,
+    "span": [
+     0,
+     1.3680344416717,
+     0.155,
+     11.95
+    ],
+    "d": 0.0,
+    "area": 16.135966239517703,
+    "glass": 3
+   },
+   {
+    "name": "斜折 02",
+    "k": "Ng",
+    "cols": 1,
+    "rows": 3,
+    "span": [
+     0,
+     1.4820373118110084,
+     0.155,
+     11.95
+    ],
+    "d": 0.0,
+    "area": 17.480630092810845,
+    "glass": 3
+   },
+   {
+    "name": "斜折 03",
+    "k": "Ng",
+    "cols": 1,
+    "rows": 3,
+    "span": [
+     0,
+     1.5696095055777413,
+     0.155,
+     11.95
+    ],
+    "d": 0.0,
+    "area": 18.51354411828946,
+    "glass": 3
+   },
+   {
+    "name": "斜折 04",
+    "k": "Ng",
+    "cols": 1,
+    "rows": 3,
+    "span": [
+     0,
+     1.5968960517203368,
+     0.155,
+     11.95
+    ],
+    "d": 0.0,
+    "area": 18.835388930041372,
+    "glass": 3
+   },
+   {
+    "name": "斜折 05",
+    "k": "Ng",
+    "cols": 1,
+    "rows": 3,
+    "span": [
+     0,
+     1.5563498963921953,
+     0.155,
+     11.95
+    ],
+    "d": 0.0,
+    "area": 18.357147027945945,
+    "glass": 3
+   },
+   {
+    "name": "斜折 06",
+    "k": "Ng",
+    "cols": 1,
+    "rows": 3,
+    "span": [
+     0,
+     1.4131967308198812,
+     0.155,
+     11.95
+    ],
+    "d": 0.0,
+    "area": 16.668655440020498,
+    "glass": 3
+   },
+   {
+    "name": "斜折 07",
+    "k": "Ng",
+    "cols": 1,
+    "rows": 3,
+    "span": [
+     0,
+     1.6320000000000014,
+     0.155,
+     11.95
+    ],
+    "d": 0.0,
+    "area": 19.249440000000018,
+    "glass": 3
+   },
+   {
+    "name": "斜折 08",
+    "k": "Ng",
+    "cols": 1,
+    "rows": 3,
+    "span": [
+     0,
+     1.6079999999999988,
+     0.155,
+     11.95
+    ],
+    "d": 0.0,
+    "area": 18.966359999999984,
+    "glass": 3
+   }
+  ],
+  "portals": [
+   {
+    "name": "架空层 · I251 门扇片段",
+    "k": "Wb",
+    "n": 6,
+    "a": 17.71,
+    "b": 23.53,
+    "d": 0.363,
+    "z": 0.032,
+    "h": 3.35,
+    "pairs": 3,
+    "profile": "derived"
+   },
+   {
+    "name": "正西 · 玻璃门组",
+    "k": "Wd",
+    "n": 16,
+    "a": 32.27,
+    "b": 45.04,
+    "d": 0.42,
+    "z": 4.49,
+    "h": 7.63,
+    "pairs": 8,
+    "profile": "derived"
+   },
+   {
+    "name": "西北入口 · 折角内",
+    "k": "No",
+    "n": 4,
+    "a": 1.28,
+    "b": 4.16,
+    "d": 0.603,
+    "z": 0.138,
+    "h": 3.366,
+    "pairs": 2,
+    "profile": "derived"
+   },
+   {
+    "name": "南口｜退入门组",
+    "k": "S2",
+    "n": 8,
+    "a": 24.43,
+    "b": 34.43,
+    "d": 0.113,
+    "z": 4.745,
+    "h": 8.164,
+    "pairs": 4,
+    "profile": "derived"
+   }
+  ],
+  "calligraphy": [
+   {
+    "character": "江",
+    "outline_islands": 4,
+    "front_depth": -0.192,
+    "front_polys": 341,
+    "rim_polys": 437
+   },
+   {
+    "character": "湾",
+    "outline_islands": 5,
+    "front_depth": -0.192,
+    "front_polys": 718,
+    "rim_polys": 838
+   },
+   {
+    "character": "体",
+    "outline_islands": 2,
+    "front_depth": -0.192,
+    "front_polys": 514,
+    "rim_polys": 562
+   },
+   {
+    "character": "育",
+    "outline_islands": 3,
+    "front_depth": -0.192,
+    "front_polys": 559,
+    "rim_polys": 631
+   },
+   {
+    "character": "馆",
+    "outline_islands": 3,
+    "front_depth": -0.192,
+    "front_polys": 643,
+    "rim_polys": 715
+   }
+  ],
+  "hems": [
+   {
+    "face": "W",
+    "axis": 66.42,
+    "z": 4.06
+   },
+   {
+    "face": "W",
+    "axis": 66.54826086956523,
+    "z": 4.06
+   },
+   {
+    "face": "W",
+    "axis": 66.67652173913044,
+    "z": 4.06
+   },
+   {
+    "face": "W",
+    "axis": 66.80478260869566,
+    "z": 4.06
+   },
+   {
+    "face": "W",
+    "axis": 66.93304347826087,
+    "z": 4.06
+   },
+   {
+    "face": "W",
+    "axis": 67.0613043478261,
+    "z": 4.06
+   },
+   {
+    "face": "W",
+    "axis": 67.1895652173913,
+    "z": 4.06
+   },
+   {
+    "face": "W",
+    "axis": 67.31782608695653,
+    "z": 4.06
+   },
+   {
+    "face": "W",
+    "axis": 67.44608695652174,
+    "z": 4.06
+   },
+   {
+    "face": "W",
+    "axis": 67.57434782608696,
+    "z": 4.06
+   },
+   {
+    "face": "W",
+    "axis": 67.70260869565217,
+    "z": 4.06
+   },
+   {
+    "face": "W",
+    "axis": 67.8308695652174,
+    "z": 4.064019262698839
+   },
+   {
+    "face": "W",
+    "axis": 67.95913043478261,
+    "z": 4.070176333368575
+   },
+   {
+    "face": "W",
+    "axis": 68.08739130434783,
+    "z": 4.078468659409905
+   },
+   {
+    "face": "W",
+    "axis": 68.21565217391304,
+    "z": 4.089874808370643
+   },
+   {
+    "face": "W",
+    "axis": 68.34391304347827,
+    "z": 4.105490040952711
+   },
+   {
+    "face": "W",
+    "axis": 68.47217391304348,
+    "z": 4.126008930641246
+   },
+   {
+    "face": "W",
+    "axis": 68.6004347826087,
+    "z": 4.150075346887314
+   },
+   {
+    "face": "W",
+    "axis": 68.72869565217391,
+    "z": 4.177553514853188
+   },
+   {
+    "face": "W",
+    "axis": 68.85695652173914,
+    "z": 4.208543983951151
+   },
+   {
+    "face": "W",
+    "axis": 68.98521739130435,
+    "z": 4.243156564127072
+   },
+   {
+    "face": "W",
+    "axis": 69.11347826086957,
+    "z": 4.2814993060689766
+   },
+   {
+    "face": "W",
+    "axis": 69.24173913043478,
+    "z": 4.323400234625512
+   },
+   {
+    "face": "W",
+    "axis": 69.37,
+    "z": 4.368774053134997
+   },
+   {
+    "face": "W",
+    "axis": 69.49826086956521,
+    "z": 4.417658095937822
+   },
+   {
+    "face": "W",
+    "axis": 69.62652173913044,
+    "z": 4.47009257849212
+   },
+   {
+    "face": "W",
+    "axis": 69.75478260869565,
+    "z": 4.5261201308187
+   },
+   {
+    "face": "W",
+    "axis": 69.88304347826087,
+    "z": 4.585712924881765
+   },
+   {
+    "face": "W",
+    "axis": 70.01130434782608,
+    "z": 4.648775915659627
+   },
+   {
+    "face": "W",
+    "axis": 70.13956521739131,
+    "z": 4.715333197010716
+   },
+   {
+    "face": "W",
+    "axis": 70.26782608695652,
+    "z": 4.785412646402673
+   },
+   {
+    "face": "W",
+    "axis": 70.39608695652174,
+    "z": 4.859043310381441
+   },
+   {
+    "face": "W",
+    "axis": 70.52434782608695,
+    "z": 4.936238907935841
+   },
+   {
+    "face": "W",
+    "axis": 70.65260869565218,
+    "z": 5.016919351619071
+   },
+   {
+    "face": "W",
+    "axis": 70.78086956521739,
+    "z": 5.101086885034458
+   },
+   {
+    "face": "W",
+    "axis": 70.90913043478261,
+    "z": 5.188763486184375
+   },
+   {
+    "face": "W",
+    "axis": 71.03739130434782,
+    "z": 5.2799718057379925
+   },
+   {
+    "face": "W",
+    "axis": 71.16565217391305,
+    "z": 5.374734325580345
+   },
+   {
+    "face": "W",
+    "axis": 71.29391304347826,
+    "z": 5.473002716645532
+   },
+   {
+    "face": "W",
+    "axis": 71.42217391304348,
+    "z": 5.57475284594827
+   },
+   {
+    "face": "W",
+    "axis": 71.55043478260869,
+    "z": 5.680007610642763
+   },
+   {
+    "face": "W",
+    "axis": 71.67869565217391,
+    "z": 5.78879033817044
+   },
+   {
+    "face": "W",
+    "axis": 71.80695652173912,
+    "z": 5.90112475318976
+   },
+   {
+    "face": "W",
+    "axis": 71.93521739130435,
+    "z": 6.017007216537421
+   },
+   {
+    "face": "W",
+    "axis": 72.06347826086956,
+    "z": 6.136388881416561
+   },
+   {
+    "face": "W",
+    "axis": 72.19173913043478,
+    "z": 6.259280726739254
+   },
+   {
+    "face": "W",
+    "axis": 72.32,
+    "z": 6.385696992467779
+   },
+   {
+    "face": "W",
+    "axis": 72.44826086956522,
+    "z": 6.515652194754176
+   },
+   {
+    "face": "W",
+    "axis": 72.57652173913043,
+    "z": 6.649155042043975
+   },
+   {
+    "face": "W",
+    "axis": 72.70478260869565,
+    "z": 6.786161377036336
+   },
+   {
+    "face": "W",
+    "axis": 72.83304347826086,
+    "z": 6.926673292215514
+   },
+   {
+    "face": "W",
+    "axis": 72.96130434782609,
+    "z": 7.070708541595692
+   },
+   {
+    "face": "W",
+    "axis": 73.0895652173913,
+    "z": 7.218285080847107
+   },
+   {
+    "face": "W",
+    "axis": 73.21782608695652,
+    "z": 7.369421036727974
+   },
+   {
+    "face": "W",
+    "axis": 73.34608695652173,
+    "z": 7.524093280511384
+   },
+   {
+    "face": "W",
+    "axis": 73.47434782608696,
+    "z": 7.682279611441222
+   },
+   {
+    "face": "W",
+    "axis": 73.60260869565217,
+    "z": 7.8439947148569225
+   },
+   {
+    "face": "W",
+    "axis": 73.73086956521739,
+    "z": 8.009253428924474
+   },
+   {
+    "face": "W",
+    "axis": 73.8591304347826,
+    "z": 8.178070736932629
+   },
+   {
+    "face": "W",
+    "axis": 73.98739130434782,
+    "z": 8.350382916566833
+   },
+   {
+    "face": "W",
+    "axis": 74.11565217391303,
+    "z": 8.52602690946423
+   },
+   {
+    "face": "W",
+    "axis": 74.24391304347826,
+    "z": 8.705180373924053
+   },
+   {
+    "face": "W",
+    "axis": 74.37217391304347,
+    "z": 8.888046044059266
+   },
+   {
+    "face": "W",
+    "axis": 74.50043478260869,
+    "z": 9.074826767825607
+   },
+   {
+    "face": "W",
+    "axis": 74.62869565217392,
+    "z": 9.265849444266275
+   },
+   {
+    "face": "W",
+    "axis": 74.75695652173913,
+    "z": 9.462755216161934
+   },
+   {
+    "face": "W",
+    "axis": 74.88521739130434,
+    "z": 9.664527679422472
+   },
+   {
+    "face": "W",
+    "axis": 75.01347826086956,
+    "z": 9.869262266998888
+   },
+   {
+    "face": "W",
+    "axis": 75.14173913043479,
+    "z": 10.075054503206411
+   },
+   {
+    "face": "W",
+    "axis": 75.27,
+    "z": 10.28
+   },
+   {
+    "face": "S",
+    "axis": 0.0,
+    "z": 10.28
+   },
+   {
+    "face": "S",
+    "axis": 0.12130434782608694,
+    "z": 10.104699179518128
+   },
+   {
+    "face": "S",
+    "axis": 0.24260869565217388,
+    "z": 9.927954017381271
+   },
+   {
+    "face": "S",
+    "axis": 0.36391304347826087,
+    "z": 9.751380816273006
+   },
+   {
+    "face": "S",
+    "axis": 0.48521739130434777,
+    "z": 9.576595878876905
+   },
+   {
+    "face": "S",
+    "axis": 0.6065217391304347,
+    "z": 9.405215507876546
+   },
+   {
+    "face": "S",
+    "axis": 0.7278260869565217,
+    "z": 9.238705744631881
+   },
+   {
+    "face": "S",
+    "axis": 0.8491304347826086,
+    "z": 9.07604009979422
+   },
+   {
+    "face": "S",
+    "axis": 0.9704347826086955,
+    "z": 8.916475307455169
+   },
+   {
+    "face": "S",
+    "axis": 1.0917391304347825,
+    "z": 8.759811487873248
+   },
+   {
+    "face": "S",
+    "axis": 1.2130434782608694,
+    "z": 8.605848761306984
+   },
+   {
+    "face": "S",
+    "axis": 1.3343478260869563,
+    "z": 8.454387248014893
+   },
+   {
+    "face": "S",
+    "axis": 1.4556521739130435,
+    "z": 8.305293964425502
+   },
+   {
+    "face": "S",
+    "axis": 1.5769565217391304,
+    "z": 8.158764978113993
+   },
+   {
+    "face": "S",
+    "axis": 1.6982608695652173,
+    "z": 8.014833376205214
+   },
+   {
+    "face": "S",
+    "axis": 1.8195652173913042,
+    "z": 7.873498267576663
+   },
+   {
+    "face": "S",
+    "axis": 1.940869565217391,
+    "z": 7.7347587611058355
+   },
+   {
+    "face": "S",
+    "axis": 2.062173913043478,
+    "z": 7.598613965670234
+   },
+   {
+    "face": "S",
+    "axis": 2.183478260869565,
+    "z": 7.465067217031013
+   },
+   {
+    "face": "S",
+    "axis": 2.304782608695652,
+    "z": 7.3341231396981605
+   },
+   {
+    "face": "S",
+    "axis": 2.426086956521739,
+    "z": 7.205775572994101
+   },
+   {
+    "face": "S",
+    "axis": 2.547391304347826,
+    "z": 7.080018077594898
+   },
+   {
+    "face": "S",
+    "axis": 2.6686956521739127,
+    "z": 6.95684421417662
+   },
+   {
+    "face": "S",
+    "axis": 2.79,
+    "z": 6.836247559050257
+   },
+   {
+    "face": "S",
+    "axis": 2.911304347826087,
+    "z": 6.718229679496602
+   },
+   {
+    "face": "S",
+    "axis": 3.0326086956521734,
+    "z": 6.6027952298497254
+   },
+   {
+    "face": "S",
+    "axis": 3.1539130434782607,
+    "z": 6.48994421167504
+   },
+   {
+    "face": "S",
+    "axis": 3.2752173913043476,
+    "z": 6.379676626537953
+   },
+   {
+    "face": "S",
+    "axis": 3.3965217391304345,
+    "z": 6.271992476003874
+   },
+   {
+    "face": "S",
+    "axis": 3.5178260869565214,
+    "z": 6.166892153712874
+   },
+   {
+    "face": "S",
+    "axis": 3.6391304347826083,
+    "z": 6.064380691322935
+   },
+   {
+    "face": "S",
+    "axis": 3.7604347826086952,
+    "z": 5.96445577571113
+   },
+   {
+    "face": "S",
+    "axis": 3.881739130434782,
+    "z": 5.86711241568046
+   },
+   {
+    "face": "S",
+    "axis": 4.003043478260869,
+    "z": 5.77234562003393
+   },
+   {
+    "face": "S",
+    "axis": 4.124347826086956,
+    "z": 5.680150397574536
+   },
+   {
+    "face": "S",
+    "axis": 4.245652173913044,
+    "z": 5.590524833874744
+   },
+   {
+    "face": "S",
+    "axis": 4.36695652173913,
+    "z": 5.503479389549588
+   },
+   {
+    "face": "S",
+    "axis": 4.4882608695652175,
+    "z": 5.419010170007972
+   },
+   {
+    "face": "S",
+    "axis": 4.609565217391304,
+    "z": 5.337110962544737
+   },
+   {
+    "face": "S",
+    "axis": 4.73086956521739,
+    "z": 5.257775554454722
+   },
+   {
+    "face": "S",
+    "axis": 4.852173913043478,
+    "z": 5.180997733032763
+   },
+   {
+    "face": "S",
+    "axis": 4.973478260869564,
+    "z": 5.106777074047247
+   },
+   {
+    "face": "S",
+    "axis": 5.094782608695652,
+    "z": 5.035121638121986
+   },
+   {
+    "face": "S",
+    "axis": 5.216086956521739,
+    "z": 4.966028587496599
+   },
+   {
+    "face": "S",
+    "axis": 5.337391304347825,
+    "z": 4.899494655294683
+   },
+   {
+    "face": "S",
+    "axis": 5.458695652173913,
+    "z": 4.835516574639842
+   },
+   {
+    "face": "S",
+    "axis": 5.58,
+    "z": 4.774091086339867
+   },
+   {
+    "face": "S",
+    "axis": 5.7013043478260865,
+    "z": 4.7152264406093565
+   },
+   {
+    "face": "S",
+    "axis": 5.822608695652174,
+    "z": 4.658925536382419
+   },
+   {
+    "face": "S",
+    "axis": 5.94391304347826,
+    "z": 4.605178866620917
+   },
+   {
+    "face": "S",
+    "axis": 6.065217391304347,
+    "z": 4.553976924286713
+   },
+   {
+    "face": "S",
+    "axis": 6.186521739130434,
+    "z": 4.505310202341671
+   },
+   {
+    "face": "S",
+    "axis": 6.3078260869565215,
+    "z": 4.45917053028883
+   },
+   {
+    "face": "S",
+    "axis": 6.429130434782608,
+    "z": 4.415574182641864
+   },
+   {
+    "face": "S",
+    "axis": 6.550434782608695,
+    "z": 4.374521489711175
+   },
+   {
+    "face": "S",
+    "axis": 6.671739130434782,
+    "z": 4.3360028655609915
+   },
+   {
+    "face": "S",
+    "axis": 6.793043478260869,
+    "z": 4.300008724255538
+   },
+   {
+    "face": "S",
+    "axis": 6.914347826086956,
+    "z": 4.266529479859042
+   },
+   {
+    "face": "S",
+    "axis": 7.035652173913043,
+    "z": 4.235562172636044
+   },
+   {
+    "face": "S",
+    "axis": 7.156956521739129,
+    "z": 4.207132077247503
+   },
+   {
+    "face": "S",
+    "axis": 7.278260869565217,
+    "z": 4.1812280839006695
+   },
+   {
+    "face": "S",
+    "axis": 7.399565217391303,
+    "z": 4.15783277247714
+   },
+   {
+    "face": "S",
+    "axis": 7.5208695652173905,
+    "z": 4.1369287228585145
+   },
+   {
+    "face": "S",
+    "axis": 7.642173913043478,
+    "z": 4.118498514926393
+   },
+   {
+    "face": "S",
+    "axis": 7.763478260869564,
+    "z": 4.103152862686999
+   },
+   {
+    "face": "S",
+    "axis": 7.884782608695652,
+    "z": 4.0917208576809205
+   },
+   {
+    "face": "S",
+    "axis": 8.006086956521738,
+    "z": 4.0829850093615425
+   },
+   {
+    "face": "S",
+    "axis": 8.127391304347826,
+    "z": 4.075649877276504
+   },
+   {
+    "face": "S",
+    "axis": 8.248695652173913,
+    "z": 4.068420020973444
+   },
+   {
+    "face": "S",
+    "axis": 8.37,
+    "z": 4.06
+   }
+  ],
+  "arcglass": [
+   {
+    "k": "西侧",
+    "i": 0,
+    "x": [
+     66.433,
+     67.72699999999999
+    ],
+    "height": [
+     3.8899999999999997,
+     3.8902004415894114
+    ],
+    "clear": 0.17
+   },
+   {
+    "k": "西侧",
+    "i": 1,
+    "x": [
+     67.753,
+     69.047
+    ],
+    "height": [
+     3.891043150184176,
+     4.091156114204438
+    ],
+    "clear": 0.17
+   },
+   {
+    "k": "西侧",
+    "i": 2,
+    "x": [
+     69.07300000000001,
+     70.377
+    ],
+    "height": [
+     4.098993463232533,
+     4.6778599916506005
+    ],
+    "clear": 0.17
+   },
+   {
+    "k": "西侧",
+    "i": 3,
+    "x": [
+     70.403,
+     71.72699999999999
+    ],
+    "height": [
+     4.693113319289118,
+     5.660678407626438
+    ],
+    "clear": 0.17
+   },
+   {
+    "k": "西侧",
+    "i": 4,
+    "x": [
+     71.753,
+     73.077
+    ],
+    "height": [
+     5.683433815157875,
+     7.033670606010574
+    ],
+    "clear": 0.17
+   },
+   {
+    "k": "西侧",
+    "i": 5,
+    "x": [
+     73.10300000000001,
+     74.847
+    ],
+    "height": [
+     7.063948727427503,
+     9.434010329592203
+    ],
+    "clear": 0.17
+   },
+   {
+    "k": "南侧",
+    "i": 0,
+    "x": [
+     0.423,
+     1.957
+    ],
+    "height": [
+     9.495920169751994,
+     7.54650536306294
+    ],
+    "clear": 0.17
+   },
+   {
+    "k": "南侧",
+    "i": 1,
+    "x": [
+     1.9829999999999999,
+     3.517
+    ],
+    "height": [
+     7.517180015946184,
+     5.9975991391078125
+    ],
+    "clear": 0.17
+   },
+   {
+    "k": "南侧",
+    "i": 2,
+    "x": [
+     3.5429999999999997,
+     5.077
+    ],
+    "height": [
+     5.975405333294631,
+     4.875465603894872
+    ],
+    "clear": 0.17
+   },
+   {
+    "k": "南侧",
+    "i": 3,
+    "x": [
+     5.103,
+     6.6370000000000005
+    ],
+    "height": [
+     4.860360266743539,
+     4.176775446554059
+    ],
+    "clear": 0.17
+   },
+   {
+    "k": "南侧",
+    "i": 4,
+    "x": [
+     6.663,
+     8.197000000000001
+    ],
+    "height": [
+     4.168693364319526,
+     3.9015713571995887
+    ],
+    "clear": 0.17
+   },
+   {
+    "k": "南侧",
+    "i": 5,
+    "x": [
+     8.223,
+     9.757
+    ],
+    "height": [
+     3.900007176848381,
+     3.8899999999999997
+    ],
+    "clear": 0.17
+   },
+   {
+    "k": "南侧",
+    "i": 6,
+    "x": [
+     9.783,
+     11.317
+    ],
+    "height": [
+     3.8899999999999997,
+     3.8899999999999997
+    ],
+    "clear": 0.17
+   },
+   {
+    "k": "南侧",
+    "i": 7,
+    "x": [
+     11.343,
+     12.877
+    ],
+    "height": [
+     3.8899999999999997,
+     3.8899999999999997
+    ],
+    "clear": 0.17
+   },
+   {
+    "k": "南侧",
+    "i": 8,
+    "x": [
+     12.903,
+     14.437
+    ],
+    "height": [
+     3.8899999999999997,
+     3.8899999999999997
+    ],
+    "clear": 0.17
+   },
+   {
+    "k": "南侧",
+    "i": 9,
+    "x": [
+     14.463,
+     15.447000000000001
+    ],
+    "height": [
+     3.8899999999999997,
+     3.8899999999999997
+    ],
+    "clear": 0.17
+   }
+  ],
+  "north": [
+   {
+    "x": [
+     19.66,
+     20.96
+    ],
+    "certainty": "挡树；仅宽区间"
+   },
+   {
+    "x": [
+     31.53,
+     34.14
+    ],
+    "certainty": "挡树；仅宽区间"
+   },
+   {
+    "x": [
+     47.64,
+     50.04
+    ],
+    "certainty": "挡树；仅宽区间"
+   }
+  ],
+  "east": [
+   {
+    "i": 1,
+    "axis": [
+     -13.19,
+     -9.64
+    ],
+    "z": [
+     7.88,
+     17.529999999999998
+    ],
+    "evidence": "three",
+    "divisions": null
+   },
+   {
+    "i": 2,
+    "axis": [
+     -6.01,
+     -4.27
+    ],
+    "z": [
+     7.88,
+     17.529999999999998
+    ],
+    "evidence": "three",
+    "divisions": null
+   },
+   {
+    "i": 3,
+    "axis": [
+     -0.98,
+     0.64
+    ],
+    "z": [
+     7.88,
+     17.529999999999998
+    ],
+    "evidence": "three",
+    "divisions": null
+   },
+   {
+    "i": 4,
+    "axis": [
+     8.28,
+     9.62
+    ],
+    "z": [
+     9.071,
+     17.269
+    ],
+    "evidence": "unresolved fragment",
+    "divisions": null
+   },
+   {
+    "i": 5,
+    "axis": [
+     17.12,
+     18.39
+    ],
+    "z": [
+     10.46,
+     17.269
+    ],
+    "evidence": "unresolved fragment",
+    "divisions": null
+   },
+   {
+    "i": 6,
+    "axis": [
+     29.72,
+     31.28
+    ],
+    "z": [
+     9.071,
+     17.269
+    ],
+    "evidence": "unresolved fragment",
+    "divisions": null
+   },
+   {
+    "i": 7,
+    "axis": [
+     48.77,
+     51.62
+    ],
+    "z": [
+     9.071,
+     17.269
+    ],
+    "evidence": "unresolved fragment",
+    "divisions": null
+   },
+   {
+    "i": 8,
+    "axis": [
+     62.88,
+     64.23
+    ],
+    "z": [
+     10.46,
+     17.269
+    ],
+    "evidence": "unresolved fragment",
+    "divisions": null
+   },
+   {
+    "i": 9,
+    "axis": [
+     67.35,
+     68.69
+    ],
+    "z": [
+     10.46,
+     17.269
+    ],
+    "evidence": "unresolved fragment",
+    "divisions": null
+   }
+  ],
+  "stair": [
+   {
+    "flight": "W",
+    "row": 1,
+    "low": 0.0,
+    "high": 0.1796,
+    "start": [
+     -19.215,
+     39.645,
+     0.1796
+    ],
+    "end": [
+     -18.746271129141313,
+     39.623701825557816,
+     0.1796
+    ],
+    "count": 14,
+    "nose": 0.042
+   },
+   {
+    "flight": "W",
+    "row": 2,
+    "low": 0.1796,
+    "high": 0.3592,
+    "start": [
+     -18.746271129141313,
+     39.623701825557816,
+     0.3592
+    ],
+    "end": [
+     -18.277542258282622,
+     39.602403651115615,
+     0.3592
+    ],
+    "count": 14,
+    "nose": 0.042
+   },
+   {
+    "flight": "W",
+    "row": 3,
+    "low": 0.3592,
+    "high": 0.5388000000000001,
+    "start": [
+     -18.277542258282622,
+     39.602403651115615,
+     0.5388000000000001
+    ],
+    "end": [
+     -17.808813387423935,
+     39.58110547667343,
+     0.5388000000000001
+    ],
+    "count": 14,
+    "nose": 0.042
+   },
+   {
+    "flight": "W",
+    "row": 4,
+    "low": 0.5388000000000001,
+    "high": 0.7184,
+    "start": [
+     -17.808813387423935,
+     39.58110547667343,
+     0.7184
+    ],
+    "end": [
+     -17.34008451656525,
+     39.55980730223124,
+     0.7184
+    ],
+    "count": 14,
+    "nose": 0.042
+   },
+   {
+    "flight": "W",
+    "row": 5,
+    "low": 0.7184,
+    "high": 0.8980000000000001,
+    "start": [
+     -17.34008451656525,
+     39.55980730223124,
+     0.8980000000000001
+    ],
+    "end": [
+     -16.871355645706558,
+     39.53850912778905,
+     0.8980000000000001
+    ],
+    "count": 14,
+    "nose": 0.042
+   },
+   {
+    "flight": "W",
+    "row": 6,
+    "low": 0.8980000000000001,
+    "high": 1.0776000000000001,
+    "start": [
+     -16.871355645706558,
+     39.53850912778905,
+     1.0776000000000001
+    ],
+    "end": [
+     -16.40262677484787,
+     39.517210953346854,
+     1.0776000000000001
+    ],
+    "count": 14,
+    "nose": 0.042
+   },
+   {
+    "flight": "W",
+    "row": 7,
+    "low": 1.0776000000000001,
+    "high": 1.2572,
+    "start": [
+     -16.40262677484787,
+     39.517210953346854,
+     1.2572
+    ],
+    "end": [
+     -15.93389790398918,
+     39.49591277890467,
+     1.2572
+    ],
+    "count": 14,
+    "nose": 0.042
+   },
+   {
+    "flight": "W",
+    "row": 8,
+    "low": 1.2572,
+    "high": 1.4368,
+    "start": [
+     -15.93389790398918,
+     39.49591277890467,
+     1.4368
+    ],
+    "end": [
+     -14.391779918864096,
+     39.425841784989856,
+     1.4368
+    ],
+    "count": 14,
+    "nose": 0.042
+   },
+   {
+    "flight": "W",
+    "row": 9,
+    "low": 1.4368,
+    "high": 1.6164,
+    "start": [
+     -14.391779918864096,
+     39.425841784989856,
+     1.6164
+    ],
+    "end": [
+     -13.923051048005409,
+     39.40454361054767,
+     1.6164
+    ],
+    "count": 14,
+    "nose": 0.042
+   },
+   {
+    "flight": "W",
+    "row": 10,
+    "low": 1.6164,
+    "high": 1.7960000000000003,
+    "start": [
+     -13.923051048005409,
+     39.40454361054767,
+     1.7960000000000003
+    ],
+    "end": [
+     -13.454322177146722,
+     39.383245436105476,
+     1.7960000000000003
+    ],
+    "count": 14,
+    "nose": 0.042
+   },
+   {
+    "flight": "W",
+    "row": 11,
+    "low": 1.7960000000000003,
+    "high": 1.9756,
+    "start": [
+     -13.454322177146722,
+     39.383245436105476,
+     1.9756
+    ],
+    "end": [
+     -12.985593306288031,
+     39.36194726166329,
+     1.9756
+    ],
+    "count": 14,
+    "nose": 0.042
+   },
+   {
+    "flight": "W",
+    "row": 12,
+    "low": 1.9756,
+    "high": 2.1552000000000002,
+    "start": [
+     -12.985593306288031,
+     39.36194726166329,
+     2.1552000000000002
+    ],
+    "end": [
+     -12.516864435429344,
+     39.340649087221095,
+     2.1552000000000002
+    ],
+    "count": 14,
+    "nose": 0.042
+   },
+   {
+    "flight": "W",
+    "row": 13,
+    "low": 2.1552000000000002,
+    "high": 2.3348,
+    "start": [
+     -12.516864435429344,
+     39.340649087221095,
+     2.3348
+    ],
+    "end": [
+     -12.048135564570655,
+     39.31935091277891,
+     2.3348
+    ],
+    "count": 14,
+    "nose": 0.042
+   },
+   {
+    "flight": "W",
+    "row": 14,
+    "low": 2.3348,
+    "high": 2.5144,
+    "start": [
+     -12.048135564570655,
+     39.31935091277891,
+     2.5144
+    ],
+    "end": [
+     -11.579406693711968,
+     39.29805273833671,
+     2.5144
+    ],
+    "count": 14,
+    "nose": 0.042
+   },
+   {
+    "flight": "W",
+    "row": 15,
+    "low": 2.5144,
+    "high": 2.694,
+    "start": [
+     -11.579406693711968,
+     39.29805273833671,
+     2.694
+    ],
+    "end": [
+     -11.11067782285328,
+     39.27675456389452,
+     2.694
+    ],
+    "count": 14,
+    "nose": 0.042
+   },
+   {
+    "flight": "W",
+    "row": 16,
+    "low": 2.694,
+    "high": 2.8736,
+    "start": [
+     -11.11067782285328,
+     39.27675456389452,
+     2.8736
+    ],
+    "end": [
+     -10.64194895199459,
+     39.255456389452334,
+     2.8736
+    ],
+    "count": 14,
+    "nose": 0.042
+   },
+   {
+    "flight": "W",
+    "row": 17,
+    "low": 2.8736,
+    "high": 3.0532000000000004,
+    "start": [
+     -10.64194895199459,
+     39.255456389452334,
+     3.0532000000000004
+    ],
+    "end": [
+     -9.099830966869506,
+     39.18538539553753,
+     3.0532000000000004
+    ],
+    "count": 14,
+    "nose": 0.042
+   },
+   {
+    "flight": "W",
+    "row": 18,
+    "low": 3.0532000000000004,
+    "high": 3.2328,
+    "start": [
+     -9.099830966869506,
+     39.18538539553753,
+     3.2328
+    ],
+    "end": [
+     -8.631102096010817,
+     39.16408722109533,
+     3.2328
+    ],
+    "count": 14,
+    "nose": 0.042
+   },
+   {
+    "flight": "W",
+    "row": 19,
+    "low": 3.2328,
+    "high": 3.4124000000000003,
+    "start": [
+     -8.631102096010817,
+     39.16408722109533,
+     3.4124000000000003
+    ],
+    "end": [
+     -8.16237322515213,
+     39.14278904665314,
+     3.4124000000000003
+    ],
+    "count": 14,
+    "nose": 0.042
+   },
+   {
+    "flight": "W",
+    "row": 20,
+    "low": 3.4124000000000003,
+    "high": 3.5920000000000005,
+    "start": [
+     -8.16237322515213,
+     39.14278904665314,
+     3.5920000000000005
+    ],
+    "end": [
+     -7.693644354293441,
+     39.121490872210956,
+     3.5920000000000005
+    ],
+    "count": 14,
+    "nose": 0.042
+   },
+   {
+    "flight": "W",
+    "row": 21,
+    "low": 3.5920000000000005,
+    "high": 3.7716,
+    "start": [
+     -7.693644354293441,
+     39.121490872210956,
+     3.7716
+    ],
+    "end": [
+     -7.224915483434753,
+     39.10019269776876,
+     3.7716
+    ],
+    "count": 14,
+    "nose": 0.042
+   },
+   {
+    "flight": "W",
+    "row": 22,
+    "low": 3.7716,
+    "high": 3.9512,
+    "start": [
+     -7.224915483434753,
+     39.10019269776876,
+     3.9512
+    ],
+    "end": [
+     -6.756186612576065,
+     39.07889452332657,
+     3.9512
+    ],
+    "count": 14,
+    "nose": 0.042
+   },
+   {
+    "flight": "W",
+    "row": 23,
+    "low": 3.9512,
+    "high": 4.130800000000001,
+    "start": [
+     -6.756186612576065,
+     39.07889452332657,
+     4.130800000000001
+    ],
+    "end": [
+     -6.287457741717377,
+     39.05759634888438,
+     4.130800000000001
+    ],
+    "count": 14,
+    "nose": 0.042
+   },
+   {
+    "flight": "W",
+    "row": 24,
+    "low": 4.130800000000001,
+    "high": 4.3104000000000005,
+    "start": [
+     -6.287457741717377,
+     39.05759634888438,
+     4.3104000000000005
+    ],
+    "end": [
+     -5.8187288708586875,
+     39.03629817444219,
+     4.3104000000000005
+    ],
+    "count": 14,
+    "nose": 0.042
+   },
+   {
+    "flight": "W",
+    "row": 25,
+    "low": 4.3104000000000005,
+    "high": 4.49,
+    "start": [
+     -5.8187288708586875,
+     39.03629817444219,
+     4.49
+    ],
+    "end": [
+     -5.35,
+     39.015,
+     4.49
+    ],
+    "count": 14,
+    "nose": 0.042
+   },
+   {
+    "flight": "北回",
+    "row": 1,
+    "low": 0.0,
+    "high": 0.29000000000000004,
+    "start": [
+     -1.921,
+     4.32,
+     0.29000000000000004
+    ],
+    "end": [
+     -1.903233727810651,
+     4.668520710059172,
+     0.29000000000000004
+    ],
+    "count": 4
+   },
+   {
+    "flight": "北回",
+    "row": 2,
+    "low": 0.29000000000000004,
+    "high": 0.44000000000000006,
+    "start": [
+     -1.903233727810651,
+     4.668520710059172,
+     0.44000000000000006
+    ],
+    "end": [
+     -1.8854674556213018,
+     5.0170414201183435,
+     0.44000000000000006
+    ],
+    "count": 4
+   },
+   {
+    "flight": "北回",
+    "row": 3,
+    "low": 0.44000000000000006,
+    "high": 0.5900000000000001,
+    "start": [
+     -1.8854674556213018,
+     5.0170414201183435,
+     0.5900000000000001
+    ],
+    "end": [
+     -1.8677011834319528,
+     5.365562130177516,
+     0.5900000000000001
+    ],
+    "count": 4
+   },
+   {
+    "flight": "北回",
+    "row": 4,
+    "low": 0.5900000000000001,
+    "high": 0.7400000000000001,
+    "start": [
+     -1.8677011834319528,
+     5.365562130177516,
+     0.7400000000000001
+    ],
+    "end": [
+     -1.8499349112426036,
+     5.714082840236687,
+     0.7400000000000001
+    ],
+    "count": 4
+   },
+   {
+    "flight": "北回",
+    "row": 5,
+    "low": 0.7400000000000001,
+    "high": 0.8900000000000001,
+    "start": [
+     -1.8499349112426036,
+     5.714082840236687,
+     0.8900000000000001
+    ],
+    "end": [
+     -1.8321686390532546,
+     6.062603550295858,
+     0.8900000000000001
+    ],
+    "count": 4
+   },
+   {
+    "flight": "北回",
+    "row": 6,
+    "low": 0.8900000000000001,
+    "high": 1.04,
+    "start": [
+     -1.8321686390532546,
+     6.062603550295858,
+     1.04
+    ],
+    "end": [
+     -1.8144023668639053,
+     6.411124260355031,
+     1.04
+    ],
+    "count": 4
+   },
+   {
+    "flight": "北回",
+    "row": 7,
+    "low": 1.04,
+    "high": 1.19,
+    "start": [
+     -1.8144023668639053,
+     6.411124260355031,
+     1.19
+    ],
+    "end": [
+     -1.7966360946745563,
+     6.759644970414202,
+     1.19
+    ],
+    "count": 4
+   },
+   {
+    "flight": "北回",
+    "row": 8,
+    "low": 1.19,
+    "high": 1.3400000000000003,
+    "start": [
+     -1.7966360946745563,
+     6.759644970414202,
+     1.3400000000000003
+    ],
+    "end": [
+     -1.778869822485207,
+     7.108165680473373,
+     1.3400000000000003
+    ],
+    "count": 4
+   },
+   {
+    "flight": "北回",
+    "row": 9,
+    "low": 1.3400000000000003,
+    "high": 1.4900000000000002,
+    "start": [
+     -1.778869822485207,
+     7.108165680473373,
+     1.4900000000000002
+    ],
+    "end": [
+     -1.761103550295858,
+     7.456686390532545,
+     1.4900000000000002
+    ],
+    "count": 4
+   },
+   {
+    "flight": "北回",
+    "row": 10,
+    "low": 1.4900000000000002,
+    "high": 1.6400000000000001,
+    "start": [
+     -1.761103550295858,
+     7.456686390532545,
+     1.6400000000000001
+    ],
+    "end": [
+     -1.700698224852071,
+     8.641656804733728,
+     1.6400000000000001
+    ],
+    "count": 4
+   },
+   {
+    "flight": "北回",
+    "row": 11,
+    "low": 1.6400000000000001,
+    "high": 1.7900000000000005,
+    "start": [
+     -1.700698224852071,
+     8.641656804733728,
+     1.7900000000000005
+    ],
+    "end": [
+     -1.6829319526627218,
+     8.9901775147929,
+     1.7900000000000005
+    ],
+    "count": 4
+   },
+   {
+    "flight": "北回",
+    "row": 12,
+    "low": 1.7900000000000005,
+    "high": 1.94,
+    "start": [
+     -1.6829319526627218,
+     8.9901775147929,
+     1.94
+    ],
+    "end": [
+     -1.6651656804733728,
+     9.338698224852074,
+     1.94
+    ],
+    "count": 4
+   },
+   {
+    "flight": "北回",
+    "row": 13,
+    "low": 1.94,
+    "high": 2.0900000000000003,
+    "start": [
+     -1.6651656804733728,
+     9.338698224852074,
+     2.0900000000000003
+    ],
+    "end": [
+     -1.6473994082840235,
+     9.687218934911243,
+     2.0900000000000003
+    ],
+    "count": 4
+   },
+   {
+    "flight": "北回",
+    "row": 14,
+    "low": 2.0900000000000003,
+    "high": 2.24,
+    "start": [
+     -1.6473994082840235,
+     9.687218934911243,
+     2.24
+    ],
+    "end": [
+     -1.6296331360946745,
+     10.035739644970414,
+     2.24
+    ],
+    "count": 4
+   },
+   {
+    "flight": "北回",
+    "row": 15,
+    "low": 2.24,
+    "high": 2.3900000000000006,
+    "start": [
+     -1.6296331360946745,
+     10.035739644970414,
+     2.3900000000000006
+    ],
+    "end": [
+     -1.6118668639053253,
+     10.384260355029586,
+     2.3900000000000006
+    ],
+    "count": 4
+   },
+   {
+    "flight": "北回",
+    "row": 16,
+    "low": 2.3900000000000006,
+    "high": 2.5400000000000005,
+    "start": [
+     -1.6118668639053253,
+     10.384260355029586,
+     2.5400000000000005
+    ],
+    "end": [
+     -1.5941005917159763,
+     10.732781065088759,
+     2.5400000000000005
+    ],
+    "count": 4
+   },
+   {
+    "flight": "北回",
+    "row": 17,
+    "low": 2.5400000000000005,
+    "high": 2.6900000000000004,
+    "start": [
+     -1.5941005917159763,
+     10.732781065088759,
+     2.6900000000000004
+    ],
+    "end": [
+     -1.5763343195266273,
+     11.081301775147931,
+     2.6900000000000004
+    ],
+    "count": 4
+   },
+   {
+    "flight": "北回",
+    "row": 18,
+    "low": 2.6900000000000004,
+    "high": 2.8400000000000003,
+    "start": [
+     -1.5763343195266273,
+     11.081301775147931,
+     2.8400000000000003
+    ],
+    "end": [
+     -1.558568047337278,
+     11.4298224852071,
+     2.8400000000000003
+    ],
+    "count": 4
+   },
+   {
+    "flight": "北回",
+    "row": 19,
+    "low": 2.8400000000000003,
+    "high": 2.99,
+    "start": [
+     -1.558568047337278,
+     11.4298224852071,
+     2.99
+    ],
+    "end": [
+     -1.540801775147929,
+     11.778343195266274,
+     2.99
+    ],
+    "count": 4
+   },
+   {
+    "flight": "北回",
+    "row": 20,
+    "low": 2.99,
+    "high": 3.1400000000000006,
+    "start": [
+     -1.540801775147929,
+     11.778343195266274,
+     3.1400000000000006
+    ],
+    "end": [
+     -1.480396449704142,
+     12.963313609467457,
+     3.1400000000000006
+    ],
+    "count": 4
+   },
+   {
+    "flight": "北回",
+    "row": 21,
+    "low": 3.1400000000000006,
+    "high": 3.2900000000000005,
+    "start": [
+     -1.480396449704142,
+     12.963313609467457,
+     3.2900000000000005
+    ],
+    "end": [
+     -1.462630177514793,
+     13.311834319526628,
+     3.2900000000000005
+    ],
+    "count": 4
+   },
+   {
+    "flight": "北回",
+    "row": 22,
+    "low": 3.2900000000000005,
+    "high": 3.440000000000001,
+    "start": [
+     -1.462630177514793,
+     13.311834319526628,
+     3.440000000000001
+    ],
+    "end": [
+     -1.444863905325444,
+     13.6603550295858,
+     3.440000000000001
+    ],
+    "count": 4
+   },
+   {
+    "flight": "北回",
+    "row": 23,
+    "low": 3.440000000000001,
+    "high": 3.5900000000000003,
+    "start": [
+     -1.444863905325444,
+     13.6603550295858,
+     3.5900000000000003
+    ],
+    "end": [
+     -1.4270976331360947,
+     14.00887573964497,
+     3.5900000000000003
+    ],
+    "count": 4
+   },
+   {
+    "flight": "北回",
+    "row": 24,
+    "low": 3.5900000000000003,
+    "high": 3.74,
+    "start": [
+     -1.4270976331360947,
+     14.00887573964497,
+     3.74
+    ],
+    "end": [
+     -1.4093313609467457,
+     14.357396449704144,
+     3.74
+    ],
+    "count": 4
+   },
+   {
+    "flight": "北回",
+    "row": 25,
+    "low": 3.74,
+    "high": 3.8900000000000006,
+    "start": [
+     -1.4093313609467457,
+     14.357396449704144,
+     3.8900000000000006
+    ],
+    "end": [
+     -1.3915650887573965,
+     14.705917159763315,
+     3.8900000000000006
+    ],
+    "count": 4
+   },
+   {
+    "flight": "北回",
+    "row": 26,
+    "low": 3.8900000000000006,
+    "high": 4.04,
+    "start": [
+     -1.3915650887573965,
+     14.705917159763315,
+     4.04
+    ],
+    "end": [
+     -1.3737988165680475,
+     15.054437869822486,
+     4.04
+    ],
+    "count": 4
+   },
+   {
+    "flight": "北回",
+    "row": 27,
+    "low": 4.04,
+    "high": 4.19,
+    "start": [
+     -1.3737988165680475,
+     15.054437869822486,
+     4.19
+    ],
+    "end": [
+     -1.3560325443786982,
+     15.402958579881659,
+     4.19
+    ],
+    "count": 4
+   },
+   {
+    "flight": "北回",
+    "row": 28,
+    "low": 4.19,
+    "high": 4.34,
+    "start": [
+     -1.3560325443786982,
+     15.402958579881659,
+     4.34
+    ],
+    "end": [
+     -1.3382662721893492,
+     15.751479289940828,
+     4.34
+    ],
+    "count": 4
+   },
+   {
+    "flight": "北回",
+    "row": 29,
+    "low": 4.34,
+    "high": 4.49,
+    "start": [
+     -1.3382662721893492,
+     15.751479289940828,
+     4.49
+    ],
+    "end": [
+     -1.3205,
+     16.1,
+     4.49
+    ],
+    "count": 4
+   },
+   {
+    "flight": "南回",
+    "row": 1,
+    "low": 0.0,
+    "high": 0.29000000000000004,
+    "start": [
+     -2.2110000000000003,
+     72.35,
+     0.29000000000000004
+    ],
+    "end": [
+     -2.1864289940828403,
+     72.0284023668639,
+     0.29000000000000004
+    ],
+    "count": 4
+   },
+   {
+    "flight": "南回",
+    "row": 2,
+    "low": 0.29000000000000004,
+    "high": 0.44000000000000006,
+    "start": [
+     -2.1864289940828403,
+     72.0284023668639,
+     0.44000000000000006
+    ],
+    "end": [
+     -2.1618579881656808,
+     71.70680473372781,
+     0.44000000000000006
+    ],
+    "count": 4
+   },
+   {
+    "flight": "南回",
+    "row": 3,
+    "low": 0.44000000000000006,
+    "high": 0.5900000000000001,
+    "start": [
+     -2.1618579881656808,
+     71.70680473372781,
+     0.5900000000000001
+    ],
+    "end": [
+     -2.1372869822485208,
+     71.38520710059171,
+     0.5900000000000001
+    ],
+    "count": 4
+   },
+   {
+    "flight": "南回",
+    "row": 4,
+    "low": 0.5900000000000001,
+    "high": 0.7400000000000001,
+    "start": [
+     -2.1372869822485208,
+     71.38520710059171,
+     0.7400000000000001
+    ],
+    "end": [
+     -2.1127159763313608,
+     71.06360946745562,
+     0.7400000000000001
+    ],
+    "count": 4
+   },
+   {
+    "flight": "南回",
+    "row": 5,
+    "low": 0.7400000000000001,
+    "high": 0.8900000000000001,
+    "start": [
+     -2.1127159763313608,
+     71.06360946745562,
+     0.8900000000000001
+    ],
+    "end": [
+     -2.0881449704142008,
+     70.74201183431953,
+     0.8900000000000001
+    ],
+    "count": 4
+   },
+   {
+    "flight": "南回",
+    "row": 6,
+    "low": 0.8900000000000001,
+    "high": 1.04,
+    "start": [
+     -2.0881449704142008,
+     70.74201183431953,
+     1.04
+    ],
+    "end": [
+     -2.0635739644970412,
+     70.42041420118343,
+     1.04
+    ],
+    "count": 4
+   },
+   {
+    "flight": "南回",
+    "row": 7,
+    "low": 1.04,
+    "high": 1.19,
+    "start": [
+     -2.0635739644970412,
+     70.42041420118343,
+     1.19
+    ],
+    "end": [
+     -2.039002958579882,
+     70.09881656804733,
+     1.19
+    ],
+    "count": 4
+   },
+   {
+    "flight": "南回",
+    "row": 8,
+    "low": 1.19,
+    "high": 1.3400000000000003,
+    "start": [
+     -2.039002958579882,
+     70.09881656804733,
+     1.3400000000000003
+    ],
+    "end": [
+     -2.0144319526627217,
+     69.77721893491123,
+     1.3400000000000003
+    ],
+    "count": 4
+   },
+   {
+    "flight": "南回",
+    "row": 9,
+    "low": 1.3400000000000003,
+    "high": 1.4900000000000002,
+    "start": [
+     -2.0144319526627217,
+     69.77721893491123,
+     1.4900000000000002
+    ],
+    "end": [
+     -1.9898609467455621,
+     69.45562130177514,
+     1.4900000000000002
+    ],
+    "count": 4
+   },
+   {
+    "flight": "南回",
+    "row": 10,
+    "low": 1.4900000000000002,
+    "high": 1.6400000000000001,
+    "start": [
+     -1.9898609467455621,
+     69.45562130177514,
+     1.6400000000000001
+    ],
+    "end": [
+     -1.9063195266272193,
+     68.36218934911243,
+     1.6400000000000001
+    ],
+    "count": 4
+   },
+   {
+    "flight": "南回",
+    "row": 11,
+    "low": 1.6400000000000001,
+    "high": 1.7900000000000005,
+    "start": [
+     -1.9063195266272193,
+     68.36218934911243,
+     1.7900000000000005
+    ],
+    "end": [
+     -1.8817485207100593,
+     68.04059171597632,
+     1.7900000000000005
+    ],
+    "count": 4
+   },
+   {
+    "flight": "南回",
+    "row": 12,
+    "low": 1.7900000000000005,
+    "high": 1.94,
+    "start": [
+     -1.8817485207100593,
+     68.04059171597632,
+     1.94
+    ],
+    "end": [
+     -1.8571775147928995,
+     67.71899408284023,
+     1.94
+    ],
+    "count": 4
+   },
+   {
+    "flight": "南回",
+    "row": 13,
+    "low": 1.94,
+    "high": 2.0900000000000003,
+    "start": [
+     -1.8571775147928995,
+     67.71899408284023,
+     2.0900000000000003
+    ],
+    "end": [
+     -1.8326065088757395,
+     67.39739644970413,
+     2.0900000000000003
+    ],
+    "count": 4
+   },
+   {
+    "flight": "南回",
+    "row": 14,
+    "low": 2.0900000000000003,
+    "high": 2.24,
+    "start": [
+     -1.8326065088757395,
+     67.39739644970413,
+     2.24
+    ],
+    "end": [
+     -1.8080355029585802,
+     67.07579881656804,
+     2.24
+    ],
+    "count": 4
+   },
+   {
+    "flight": "南回",
+    "row": 15,
+    "low": 2.24,
+    "high": 2.3900000000000006,
+    "start": [
+     -1.8080355029585802,
+     67.07579881656804,
+     2.3900000000000006
+    ],
+    "end": [
+     -1.7834644970414202,
+     66.75420118343195,
+     2.3900000000000006
+    ],
+    "count": 4
+   },
+   {
+    "flight": "南回",
+    "row": 16,
+    "low": 2.3900000000000006,
+    "high": 2.5400000000000005,
+    "start": [
+     -1.7834644970414202,
+     66.75420118343195,
+     2.5400000000000005
+    ],
+    "end": [
+     -1.7588934911242604,
+     66.43260355029585,
+     2.5400000000000005
+    ],
+    "count": 4
+   },
+   {
+    "flight": "南回",
+    "row": 17,
+    "low": 2.5400000000000005,
+    "high": 2.6900000000000004,
+    "start": [
+     -1.7588934911242604,
+     66.43260355029585,
+     2.6900000000000004
+    ],
+    "end": [
+     -1.7343224852071006,
+     66.11100591715976,
+     2.6900000000000004
+    ],
+    "count": 4
+   },
+   {
+    "flight": "南回",
+    "row": 18,
+    "low": 2.6900000000000004,
+    "high": 2.8400000000000003,
+    "start": [
+     -1.7343224852071006,
+     66.11100591715976,
+     2.8400000000000003
+    ],
+    "end": [
+     -1.709751479289941,
+     65.78940828402366,
+     2.8400000000000003
+    ],
+    "count": 4
+   },
+   {
+    "flight": "南回",
+    "row": 19,
+    "low": 2.8400000000000003,
+    "high": 2.99,
+    "start": [
+     -1.709751479289941,
+     65.78940828402366,
+     2.99
+    ],
+    "end": [
+     -1.6851804733727813,
+     65.46781065088757,
+     2.99
+    ],
+    "count": 4
+   },
+   {
+    "flight": "南回",
+    "row": 20,
+    "low": 2.99,
+    "high": 3.1400000000000006,
+    "start": [
+     -1.6851804733727813,
+     65.46781065088757,
+     3.1400000000000006
+    ],
+    "end": [
+     -1.6016390532544378,
+     64.37437869822485,
+     3.1400000000000006
+    ],
+    "count": 4
+   },
+   {
+    "flight": "南回",
+    "row": 21,
+    "low": 3.1400000000000006,
+    "high": 3.2900000000000005,
+    "start": [
+     -1.6016390532544378,
+     64.37437869822485,
+     3.2900000000000005
+    ],
+    "end": [
+     -1.577068047337278,
+     64.05278106508875,
+     3.2900000000000005
+    ],
+    "count": 4
+   },
+   {
+    "flight": "南回",
+    "row": 22,
+    "low": 3.2900000000000005,
+    "high": 3.440000000000001,
+    "start": [
+     -1.577068047337278,
+     64.05278106508875,
+     3.440000000000001
+    ],
+    "end": [
+     -1.5524970414201185,
+     63.73118343195266,
+     3.440000000000001
+    ],
+    "count": 4
+   },
+   {
+    "flight": "南回",
+    "row": 23,
+    "low": 3.440000000000001,
+    "high": 3.5900000000000003,
+    "start": [
+     -1.5524970414201185,
+     63.73118343195266,
+     3.5900000000000003
+    ],
+    "end": [
+     -1.5279260355029587,
+     63.409585798816565,
+     3.5900000000000003
+    ],
+    "count": 4
+   },
+   {
+    "flight": "南回",
+    "row": 24,
+    "low": 3.5900000000000003,
+    "high": 3.74,
+    "start": [
+     -1.5279260355029587,
+     63.409585798816565,
+     3.74
+    ],
+    "end": [
+     -1.503355029585799,
+     63.08798816568047,
+     3.74
+    ],
+    "count": 4
+   },
+   {
+    "flight": "南回",
+    "row": 25,
+    "low": 3.74,
+    "high": 3.8900000000000006,
+    "start": [
+     -1.503355029585799,
+     63.08798816568047,
+     3.8900000000000006
+    ],
+    "end": [
+     -1.4787840236686391,
+     62.76639053254438,
+     3.8900000000000006
+    ],
+    "count": 4
+   },
+   {
+    "flight": "南回",
+    "row": 26,
+    "low": 3.8900000000000006,
+    "high": 4.04,
+    "start": [
+     -1.4787840236686391,
+     62.76639053254438,
+     4.04
+    ],
+    "end": [
+     -1.4542130177514796,
+     62.444792899408284,
+     4.04
+    ],
+    "count": 4
+   },
+   {
+    "flight": "南回",
+    "row": 27,
+    "low": 4.04,
+    "high": 4.19,
+    "start": [
+     -1.4542130177514796,
+     62.444792899408284,
+     4.19
+    ],
+    "end": [
+     -1.4296420118343196,
+     62.123195266272184,
+     4.19
+    ],
+    "count": 4
+   },
+   {
+    "flight": "南回",
+    "row": 28,
+    "low": 4.19,
+    "high": 4.34,
+    "start": [
+     -1.4296420118343196,
+     62.123195266272184,
+     4.34
+    ],
+    "end": [
+     -1.4050710059171598,
+     61.80159763313609,
+     4.34
+    ],
+    "count": 4
+   },
+   {
+    "flight": "南回",
+    "row": 29,
+    "low": 4.34,
+    "high": 4.49,
+    "start": [
+     -1.4050710059171598,
+     61.80159763313609,
+     4.49
+    ],
+    "end": [
+     -1.3805,
+     61.48,
+     4.49
+    ],
+    "count": 4
+   }
+  ],
+  "red": [
+   {
+    "segment": "北坡 1",
+    "p": [
+     -19.14,
+     27.51,
+     0.92
+    ],
+    "q": [
+     -5.27,
+     23.2,
+     5.54
+    ],
+    "length": 14.524221149514354,
+    "n": 19,
+    "thick": 0.303
+   },
+   {
+    "segment": "北坡 2",
+    "p": [
+     -5.27,
+     23.2,
+     5.54
+    ],
+    "q": [
+     -3.56,
+     22.85,
+     5.54
+    ],
+    "length": 1.7454512310574584,
+    "n": 2,
+    "thick": 0.303
+   },
+   {
+    "segment": "北坡 3",
+    "p": [
+     -3.56,
+     22.85,
+     5.54
+    ],
+    "q": [
+     -3.56,
+     16.1,
+     5.54
+    ],
+    "length": 6.75,
+    "n": 9,
+    "thick": 0.303
+   },
+   {
+    "segment": "北坡 4",
+    "p": [
+     -3.56,
+     16.1,
+     5.54
+    ],
+    "q": [
+     -4.96,
+     4.32,
+     0.92
+    ],
+    "length": 11.862900151312074,
+    "n": 18,
+    "thick": 0.303
+   },
+   {
+    "segment": "南坡 1",
+    "p": [
+     -19.29,
+     51.78,
+     0.93
+    ],
+    "q": [
+     -5.43,
+     54.83,
+     5.48
+    ],
+    "length": 14.191620767199213,
+    "n": 19,
+    "thick": 0.303
+   },
+   {
+    "segment": "南坡 2",
+    "p": [
+     -5.43,
+     54.83,
+     5.48
+    ],
+    "q": [
+     -3.68,
+     54.83,
+     5.48
+    ],
+    "length": 1.7499999999999996,
+    "n": 2,
+    "thick": 0.303
+   },
+   {
+    "segment": "南坡 3",
+    "p": [
+     -3.68,
+     54.83,
+     5.48
+    ],
+    "q": [
+     -3.68,
+     61.48,
+     5.48
+    ],
+    "length": 6.649999999999999,
+    "n": 9,
+    "thick": 0.303
+   },
+   {
+    "segment": "南坡 4",
+    "p": [
+     -3.68,
+     61.48,
+     5.48
+    ],
+    "q": [
+     -5.54,
+     72.35,
+     0.93
+    ],
+    "length": 11.027987123677645,
+    "n": 17,
+    "thick": 0.303
+   }
+  ],
+  "roof": [
+   {
+    "row": 1,
+    "index": 1,
+    "u": 11.96,
+    "v": 18.0586,
+    "width": 3.831,
+    "bright": true,
+    "expected_z": 17.147016
+   },
+   {
+    "row": 1,
+    "index": 2,
+    "u": 17.11,
+    "v": 18.0586,
+    "width": 4.176,
+    "bright": true,
+    "expected_z": 17.291731
+   },
+   {
+    "row": 1,
+    "index": 3,
+    "u": 22.47,
+    "v": 18.0586,
+    "width": 4.166,
+    "bright": false,
+    "expected_z": 17.300347000000002
+   },
+   {
+    "row": 1,
+    "index": 4,
+    "u": 27.87,
+    "v": 18.0586,
+    "width": 4.176,
+    "bright": true,
+    "expected_z": 17.594087000000002
+   },
+   {
+    "row": 1,
+    "index": 5,
+    "u": 32.65,
+    "v": 18.0586,
+    "width": 2.91,
+    "bright": true,
+    "expected_z": 17.74
+   },
+   {
+    "row": 1,
+    "index": 6,
+    "u": 37.52,
+    "v": 18.0586,
+    "width": 4.164,
+    "bright": true,
+    "expected_z": 17.588748
+   },
+   {
+    "row": 1,
+    "index": 7,
+    "u": 42.95,
+    "v": 18.0586,
+    "width": 4.166,
+    "bright": true,
+    "expected_z": 17.436165
+   },
+   {
+    "row": 1,
+    "index": 8,
+    "u": 48.31,
+    "v": 18.0586,
+    "width": 4.19,
+    "bright": true,
+    "expected_z": 17.285549
+   },
+   {
+    "row": 1,
+    "index": 9,
+    "u": 53.43,
+    "v": 18.0586,
+    "width": 3.875,
+    "bright": true,
+    "expected_z": 17.141677
+   },
+   {
+    "row": 2,
+    "index": 1,
+    "u": 11.96,
+    "v": 26.7185,
+    "width": 3.831,
+    "bright": true,
+    "expected_z": 17.147016
+   },
+   {
+    "row": 2,
+    "index": 2,
+    "u": 17.11,
+    "v": 26.7185,
+    "width": 4.176,
+    "bright": true,
+    "expected_z": 17.291731
+   },
+   {
+    "row": 2,
+    "index": 3,
+    "u": 22.47,
+    "v": 26.7185,
+    "width": 4.166,
+    "bright": false,
+    "expected_z": 17.300347000000002
+   },
+   {
+    "row": 2,
+    "index": 4,
+    "u": 27.87,
+    "v": 26.7185,
+    "width": 4.176,
+    "bright": true,
+    "expected_z": 17.594087000000002
+   },
+   {
+    "row": 2,
+    "index": 5,
+    "u": 32.65,
+    "v": 26.7185,
+    "width": 2.91,
+    "bright": true,
+    "expected_z": 17.74
+   },
+   {
+    "row": 2,
+    "index": 6,
+    "u": 37.52,
+    "v": 26.7185,
+    "width": 4.164,
+    "bright": true,
+    "expected_z": 17.588748
+   },
+   {
+    "row": 2,
+    "index": 7,
+    "u": 42.95,
+    "v": 26.7185,
+    "width": 4.166,
+    "bright": true,
+    "expected_z": 17.436165
+   },
+   {
+    "row": 2,
+    "index": 8,
+    "u": 48.31,
+    "v": 26.7185,
+    "width": 4.19,
+    "bright": true,
+    "expected_z": 17.285549
+   },
+   {
+    "row": 2,
+    "index": 9,
+    "u": 53.43,
+    "v": 26.7185,
+    "width": 3.875,
+    "bright": true,
+    "expected_z": 17.141677
+   },
+   {
+    "row": 3,
+    "index": 1,
+    "u": 11.96,
+    "v": 35.1062,
+    "width": 3.831,
+    "bright": true,
+    "expected_z": 17.147016
+   },
+   {
+    "row": 3,
+    "index": 2,
+    "u": 17.11,
+    "v": 35.1062,
+    "width": 4.176,
+    "bright": true,
+    "expected_z": 17.291731
+   },
+   {
+    "row": 3,
+    "index": 3,
+    "u": 22.47,
+    "v": 35.1062,
+    "width": 4.166,
+    "bright": true,
+    "expected_z": 17.442347
+   },
+   {
+    "row": 3,
+    "index": 4,
+    "u": 27.87,
+    "v": 35.1062,
+    "width": 4.176,
+    "bright": true,
+    "expected_z": 17.594087000000002
+   },
+   {
+    "row": 3,
+    "index": 5,
+    "u": 32.65,
+    "v": 35.1062,
+    "width": 2.91,
+    "bright": true,
+    "expected_z": 17.74
+   },
+   {
+    "row": 3,
+    "index": 6,
+    "u": 37.52,
+    "v": 35.1062,
+    "width": 4.164,
+    "bright": true,
+    "expected_z": 17.588748
+   },
+   {
+    "row": 3,
+    "index": 7,
+    "u": 42.95,
+    "v": 35.1062,
+    "width": 4.166,
+    "bright": true,
+    "expected_z": 17.436165
+   },
+   {
+    "row": 3,
+    "index": 8,
+    "u": 48.31,
+    "v": 35.1062,
+    "width": 4.19,
+    "bright": false,
+    "expected_z": 17.143549
+   },
+   {
+    "row": 3,
+    "index": 9,
+    "u": 53.43,
+    "v": 35.1062,
+    "width": 3.875,
+    "bright": false,
+    "expected_z": 16.999677000000002
+   },
+   {
+    "row": 4,
+    "index": 1,
+    "u": 11.96,
+    "v": 43.4992,
+    "width": 3.831,
+    "bright": true,
+    "expected_z": 17.147016
+   },
+   {
+    "row": 4,
+    "index": 2,
+    "u": 17.11,
+    "v": 43.4992,
+    "width": 4.176,
+    "bright": true,
+    "expected_z": 17.291731
+   },
+   {
+    "row": 4,
+    "index": 3,
+    "u": 22.47,
+    "v": 43.4992,
+    "width": 4.166,
+    "bright": false,
+    "expected_z": 17.300347000000002
+   },
+   {
+    "row": 4,
+    "index": 4,
+    "u": 27.87,
+    "v": 43.4992,
+    "width": 4.176,
+    "bright": true,
+    "expected_z": 17.594087000000002
+   },
+   {
+    "row": 4,
+    "index": 5,
+    "u": 32.65,
+    "v": 43.4992,
+    "width": 2.91,
+    "bright": false,
+    "expected_z": 17.602
+   },
+   {
+    "row": 4,
+    "index": 6,
+    "u": 37.52,
+    "v": 43.4992,
+    "width": 4.164,
+    "bright": true,
+    "expected_z": 17.588748
+   },
+   {
+    "row": 4,
+    "index": 7,
+    "u": 42.95,
+    "v": 43.4992,
+    "width": 4.166,
+    "bright": true,
+    "expected_z": 17.436165
+   },
+   {
+    "row": 4,
+    "index": 8,
+    "u": 48.31,
+    "v": 43.4992,
+    "width": 4.19,
+    "bright": true,
+    "expected_z": 17.285549
+   },
+   {
+    "row": 4,
+    "index": 9,
+    "u": 53.43,
+    "v": 43.4992,
+    "width": 3.875,
+    "bright": true,
+    "expected_z": 17.141677
+   },
+   {
+    "row": 5,
+    "index": 1,
+    "u": 11.96,
+    "v": 51.8869,
+    "width": 3.831,
+    "bright": true,
+    "expected_z": 17.147016
+   },
+   {
+    "row": 5,
+    "index": 2,
+    "u": 17.11,
+    "v": 51.8869,
+    "width": 4.176,
+    "bright": true,
+    "expected_z": 17.291731
+   },
+   {
+    "row": 5,
+    "index": 3,
+    "u": 22.47,
+    "v": 51.8869,
+    "width": 4.166,
+    "bright": false,
+    "expected_z": 17.300347000000002
+   },
+   {
+    "row": 5,
+    "index": 4,
+    "u": 27.87,
+    "v": 51.8869,
+    "width": 4.176,
+    "bright": true,
+    "expected_z": 17.594087000000002
+   },
+   {
+    "row": 5,
+    "index": 5,
+    "u": 32.65,
+    "v": 51.8869,
+    "width": 2.91,
+    "bright": false,
+    "expected_z": 17.602
+   },
+   {
+    "row": 5,
+    "index": 6,
+    "u": 37.52,
+    "v": 51.8869,
+    "width": 4.164,
+    "bright": true,
+    "expected_z": 17.588748
+   },
+   {
+    "row": 5,
+    "index": 7,
+    "u": 42.95,
+    "v": 51.8869,
+    "width": 4.166,
+    "bright": true,
+    "expected_z": 17.436165
+   },
+   {
+    "row": 5,
+    "index": 8,
+    "u": 48.31,
+    "v": 51.8869,
+    "width": 4.19,
+    "bright": true,
+    "expected_z": 17.285549
+   },
+   {
+    "row": 5,
+    "index": 9,
+    "u": 53.43,
+    "v": 51.8869,
+    "width": 3.875,
+    "bright": true,
+    "expected_z": 17.141677
+   },
+   {
+    "row": 6,
+    "index": 1,
+    "u": 11.96,
+    "v": 60.285,
+    "width": 3.831,
+    "bright": true,
+    "expected_z": 17.147016
+   },
+   {
+    "row": 6,
+    "index": 2,
+    "u": 17.11,
+    "v": 60.285,
+    "width": 4.176,
+    "bright": true,
+    "expected_z": 17.291731
+   },
+   {
+    "row": 6,
+    "index": 3,
+    "u": 22.47,
+    "v": 60.285,
+    "width": 4.166,
+    "bright": false,
+    "expected_z": 17.300347000000002
+   },
+   {
+    "row": 6,
+    "index": 4,
+    "u": 27.87,
+    "v": 60.285,
+    "width": 4.176,
+    "bright": true,
+    "expected_z": 17.594087000000002
+   },
+   {
+    "row": 6,
+    "index": 5,
+    "u": 32.65,
+    "v": 60.285,
+    "width": 2.91,
+    "bright": true,
+    "expected_z": 17.74
+   },
+   {
+    "row": 6,
+    "index": 6,
+    "u": 37.52,
+    "v": 60.285,
+    "width": 4.164,
+    "bright": true,
+    "expected_z": 17.588748
+   },
+   {
+    "row": 6,
+    "index": 7,
+    "u": 42.95,
+    "v": 60.285,
+    "width": 4.166,
+    "bright": true,
+    "expected_z": 17.436165
+   },
+   {
+    "row": 6,
+    "index": 8,
+    "u": 48.31,
+    "v": 60.285,
+    "width": 4.19,
+    "bright": true,
+    "expected_z": 17.285549
+   },
+   {
+    "row": 6,
+    "index": 9,
+    "u": 53.43,
+    "v": 60.285,
+    "width": 3.875,
+    "bright": true,
+    "expected_z": 17.141677
+   },
+   {
+    "row": 7,
+    "index": 1,
+    "u": 11.96,
+    "v": 68.6727,
+    "width": 3.831,
+    "bright": false,
+    "expected_z": 17.005016
+   },
+   {
+    "row": 7,
+    "index": 2,
+    "u": 17.11,
+    "v": 68.6727,
+    "width": 4.176,
+    "bright": false,
+    "expected_z": 17.149731
+   },
+   {
+    "row": 7,
+    "index": 3,
+    "u": 22.47,
+    "v": 68.6727,
+    "width": 4.166,
+    "bright": true,
+    "expected_z": 17.442347
+   },
+   {
+    "row": 7,
+    "index": 4,
+    "u": 27.87,
+    "v": 68.6727,
+    "width": 4.176,
+    "bright": false,
+    "expected_z": 17.452087000000002
+   },
+   {
+    "row": 7,
+    "index": 5,
+    "u": 32.65,
+    "v": 68.6727,
+    "width": 2.91,
+    "bright": true,
+    "expected_z": 17.74
+   },
+   {
+    "row": 7,
+    "index": 6,
+    "u": 37.52,
+    "v": 68.6727,
+    "width": 4.164,
+    "bright": true,
+    "expected_z": 17.588748
+   },
+   {
+    "row": 7,
+    "index": 7,
+    "u": 42.95,
+    "v": 68.6727,
+    "width": 4.166,
+    "bright": true,
+    "expected_z": 17.436165
+   },
+   {
+    "row": 7,
+    "index": 8,
+    "u": 48.31,
+    "v": 68.6727,
+    "width": 4.19,
+    "bright": true,
+    "expected_z": 17.285549
+   },
+   {
+    "row": 7,
+    "index": 9,
+    "u": 53.43,
+    "v": 68.6727,
+    "width": 3.875,
+    "bright": false,
+    "expected_z": 16.999677000000002
+   }
+  ],
+  "plant": [
+   {
+    "zone": "middle",
+    "xy": [
+     28.54,
+     -1.08
+    ],
+    "size": [
+     3.986,
+     1.874,
+     1.63
+    ],
+    "evidence": "position and grouping only"
+   },
+   {
+    "zone": "middle",
+    "xy": [
+     28.54,
+     1.45
+    ],
+    "size": [
+     3.986,
+     1.874,
+     1.63
+    ],
+    "evidence": "position and grouping only"
+   },
+   {
+    "zone": "middle",
+    "xy": [
+     33.51,
+     -1.08
+    ],
+    "size": [
+     3.986,
+     1.874,
+     1.63
+    ],
+    "evidence": "position and grouping only"
+   },
+   {
+    "zone": "middle",
+    "xy": [
+     33.51,
+     1.45
+    ],
+    "size": [
+     3.986,
+     1.874,
+     1.63
+    ],
+    "evidence": "position and grouping only"
+   },
+   {
+    "zone": "middle",
+    "xy": [
+     33.51,
+     3.98
+    ],
+    "size": [
+     3.986,
+     1.874,
+     1.63
+    ],
+    "evidence": "position and grouping only"
+   },
+   {
+    "zone": "middle",
+    "xy": [
+     33.51,
+     6.51
+    ],
+    "size": [
+     3.986,
+     1.874,
+     1.63
+    ],
+    "evidence": "position and grouping only"
+   },
+   {
+    "zone": "middle",
+    "xy": [
+     38.48,
+     -1.08
+    ],
+    "size": [
+     3.986,
+     1.874,
+     1.63
+    ],
+    "evidence": "position and grouping only"
+   },
+   {
+    "zone": "middle",
+    "xy": [
+     38.48,
+     1.45
+    ],
+    "size": [
+     3.986,
+     1.874,
+     1.63
+    ],
+    "evidence": "position and grouping only"
+   },
+   {
+    "zone": "middle",
+    "xy": [
+     38.48,
+     3.98
+    ],
+    "size": [
+     3.986,
+     1.874,
+     1.63
+    ],
+    "evidence": "position and grouping only"
+   },
+   {
+    "zone": "middle",
+    "xy": [
+     38.48,
+     6.51
+    ],
+    "size": [
+     3.986,
+     1.874,
+     1.63
+    ],
+    "evidence": "position and grouping only"
+   },
+   {
+    "zone": "middle",
+    "xy": [
+     43.45,
+     -1.08
+    ],
+    "size": [
+     3.986,
+     1.874,
+     1.63
+    ],
+    "evidence": "position and grouping only"
+   },
+   {
+    "zone": "middle",
+    "xy": [
+     43.45,
+     1.45
+    ],
+    "size": [
+     3.986,
+     1.874,
+     1.63
+    ],
+    "evidence": "position and grouping only"
+   },
+   {
+    "zone": "middle",
+    "xy": [
+     43.45,
+     3.98
+    ],
+    "size": [
+     3.986,
+     1.874,
+     1.63
+    ],
+    "evidence": "position and grouping only"
+   },
+   {
+    "zone": "middle",
+    "xy": [
+     43.45,
+     6.51
+    ],
+    "size": [
+     3.986,
+     1.874,
+     1.63
+    ],
+    "evidence": "position and grouping only"
+   }
+  ],
+  "shots": [
+   {
+    "idx": 1,
+    "key": "01  西北转角 · I251",
+    "wh": [
+     2048,
+     1383
+    ],
+    "ex": 0.31,
+    "light": "B",
+    "mode": "site",
+    "eye": [
+     -32.76055348915531,
+     -14.390527822206069,
+     12.88280506205828
+    ],
+    "fit": "I251"
+   },
+   {
+    "idx": 2,
+    "key": "02  南望广阶 · I253",
+    "wh": [
+     2048,
+     1365
+    ],
+    "ex": 0.31,
+    "light": "L",
+    "mode": "site",
+    "eye": [
+     -31.17239154121627,
+     108.8363441487133,
+     15.96787726726208
+    ],
+    "fit": "I253"
+   },
+   {
+    "idx": 3,
+    "key": "03  白帆与馆名 · I255",
+    "wh": [
+     2048,
+     1365
+    ],
+    "ex": 0.28,
+    "light": "L",
+    "mode": "site",
+    "eye": [
+     -30.54584694878882,
+     81.16866626230549,
+     6.934230070456993
+    ],
+    "fit": "I255"
+   },
+   {
+    "idx": 4,
+    "key": "04  北侧回望 · 五月斜航",
+    "wh": [
+     3000,
+     1998
+    ],
+    "ex": 0.35,
+    "light": "B",
+    "mode": "site",
+    "eye": [
+     -73.87635760337702,
+     -72.07778075577122,
+     51.804179249573664
+    ],
+    "fit": "N"
+   },
+   {
+    "idx": 5,
+    "key": "05  夕照 · 两弧相合",
+    "wh": [
+     3000,
+     1875
+    ],
+    "ex": 0.32,
+    "light": "L",
+    "mode": "site",
+    "eye": [
+     -29.0,
+     94.0,
+     6.18
+    ],
+    "fit": false
+   },
+   {
+    "idx": 6,
+    "key": "06  西门 · 山形展开",
+    "wh": [
+     3200,
+     1728
+    ],
+    "ex": 0.33,
+    "light": "L",
+    "mode": "site",
+    "eye": [
+     -58.0,
+     34.76,
+     6.3
+    ],
+    "fit": false
+   },
+   {
+    "idx": 7,
+    "key": "07  西入口 · 拾级",
+    "wh": [
+     2560,
+     1760
+    ],
+    "ex": 0.29,
+    "light": "B",
+    "mode": "site",
+    "eye": [
+     -22.3,
+     33.4,
+     1.64
+    ],
+    "fit": false
+   },
+   {
+    "idx": 8,
+    "key": "08  弧下 · 回望南窗",
+    "wh": [
+     2560,
+     1792
+    ],
+    "ex": 0.33,
+    "light": "L",
+    "mode": "site",
+    "eye": [
+     -10.49,
+     85.7,
+     1.561
+    ],
+    "fit": false
+   },
+   {
+    "idx": 9,
+    "key": "09  江湾体育馆 · 竖额",
+    "wh": [
+     1800,
+     2620
+    ],
+    "ex": 0.29,
+    "light": "B",
+    "mode": "site",
+    "eye": [
+     -10.48,
+     62.018,
+     9.263
+    ],
+    "fit": false
+   },
+   {
+    "idx": 10,
+    "key": "10  江湾 · 字缘与格栅",
+    "wh": [
+     2304,
+     1728
+    ],
+    "ex": 0.33,
+    "light": "L",
+    "mode": "site",
+    "eye": [
+     -3.63,
+     62.918,
+     11.09
+    ],
+    "fit": false
+   },
+   {
+    "idx": 11,
+    "key": "11  折面 · 竖带影",
+    "wh": [
+     2560,
+     1512
+    ],
+    "ex": 0.32,
+    "light": "L",
+    "mode": "site",
+    "eye": [
+     -9.27,
+     48.0,
+     10.86
+    ],
+    "fit": false
+   },
+   {
+    "idx": 12,
+    "key": "12  西窗 · 内帘与压条",
+    "wh": [
+     1920,
+     2240
+    ],
+    "ex": 0.36,
+    "light": "B",
+    "mode": "site",
+    "eye": [
+     -6.39,
+     15.73,
+     12.8
+    ],
+    "fit": false
+   },
+   {
+    "idx": 13,
+    "key": "13  白楣 · 门组",
+    "wh": [
+     2560,
+     1472
+    ],
+    "ex": 0.4,
+    "light": "L",
+    "mode": "site",
+    "eye": [
+     -12.717,
+     32.713,
+     5.951
+    ],
+    "fit": false
+   },
+   {
+    "idx": 14,
+    "key": "14  西门 · 执手与横梁",
+    "wh": [
+     2176,
+     1632
+    ],
+    "ex": 0.39,
+    "light": "B",
+    "mode": "site",
+    "eye": [
+     -3.821,
+     34.25,
+     5.823
+    ],
+    "fit": false
+   },
+   {
+    "idx": 15,
+    "key": "15  回阶 · 北坡",
+    "wh": [
+     2560,
+     1664
+    ],
+    "ex": 0.34,
+    "light": "B",
+    "mode": "site",
+    "eye": [
+     -14.642,
+     -1.09,
+     2.681
+    ],
+    "fit": false
+   },
+   {
+    "idx": 16,
+    "key": "16  回阶 · 南坡",
+    "wh": [
+     2560,
+     1664
+    ],
+    "ex": 0.35,
+    "light": "L",
+    "mode": "site",
+    "eye": [
+     -12.312,
+     81.121,
+     3.37
+    ],
+    "fit": false
+   },
+   {
+    "idx": 17,
+    "key": "17  山形 · 架空折点",
+    "wh": [
+     2304,
+     1536
+    ],
+    "ex": 0.47,
+    "light": "B",
+    "mode": "site",
+    "eye": [
+     -16.9,
+     13.35,
+     2.459
+    ],
+    "fit": false
+   },
+   {
+    "idx": 18,
+    "key": "18  南阶内望 · 花带与架栏",
+    "wh": [
+     2304,
+     1536
+    ],
+    "ex": 0.42,
+    "light": "L",
+    "mode": "site",
+    "eye": [
+     -17.59,
+     60.84,
+     3.42
+    ],
+    "fit": false
+   },
+   {
+    "idx": 19,
+    "key": "19  北侧 · 凹入蓝玻",
+    "wh": [
+     3072,
+     1832
+    ],
+    "ex": 0.365,
+    "light": "B",
+    "mode": "site",
+    "eye": [
+     -10.21,
+     -23.4,
+     7.09
+    ],
+    "fit": false
+   },
+   {
+    "idx": 20,
+    "key": "20  球馆 · 转折门头",
+    "wh": [
+     2136,
+     2420
+    ],
+    "ex": 0.417,
+    "light": "B",
+    "mode": "site",
+    "eye": [
+     -2.12,
+     -9.35,
+     2.284
+    ],
+    "fit": false
+   },
+   {
+    "idx": 21,
+    "key": "21  西北折台 · 塔影",
+    "wh": [
+     2560,
+     1696
+    ],
+    "ex": 0.36,
+    "light": "B",
+    "mode": "site",
+    "eye": [
+     -19.23,
+     -31.8,
+     23.3
+    ],
+    "fit": false
+   },
+   {
+    "idx": 22,
+    "key": "22  北面低段 · 遮区另核",
+    "wh": [
+     2500,
+     1570
+    ],
+    "ex": 0.34,
+    "light": "E",
+    "mode": "ground",
+    "eye": [
+     42.0,
+     -71.0,
+     12.96
+    ],
+    "fit": false
+   },
+   {
+    "idx": 23,
+    "key": "23  东面反看 · 三带定位",
+    "wh": [
+     2560,
+     1560
+    ],
+    "ex": 0.35,
+    "light": "E",
+    "mode": "ground",
+    "eye": [
+     96.09,
+     -31.0,
+     19.48
+    ],
+    "fit": false
+   },
+   {
+    "idx": 24,
+    "key": "24  从江侧看 · 下段待证",
+    "wh": [
+     2704,
+     1472
+    ],
+    "ex": 0.32,
+    "light": "E",
+    "mode": "ground",
+    "eye": [
+     142.53,
+     16.17,
+     22.37
+    ],
+    "fit": false
+   },
+   {
+    "idx": 25,
+    "key": "25  总顶 · 七道明暗",
+    "wh": [
+     2096,
+     2592
+    ],
+    "ex": 0.23,
+    "light": "B",
+    "mode": "ground",
+    "eye": [
+     23.1,
+     29.0,
+     137.0
+    ],
+    "fit": false
+   },
+   {
+    "idx": 26,
+    "key": "26  北端 · 两区设备",
+    "wh": [
+     2640,
+     1744
+    ],
+    "ex": 0.26,
+    "light": "B",
+    "mode": "ground",
+    "eye": [
+     -14.35,
+     -31.06,
+     43.13
+    ],
+    "fit": false
+   },
+   {
+    "idx": 27,
+    "key": "27  压型顶 · 斜望明暗条带",
+    "wh": [
+     2560,
+     1596
+    ],
+    "ex": 0.25,
+    "light": "L",
+    "mode": "ground",
+    "eye": [
+     9.0,
+     75.131,
+     26.657
+    ],
+    "fit": false
+   },
+   {
+    "idx": 28,
+    "key": "28  脊线 · 断口与扣条",
+    "wh": [
+     2400,
+     1550
+    ],
+    "ex": 0.3,
+    "light": "L",
+    "mode": "ground",
+    "eye": [
+     23.05,
+     52.5,
+     21.587
+    ],
+    "fit": false
+   },
+   {
+    "idx": 29,
+    "key": "29  平台 · 机架拟态",
+    "wh": [
+     2304,
+     1472
+    ],
+    "ex": 0.27,
+    "light": "E",
+    "mode": "ground",
+    "eye": [
+     47.93,
+     -4.187,
+     21.771
+    ],
+    "fit": false
+   },
+   {
+    "idx": 30,
+    "key": "30  南面 · 近段与暂留区",
+    "wh": [
+     2688,
+     1408
+    ],
+    "ex": 0.31,
+    "light": "L",
+    "mode": "ground",
+    "eye": [
+     22.21,
+     127.0,
+     21.05
+    ],
+    "fit": false
+   },
+   {
+    "idx": 31,
+    "key": "31  正投影 · 西墙",
+    "wh": [
+     3120,
+     1072
+    ],
+    "ex": 0.33,
+    "light": "L",
+    "mode": "plain",
+    "eye": [
+     -112.0,
+     31.49,
+     9.3
+    ],
+    "fit": false
+   },
+   {
+    "idx": 32,
+    "key": "32  正投影 · 南墙",
+    "wh": [
+     3040,
+     1040
+    ],
+    "ex": 0.33,
+    "light": "L",
+    "mode": "plain",
+    "eye": [
+     22.4,
+     169.52,
+     8.672
+    ],
+    "fit": false
+   },
+   {
+    "idx": 33,
+    "key": "33  正投影 · 东墙",
+    "wh": [
+     3328,
+     1112
+    ],
+    "ex": 0.32,
+    "light": "E",
+    "mode": "plain",
+    "eye": [
+     162.0,
+     31.49,
+     9.3
+    ],
+    "fit": false
+   },
+   {
+    "idx": 34,
+    "key": "34  正投影 · 北墙",
+    "wh": [
+     3040,
+     1040
+    ],
+    "ex": 0.34,
+    "light": "B",
+    "mode": "plain",
+    "eye": [
+     22.4,
+     -136.3,
+     8.672
+    ],
+    "fit": false
+   },
+   {
+    "idx": 35,
+    "key": "35  资产轴测 · 西北",
+    "wh": [
+     2688,
+     1700
+    ],
+    "ex": 0.31,
+    "light": "B",
+    "mode": "plain",
+    "eye": [
+     -91.0,
+     -68.0,
+     87.0
+    ],
+    "fit": false
+   },
+   {
+    "idx": 36,
+    "key": "36  资产轴测 · 东南",
+    "wh": [
+     2688,
+     1700
+    ],
+    "ex": 0.31,
+    "light": "E",
+    "mode": "plain",
+    "eye": [
+     128.0,
+     130.0,
+     85.0
+    ],
+    "fit": false
+   },
+   {
+    "idx": 37,
+    "key": "37  构造白模 · 转角",
+    "wh": [
+     2560,
+     1644
+    ],
+    "ex": 0.17,
+    "light": "L",
+    "mode": "clay",
+    "eye": [
+     -31.0,
+     91.0,
+     11.627
+    ],
+    "fit": false
+   },
+   {
+    "idx": 38,
+    "key": "38  构造白模 · 西北",
+    "wh": [
+     2560,
+     1600
+    ],
+    "ex": 0.17,
+    "light": "B",
+    "mode": "clay",
+    "eye": [
+     -76.0,
+     -60.0,
+     58.0
+    ],
+    "fit": false
+   },
+   {
+    "idx": 39,
+    "key": "39  长镜 · 山形与远树",
+    "wh": [
+     3168,
+     1782
+    ],
+    "ex": 0.29,
+    "light": "B",
+    "mode": "site",
+    "eye": [
+     -34.64,
+     -9.61,
+     5.19
+    ],
+    "fit": false
+   },
+   {
+    "idx": 40,
+    "key": "40  转角 · 斜阳低檐",
+    "wh": [
+     2688,
+     1696
+    ],
+    "ex": 0.53,
+    "light": "D",
+    "mode": "site",
+    "eye": [
+     -12.11,
+     94.71,
+     3.46
+    ],
+    "fit": false
+   },
+   {
+    "idx": 41,
+    "key": "41  暮色 · 西门平台",
+    "wh": [
+     2560,
+     1600
+    ],
+    "ex": 0.53,
+    "light": "D",
+    "mode": "site",
+    "eye": [
+     -28.71,
+     58.13,
+     3.769
+    ],
+    "fit": false
+   },
+   {
+    "idx": 42,
+    "key": "42  鸟瞰 · 从西南向北",
+    "wh": [
+     3072,
+     1856
+    ],
+    "ex": 0.31,
+    "light": "L",
+    "mode": "site",
+    "eye": [
+     -48.127,
+     122.461,
+     42.87
+    ],
+    "fit": false
+   },
+   {
+    "idx": 43,
+    "key": "43  回廊 · 室外弧口",
+    "wh": [
+     2136,
+     2400
+    ],
+    "ex": 0.43,
+    "light": "L",
+    "mode": "site",
+    "eye": [
+     -4.478,
+     78.85,
+     4.16
+    ],
+    "fit": false
+   },
+   {
+    "idx": 44,
+    "key": "44  单体 · 斜向总览",
+    "wh": [
+     3200,
+     1780
+    ],
+    "ex": 0.29,
+    "light": "L",
+    "mode": "ground",
+    "eye": [
+     -74.039,
+     127.18,
+     32.89
+    ],
+    "fit": false
+   },
+   {
+    "idx": 45,
+    "key": "45  裸馆对照 · I251",
+    "wh": [
+     2048,
+     1383
+    ],
+    "ex": 0.23,
+    "light": "B",
+    "mode": "ground",
+    "eye": [
+     -32.76055348915531,
+     -14.390527822206069,
+     12.88280506205828
+    ],
+    "fit": "I251"
+   },
+   {
+    "idx": 46,
+    "key": "46  裸馆对照 · I253",
+    "wh": [
+     2048,
+     1365
+    ],
+    "ex": 0.24,
+    "light": "L",
+    "mode": "ground",
+    "eye": [
+     -31.17239154121627,
+     108.8363441487133,
+     15.96787726726208
+    ],
+    "fit": "I253"
+   },
+   {
+    "idx": 47,
+    "key": "47  裸馆对照 · I255",
+    "wh": [
+     2048,
+     1365
+    ],
+    "ex": 0.25,
+    "light": "B",
+    "mode": "ground",
+    "eye": [
+     -30.54584694878882,
+     81.16866626230549,
+     6.934230070456993
+    ],
+    "fit": "I255"
+   },
+   {
+    "idx": 48,
+    "key": "48  裸馆对照 · 北翼",
+    "wh": [
+     3000,
+     1998
+    ],
+    "ex": 0.27,
+    "light": "B",
+    "mode": "ground",
+    "eye": [
+     -73.87635760337702,
+     -72.07778075577122,
+     51.804179249573664
+    ],
+    "fit": "N"
+   }
+  ],
+  "low_pocket": [
+   {
+    "polygon_uv": [
+     [
+      -15.0,
+      53.078
+     ],
+     [
+      -0.054,
+      53.078
+     ],
+     [
+      -0.054,
+      67.81
+     ],
+     [
+      -5.112,
+      67.81
+     ],
+     [
+      -4.055,
+      61.54
+     ],
+     [
+      -4.055,
+      55.16
+     ],
+     [
+      -5.48,
+      55.16
+     ]
+    ],
+    "local_closure_m": -3.72,
+    "clip_area_per_ground_layer": 75.1335969999999,
+    "window_evidence": "I253/I255; cropped cyan recess only, not a B1 entry.",
+    "registered_floor": null
+   }
+  ],
+  "step": [
+   {
+    "run": "下跑",
+    "j": 1,
+    "start": 10.094,
+    "end": 10.425764705882353,
+    "mid": [
+     10.259882352941176,
+     77.52199999999999,
+     0.13347058823529412
+    ],
+    "span_v": [
+     75.333,
+     79.711
+    ],
+    "fit_n": 17,
+    "contact": "model only"
+   },
+   {
+    "run": "下跑",
+    "j": 2,
+    "start": 10.425764705882353,
+    "end": 10.757529411764706,
+    "mid": [
+     10.59164705882353,
+     77.52199999999999,
+     0.26694117647058824
+    ],
+    "span_v": [
+     75.333,
+     79.711
+    ],
+    "fit_n": 17,
+    "contact": "model only"
+   },
+   {
+    "run": "下跑",
+    "j": 3,
+    "start": 10.757529411764706,
+    "end": 11.089294117647059,
+    "mid": [
+     10.923411764705882,
+     77.52199999999999,
+     0.40041176470588236
+    ],
+    "span_v": [
+     75.333,
+     79.711
+    ],
+    "fit_n": 17,
+    "contact": "model only"
+   },
+   {
+    "run": "下跑",
+    "j": 4,
+    "start": 11.089294117647059,
+    "end": 11.42105882352941,
+    "mid": [
+     11.255176470588236,
+     77.52199999999999,
+     0.5338823529411765
+    ],
+    "span_v": [
+     75.333,
+     79.711
+    ],
+    "fit_n": 17,
+    "contact": "model only"
+   },
+   {
+    "run": "下跑",
+    "j": 5,
+    "start": 11.42105882352941,
+    "end": 11.752823529411764,
+    "mid": [
+     11.586941176470587,
+     77.52199999999999,
+     0.6673529411764706
+    ],
+    "span_v": [
+     75.333,
+     79.711
+    ],
+    "fit_n": 17,
+    "contact": "model only"
+   },
+   {
+    "run": "下跑",
+    "j": 6,
+    "start": 11.752823529411764,
+    "end": 12.084588235294117,
+    "mid": [
+     11.91870588235294,
+     77.52199999999999,
+     0.8008235294117647
+    ],
+    "span_v": [
+     75.333,
+     79.711
+    ],
+    "fit_n": 17,
+    "contact": "model only"
+   },
+   {
+    "run": "下跑",
+    "j": 7,
+    "start": 12.084588235294117,
+    "end": 12.41635294117647,
+    "mid": [
+     12.250470588235293,
+     77.52199999999999,
+     0.9342941176470588
+    ],
+    "span_v": [
+     75.333,
+     79.711
+    ],
+    "fit_n": 17,
+    "contact": "model only"
+   },
+   {
+    "run": "下跑",
+    "j": 8,
+    "start": 12.41635294117647,
+    "end": 12.748117647058823,
+    "mid": [
+     12.582235294117647,
+     77.52199999999999,
+     1.067764705882353
+    ],
+    "span_v": [
+     75.333,
+     79.711
+    ],
+    "fit_n": 17,
+    "contact": "model only"
+   },
+   {
+    "run": "下跑",
+    "j": 9,
+    "start": 12.748117647058823,
+    "end": 13.079882352941176,
+    "mid": [
+     12.914,
+     77.52199999999999,
+     1.2012352941176472
+    ],
+    "span_v": [
+     75.333,
+     79.711
+    ],
+    "fit_n": 17,
+    "contact": "model only"
+   },
+   {
+    "run": "下跑",
+    "j": 10,
+    "start": 13.079882352941176,
+    "end": 13.41164705882353,
+    "mid": [
+     13.245764705882353,
+     77.52199999999999,
+     1.3347058823529412
+    ],
+    "span_v": [
+     75.333,
+     79.711
+    ],
+    "fit_n": 17,
+    "contact": "model only"
+   },
+   {
+    "run": "下跑",
+    "j": 11,
+    "start": 13.41164705882353,
+    "end": 13.743411764705883,
+    "mid": [
+     13.577529411764706,
+     77.52199999999999,
+     1.4681764705882352
+    ],
+    "span_v": [
+     75.333,
+     79.711
+    ],
+    "fit_n": 17,
+    "contact": "model only"
+   },
+   {
+    "run": "下跑",
+    "j": 12,
+    "start": 13.743411764705883,
+    "end": 14.075176470588236,
+    "mid": [
+     13.90929411764706,
+     77.52199999999999,
+     1.6016470588235294
+    ],
+    "span_v": [
+     75.333,
+     79.711
+    ],
+    "fit_n": 17,
+    "contact": "model only"
+   },
+   {
+    "run": "下跑",
+    "j": 13,
+    "start": 14.075176470588236,
+    "end": 14.406941176470589,
+    "mid": [
+     14.241058823529412,
+     77.52199999999999,
+     1.7351176470588237
+    ],
+    "span_v": [
+     75.333,
+     79.711
+    ],
+    "fit_n": 17,
+    "contact": "model only"
+   },
+   {
+    "run": "下跑",
+    "j": 14,
+    "start": 14.406941176470589,
+    "end": 14.738705882352942,
+    "mid": [
+     14.572823529411766,
+     77.52199999999999,
+     1.8685882352941177
+    ],
+    "span_v": [
+     75.333,
+     79.711
+    ],
+    "fit_n": 17,
+    "contact": "model only"
+   },
+   {
+    "run": "下跑",
+    "j": 15,
+    "start": 14.738705882352942,
+    "end": 15.070470588235294,
+    "mid": [
+     14.904588235294117,
+     77.52199999999999,
+     2.0020588235294117
+    ],
+    "span_v": [
+     75.333,
+     79.711
+    ],
+    "fit_n": 17,
+    "contact": "model only"
+   },
+   {
+    "run": "下跑",
+    "j": 16,
+    "start": 15.070470588235294,
+    "end": 15.402235294117647,
+    "mid": [
+     15.23635294117647,
+     77.52199999999999,
+     2.135529411764706
+    ],
+    "span_v": [
+     75.333,
+     79.711
+    ],
+    "fit_n": 17,
+    "contact": "model only"
+   },
+   {
+    "run": "下跑",
+    "j": 17,
+    "start": 15.402235294117647,
+    "end": 15.734,
+    "mid": [
+     15.568117647058823,
+     77.52199999999999,
+     2.269
+    ],
+    "span_v": [
+     75.333,
+     79.711
+    ],
+    "fit_n": 17,
+    "contact": "model only"
+   },
+   {
+    "run": "上跑",
+    "j": 1,
+    "start": 17.72,
+    "end": 18.104235294117647,
+    "mid": [
+     17.91211764705882,
+     77.52199999999999,
+     2.4146470588235296
+    ],
+    "span_v": [
+     75.333,
+     79.711
+    ],
+    "fit_n": 17,
+    "contact": "model only"
+   },
+   {
+    "run": "上跑",
+    "j": 2,
+    "start": 18.104235294117647,
+    "end": 18.488470588235295,
+    "mid": [
+     18.296352941176472,
+     77.52199999999999,
+     2.560294117647059
+    ],
+    "span_v": [
+     75.333,
+     79.711
+    ],
+    "fit_n": 17,
+    "contact": "model only"
+   },
+   {
+    "run": "上跑",
+    "j": 3,
+    "start": 18.488470588235295,
+    "end": 18.87270588235294,
+    "mid": [
+     18.680588235294117,
+     77.52199999999999,
+     2.7059411764705885
+    ],
+    "span_v": [
+     75.333,
+     79.711
+    ],
+    "fit_n": 17,
+    "contact": "model only"
+   },
+   {
+    "run": "上跑",
+    "j": 4,
+    "start": 18.87270588235294,
+    "end": 19.256941176470587,
+    "mid": [
+     19.06482352941176,
+     77.52199999999999,
+     2.851588235294118
+    ],
+    "span_v": [
+     75.333,
+     79.711
+    ],
+    "fit_n": 17,
+    "contact": "model only"
+   },
+   {
+    "run": "上跑",
+    "j": 5,
+    "start": 19.256941176470587,
+    "end": 19.641176470588235,
+    "mid": [
+     19.449058823529413,
+     77.52199999999999,
+     2.9972352941176474
+    ],
+    "span_v": [
+     75.333,
+     79.711
+    ],
+    "fit_n": 17,
+    "contact": "model only"
+   },
+   {
+    "run": "上跑",
+    "j": 6,
+    "start": 19.641176470588235,
+    "end": 20.025411764705883,
+    "mid": [
+     19.833294117647057,
+     77.52199999999999,
+     3.1428823529411765
+    ],
+    "span_v": [
+     75.333,
+     79.711
+    ],
+    "fit_n": 17,
+    "contact": "model only"
+   },
+   {
+    "run": "上跑",
+    "j": 7,
+    "start": 20.025411764705883,
+    "end": 20.409647058823527,
+    "mid": [
+     20.217529411764705,
+     77.52199999999999,
+     3.288529411764706
+    ],
+    "span_v": [
+     75.333,
+     79.711
+    ],
+    "fit_n": 17,
+    "contact": "model only"
+   },
+   {
+    "run": "上跑",
+    "j": 8,
+    "start": 20.409647058823527,
+    "end": 20.793882352941175,
+    "mid": [
+     20.601764705882353,
+     77.52199999999999,
+     3.4341764705882354
+    ],
+    "span_v": [
+     75.333,
+     79.711
+    ],
+    "fit_n": 17,
+    "contact": "model only"
+   },
+   {
+    "run": "上跑",
+    "j": 9,
+    "start": 20.793882352941175,
+    "end": 21.178117647058823,
+    "mid": [
+     20.985999999999997,
+     77.52199999999999,
+     3.579823529411765
+    ],
+    "span_v": [
+     75.333,
+     79.711
+    ],
+    "fit_n": 17,
+    "contact": "model only"
+   },
+   {
+    "run": "上跑",
+    "j": 10,
+    "start": 21.178117647058823,
+    "end": 21.56235294117647,
+    "mid": [
+     21.37023529411765,
+     77.52199999999999,
+     3.7254705882352943
+    ],
+    "span_v": [
+     75.333,
+     79.711
+    ],
+    "fit_n": 17,
+    "contact": "model only"
+   },
+   {
+    "run": "上跑",
+    "j": 11,
+    "start": 21.56235294117647,
+    "end": 21.946588235294115,
+    "mid": [
+     21.754470588235293,
+     77.52199999999999,
+     3.8711176470588233
+    ],
+    "span_v": [
+     75.333,
+     79.711
+    ],
+    "fit_n": 17,
+    "contact": "model only"
+   },
+   {
+    "run": "上跑",
+    "j": 12,
+    "start": 21.946588235294115,
+    "end": 22.330823529411763,
+    "mid": [
+     22.138705882352937,
+     77.52199999999999,
+     4.016764705882353
+    ],
+    "span_v": [
+     75.333,
+     79.711
+    ],
+    "fit_n": 17,
+    "contact": "model only"
+   },
+   {
+    "run": "上跑",
+    "j": 13,
+    "start": 22.330823529411763,
+    "end": 22.71505882352941,
+    "mid": [
+     22.52294117647059,
+     77.52199999999999,
+     4.162411764705882
+    ],
+    "span_v": [
+     75.333,
+     79.711
+    ],
+    "fit_n": 17,
+    "contact": "model only"
+   },
+   {
+    "run": "上跑",
+    "j": 14,
+    "start": 22.71505882352941,
+    "end": 23.09929411764706,
+    "mid": [
+     22.907176470588233,
+     77.52199999999999,
+     4.308058823529412
+    ],
+    "span_v": [
+     75.333,
+     79.711
+    ],
+    "fit_n": 17,
+    "contact": "model only"
+   },
+   {
+    "run": "上跑",
+    "j": 15,
+    "start": 23.09929411764706,
+    "end": 23.483529411764707,
+    "mid": [
+     23.291411764705884,
+     77.52199999999999,
+     4.453705882352941
+    ],
+    "span_v": [
+     75.333,
+     79.711
+    ],
+    "fit_n": 17,
+    "contact": "model only"
+   },
+   {
+    "run": "上跑",
+    "j": 16,
+    "start": 23.483529411764707,
+    "end": 23.86776470588235,
+    "mid": [
+     23.67564705882353,
+     77.52199999999999,
+     4.599352941176471
+    ],
+    "span_v": [
+     75.333,
+     79.711
+    ],
+    "fit_n": 17,
+    "contact": "model only"
+   },
+   {
+    "run": "上跑",
+    "j": 17,
+    "start": 23.86776470588235,
+    "end": 24.252,
+    "mid": [
+     24.059882352941173,
+     77.52199999999999,
+     4.745
+    ],
+    "span_v": [
+     75.333,
+     79.711
+    ],
+    "fit_n": 17,
+    "contact": "model only"
+   }
+  ],
+  "rest": [
+   {
+    "name": "梯间休息台",
+    "start": 15.734,
+    "end": 17.72,
+    "elevation": 2.269,
+    "depth": 1.9859999999999989
+   },
+   {
+    "name": "门前内平台",
+    "start": 24.252,
+    "end": 34.734,
+    "elevation": 4.745,
+    "depth": 10.482000000000003
+   }
+  ],
+  "south_door": [
+   {
+    "left": 24.43,
+    "right": 34.43,
+    "threshold": 4.745,
+    "depth_to_edge": 0.584,
+    "frame_m": [
+     75.741,
+     75.157
+    ],
+    "source": "I255, oblique; visible opening estimate only."
+   }
+  ],
+  "upper_reveal": [
+   {
+    "x1": 14.1,
+    "x2": 24.879,
+    "scoop": 0.507,
+    "photo": "I255",
+    "z": [
+     9.047,
+     17.95
+    ]
+   },
+   {
+    "x1": 25.321,
+    "x2": 33.6845,
+    "scoop": 0.409,
+    "photo": "I255",
+    "z": [
+     9.047,
+     17.95
+    ]
+   },
+   {
+    "x1": 34.0355,
+    "x2": 39.414,
+    "scoop": 0.281,
+    "photo": "I255",
+    "z": [
+     9.047,
+     17.95
+    ]
+   },
+   {
+    "x1": 39.726,
+    "x2": 48.5215,
+    "scoop": 0.352,
+    "photo": "I255",
+    "z": [
+     9.047,
+     17.95
+    ]
+   },
+   {
+    "x1": 48.9785,
+    "x2": 55.077999999999996,
+    "scoop": 0.294,
+    "photo": "I255",
+    "z": [
+     9.047,
+     17.95
+    ]
+   },
+   {
+    "x1": 55.382,
+    "x2": 64.13,
+    "scoop": 0.172,
+    "photo": "I255",
+    "z": [
+     9.047,
+     17.95
+    ]
+   }
+  ],
+  "vertical_track": [
+   {
+    "i": 1,
+    "x": 25.1,
+    "band": 0.442,
+    "nominal_v": 75.27,
+    "pixel_ref": "I255 790/846/944",
+    "ground_use": null
+   },
+   {
+    "i": 2,
+    "x": 33.86,
+    "band": 0.351,
+    "nominal_v": 75.27,
+    "pixel_ref": "I255 790/846/944",
+    "ground_use": null
+   },
+   {
+    "i": 3,
+    "x": 39.57,
+    "band": 0.312,
+    "nominal_v": 75.27,
+    "pixel_ref": "I255 790/846/944",
+    "ground_use": null
+   },
+   {
+    "i": 4,
+    "x": 48.75,
+    "band": 0.457,
+    "nominal_v": 75.27,
+    "pixel_ref": "I255 790/846/944",
+    "ground_use": null
+   },
+   {
+    "i": 5,
+    "x": 55.23,
+    "band": 0.304,
+    "nominal_v": 75.27,
+    "pixel_ref": "I255 790/846/944",
+    "ground_use": null
+   }
+  ],
+  "readme": [
+   {
+    "note": "Outer folds and stepped plinth only. No unobserved windows or basement plans."
+   }
+  ]
+ },
+ "counts": {
+  "Wg": 1104,
+  "Ng": 502,
+  "Re": 4992,
+  "Gt": 17740,
+  "Lo": 3411,
+  "E": 279,
+  "M": 816,
+  "No": 244,
+  "Wb": 1116,
+  "N": 2531,
+  "A": 497,
+  "P": 304,
+  "Gv": 232912,
+  "F": 511,
+  "W": 1536,
+  "Ag": 491,
+  "F1": 1387,
+  "F2": 1135,
+  "S1": 1170,
+  "S3": 478,
+  "G2": 1392,
+  "B": 394,
+  "S2": 373,
+  "S": 305,
+  "Ar": 729,
+  "R": 1994,
+  "Ws": 437,
+  "R0": 144,
+  "R1": 144,
+  "R2": 144,
+  "R3": 144,
+  "R4": 144,
+  "R5": 144,
+  "R6": 144,
+  "Gd": 1492,
+  "Wd": 814,
+  "C": 19,
+  "grey": 6,
+  "Gf": 7281,
+  "W1": 433,
+  "W2": 45
+ },
+ "revision_sha": "182c3ba38ac3498d71c32726fefb3c10bb3e882444c00dcac0dde661eccc7811"
+}

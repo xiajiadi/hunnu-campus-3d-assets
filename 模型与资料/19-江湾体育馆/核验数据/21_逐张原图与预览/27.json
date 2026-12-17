@@ -1,0 +1,71 @@
+{
+ "id": 27,
+ "name": "27  压型顶 · 斜望明暗条带",
+ "active_devices": [
+  [
+   "Cycles CPU 8 threads",
+   "CPU"
+  ]
+ ],
+ "source": "19_湖南师范大学_江湾体育馆.blend",
+ "source_sha": "33e337cc4a85ca86c029b2a23889c7a265f230b8ff2b2adf2aac0cb71c08c940",
+ "device": "CPU",
+ "blender": "5.2.2 LTS",
+ "preset": "ground",
+ "wh": [
+  2560,
+  1596
+ ],
+ "nominal": [
+  2560,
+  1596
+ ],
+ "percent": 100,
+ "adaptive": true,
+ "threshold": 0.013000000268220901,
+ "samples": 22,
+ "min_samples": 7,
+ "seconds": 96.68,
+ "peak_MiB": -1,
+ "peak_pct": -1,
+ "peak_C": -1,
+ "png": "27  压型顶 · 斜望明暗条带.png",
+ "sha": "82eac71d472cf8fe8a4de326c3cc415a0e5f59758e58816eaa844b7fc2e31820",
+ "direct_sha": "488ce2a7645c8d8a3bad95692c625f03993d5cb264e9947c1bc0f9a6471c52eb",
+ "removed_text_keys": [
+  "File"
+ ],
+ "crc_original_verified": true,
+ "original_idat_preserved": true,
+ "original_idat_sha": "6569399a0a4187f0ff5c0b0064b0cee47107d86b17b1300c88e7716151121e83",
+ "rgb_sha": "f4747c5d0aeeb931acc7a38711284cd718b3eaffb8699ce92b59b25d9761e669",
+ "small_wh": [
+  1600,
+  998
+ ],
+ "small_sha": "2c3562157c48919f3b20e2bf4593ca60fd583a8b58c85a1018a438314276ce9d",
+ "sample_rgb_std": 28.822,
+ "near_black_max2_px": 228,
+ "near_white_min253_px": 0,
+ "near_black_max3_big_regions": [
+  {
+   "pixels": 32,
+   "xyxy": [
+    45,
+    607,
+    56,
+    611
+   ]
+  },
+  {
+   "pixels": 13,
+   "xyxy": [
+    2504,
+    656,
+    2513,
+    658
+   ]
+  }
+ ],
+ "elbow_test": []
+}

@@ -1,0 +1,1000 @@
+{
+  "final": "R05",
+  "edition_counts": {
+    "R05_new": 11,
+    "R04_visual_equivalent_full_already_rendered": 13
+  },
+  "records": [
+    {
+      "file": "01 木兰路望兰桂苑 · 横檐与入口.png",
+      "kind": "full",
+      "index": 1,
+      "mode": "beauty",
+      "width": 3840,
+      "height": 2160,
+      "adaptive_max": 140,
+      "adaptive_threshold": 0.013000000268220901,
+      "adaptive_min": 12,
+      "engine": "CYCLES",
+      "device": "OPTIX",
+      "devices": [
+        [
+          "NVIDIA GeForce RTX 3060",
+          "OPTIX"
+        ]
+      ],
+      "scene_compute": "GPU",
+      "denoiser": "OPENIMAGEDENOISE",
+      "denoise_gpu": true,
+      "denoise_quality": "HIGH",
+      "elapsed": 34.153,
+      "source_sha256": "6b6e38402505bee10c363e8c5838a61cd7cc1b4babf6a5cd0f4829a034af28ef",
+      "renderer_sha256": "3ebc87bddb180e09d29e19193956d49b7314c8a03f8f3002c1bf02861275ec8a",
+      "sha256": "fa66a7cb1e08c70ff7d71a4aa79a216f453a312f93e3e685922b46b0cc07a5ec",
+      "revision": "R05",
+      "blender": "5.2.2 LTS",
+      "hidden_sections": [],
+      "exposure": 0.15000000596046448,
+      "preview_std_rgb": 50.994,
+      "reuse_after_R05": false
+    },
+    {
+      "file": "02 门头近照机位 · 见有效门牌.png",
+      "kind": "full",
+      "index": 2,
+      "mode": "entry",
+      "width": 2700,
+      "height": 3375,
+      "adaptive_max": 128,
+      "adaptive_threshold": 0.013000000268220901,
+      "adaptive_min": 12,
+      "engine": "CYCLES",
+      "device": "OPTIX",
+      "devices": [
+        [
+          "NVIDIA GeForce RTX 3060",
+          "OPTIX"
+        ]
+      ],
+      "scene_compute": "GPU",
+      "denoiser": "OPENIMAGEDENOISE",
+      "denoise_gpu": true,
+      "denoise_quality": "HIGH",
+      "elapsed": 51.861,
+      "source_sha256": "6b6e38402505bee10c363e8c5838a61cd7cc1b4babf6a5cd0f4829a034af28ef",
+      "renderer_sha256": "3ebc87bddb180e09d29e19193956d49b7314c8a03f8f3002c1bf02861275ec8a",
+      "sha256": "09368d2dc25a4f80854fadd074766a144ee0e0ecf8c77115298af891fda3e25c",
+      "revision": "R05",
+      "blender": "5.2.2 LTS",
+      "hidden_sections": [
+        "P2",
+        "P3"
+      ],
+      "exposure": 0.36000001430511475,
+      "preview_std_rgb": 48.745,
+      "reuse_after_R05": false
+    },
+    {
+      "file": "03 东面高斜 · V05参考外形.png",
+      "kind": "full",
+      "index": 3,
+      "mode": "ref05",
+      "width": 3300,
+      "height": 1856,
+      "adaptive_max": 128,
+      "adaptive_threshold": 0.013000000268220901,
+      "adaptive_min": 12,
+      "engine": "CYCLES",
+      "device": "OPTIX",
+      "devices": [
+        [
+          "NVIDIA GeForce RTX 3060",
+          "OPTIX"
+        ]
+      ],
+      "scene_compute": "GPU",
+      "denoiser": "OPENIMAGEDENOISE",
+      "denoise_gpu": true,
+      "denoise_quality": "HIGH",
+      "elapsed": 23.323,
+      "source_sha256": "6b6e38402505bee10c363e8c5838a61cd7cc1b4babf6a5cd0f4829a034af28ef",
+      "renderer_sha256": "3ebc87bddb180e09d29e19193956d49b7314c8a03f8f3002c1bf02861275ec8a",
+      "sha256": "bad87a049b7ed7cd31f1a72b3a7a8df84514f8751ff9aafb0f00511f18ac1bc9",
+      "revision": "R05",
+      "blender": "5.2.2 LTS",
+      "hidden_sections": [
+        "P0",
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "exposure": 0.15000000596046448,
+      "preview_std_rgb": 50.25,
+      "reuse_after_R05": false
+    },
+    {
+      "file": "04 东面低斜 · V07参考外形.png",
+      "kind": "full",
+      "index": 4,
+      "mode": "ref07",
+      "width": 3200,
+      "height": 1800,
+      "adaptive_max": 128,
+      "adaptive_threshold": 0.013000000268220901,
+      "adaptive_min": 12,
+      "engine": "CYCLES",
+      "device": "OPTIX",
+      "devices": [
+        [
+          "NVIDIA GeForce RTX 3060",
+          "OPTIX"
+        ]
+      ],
+      "scene_compute": "GPU",
+      "denoiser": "OPENIMAGEDENOISE",
+      "denoise_gpu": true,
+      "denoise_quality": "HIGH",
+      "elapsed": 34.267,
+      "source_sha256": "6b6e38402505bee10c363e8c5838a61cd7cc1b4babf6a5cd0f4829a034af28ef",
+      "renderer_sha256": "3ebc87bddb180e09d29e19193956d49b7314c8a03f8f3002c1bf02861275ec8a",
+      "sha256": "29643571b893aac17951ba6af92db44e6c8567f1bb7046e31a945f9db8613e3b",
+      "revision": "R05",
+      "blender": "5.2.2 LTS",
+      "hidden_sections": [
+        "P0",
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "exposure": 0.15000000596046448,
+      "preview_std_rgb": 49.757,
+      "reuse_after_R05": false
+    },
+    {
+      "file": "05 深青石门额 · 三字与双行.png",
+      "kind": "full",
+      "index": 5,
+      "mode": "entry",
+      "width": 2880,
+      "height": 1560,
+      "adaptive_max": 136,
+      "adaptive_threshold": 0.013000000268220901,
+      "adaptive_min": 12,
+      "engine": "CYCLES",
+      "device": "OPTIX",
+      "devices": [
+        [
+          "NVIDIA GeForce RTX 3060",
+          "OPTIX"
+        ]
+      ],
+      "scene_compute": "GPU",
+      "denoiser": "OPENIMAGEDENOISE",
+      "denoise_gpu": true,
+      "denoise_quality": "HIGH",
+      "elapsed": 31.381,
+      "source_sha256": "081ea96c77862b65a6bbc69bc2c45f3ba0e49d928d2795ac4afaf0835c2a905b",
+      "renderer_sha256": "d57c292f24dab64645fbb940524dae64e14b81d369b4cc5d18bb84af6d314d36",
+      "sha256": "2350767b394df91ad0fe1032610f11b34ceb05d3783d7371fc0b692e8b2edbb2",
+      "revision": "R04",
+      "blender": "5.2.2 LTS",
+      "hidden_sections": [
+        "P2",
+        "P3"
+      ],
+      "exposure": 0.36000001430511475,
+      "preview_std_rgb": 27.957,
+      "reuse_after_R05": true,
+      "R05_delta_test": {
+        "max_channel_difference": 1,
+        "pixels_changed": 52623,
+        "mean_channel_diff": 0.025375786443494776,
+        "py_checksum_old": "6b6e377177349d0b56ddb217a9f2b614a622d4db44897028496024dd726888df",
+        "py_checksum_new": "a78a751dd713604a2a8b9b7daa71317d4afd03fcdb2395fc84240654df046100",
+        "reusable": true
+      }
+    },
+    {
+      "file": "06 门面实光 · 石板和竖线.png",
+      "kind": "full",
+      "index": 6,
+      "mode": "entry",
+      "width": 2688,
+      "height": 1660,
+      "adaptive_max": 132,
+      "adaptive_threshold": 0.013000000268220901,
+      "adaptive_min": 12,
+      "engine": "CYCLES",
+      "device": "OPTIX",
+      "devices": [
+        [
+          "NVIDIA GeForce RTX 3060",
+          "OPTIX"
+        ]
+      ],
+      "scene_compute": "GPU",
+      "denoiser": "OPENIMAGEDENOISE",
+      "denoise_gpu": true,
+      "denoise_quality": "HIGH",
+      "elapsed": 30.005,
+      "source_sha256": "081ea96c77862b65a6bbc69bc2c45f3ba0e49d928d2795ac4afaf0835c2a905b",
+      "renderer_sha256": "d57c292f24dab64645fbb940524dae64e14b81d369b4cc5d18bb84af6d314d36",
+      "sha256": "046530556ebe63f353eb167b1f3ad7e1df047a5252bcd65176f17d5b0119a8d1",
+      "revision": "R04",
+      "blender": "5.2.2 LTS",
+      "hidden_sections": [
+        "P2",
+        "P3"
+      ],
+      "exposure": 0.36000001430511475,
+      "preview_std_rgb": 35.496,
+      "reuse_after_R05": true,
+      "R05_delta_test": {
+        "max_channel_difference": 1,
+        "pixels_changed": 58786,
+        "mean_channel_diff": 0.024835830468302338,
+        "py_checksum_old": "b518a66d569701e0c564bc9910ae2ed183e54cfd3b0b648863a0d064ce17c80a",
+        "py_checksum_new": "a5368303bd48c3c3dede353429e62af68f828cb02df59a290a1e0dc5552f740d",
+        "reusable": true
+      }
+    },
+    {
+      "file": "07 学生活动中心旧字 · 青砖与方灯.png",
+      "kind": "full",
+      "index": 7,
+      "mode": "entry",
+      "width": 2880,
+      "height": 1810,
+      "adaptive_max": 124,
+      "adaptive_threshold": 0.013000000268220901,
+      "adaptive_min": 12,
+      "engine": "CYCLES",
+      "device": "OPTIX",
+      "devices": [
+        [
+          "NVIDIA GeForce RTX 3060",
+          "OPTIX"
+        ]
+      ],
+      "scene_compute": "GPU",
+      "denoiser": "OPENIMAGEDENOISE",
+      "denoise_gpu": true,
+      "denoise_quality": "HIGH",
+      "elapsed": 33.928,
+      "source_sha256": "6b6e38402505bee10c363e8c5838a61cd7cc1b4babf6a5cd0f4829a034af28ef",
+      "renderer_sha256": "3ebc87bddb180e09d29e19193956d49b7314c8a03f8f3002c1bf02861275ec8a",
+      "sha256": "12671e414a9f18bae5f97079598158f7ea6215393016b0763c03a11f8f1c9769",
+      "revision": "R05",
+      "blender": "5.2.2 LTS",
+      "hidden_sections": [
+        "P2",
+        "P3"
+      ],
+      "exposure": 0.36000001430511475,
+      "preview_std_rgb": 52.732,
+      "reuse_after_R05": false
+    },
+    {
+      "file": "08 近年屋面 · 米制正投影.png",
+      "kind": "full",
+      "index": 8,
+      "mode": "roof",
+      "width": 3000,
+      "height": 2789,
+      "adaptive_max": 116,
+      "adaptive_threshold": 0.013000000268220901,
+      "adaptive_min": 12,
+      "engine": "CYCLES",
+      "device": "OPTIX",
+      "devices": [
+        [
+          "NVIDIA GeForce RTX 3060",
+          "OPTIX"
+        ]
+      ],
+      "scene_compute": "GPU",
+      "denoiser": "OPENIMAGEDENOISE",
+      "denoise_gpu": true,
+      "denoise_quality": "HIGH",
+      "elapsed": 27.705,
+      "source_sha256": "081ea96c77862b65a6bbc69bc2c45f3ba0e49d928d2795ac4afaf0835c2a905b",
+      "renderer_sha256": "d57c292f24dab64645fbb940524dae64e14b81d369b4cc5d18bb84af6d314d36",
+      "sha256": "4d3c1430771d0ed8b21ba49b0225a4ad54ef5cd517d6394657ce59f39919c2cd",
+      "revision": "R04",
+      "blender": "5.2.2 LTS",
+      "hidden_sections": [
+        "P0",
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "exposure": 0.15000000596046448,
+      "preview_std_rgb": 41.897,
+      "reuse_after_R05": true,
+      "R05_delta_test": {
+        "max_channel_difference": 1,
+        "pixels_changed": 83883,
+        "mean_channel_diff": 0.02358528287858353,
+        "py_checksum_old": "7a9273031f2eacc04e29ae122c0ee4a65333bb7d1ff5b2aa34c1f5b7e2e7e9ea",
+        "py_checksum_new": "413a950eb10b95751cbfd28dde30155639fd56ea82b835df8d3e4d9347379bba",
+        "reusable": true
+      }
+    },
+    {
+      "file": "09 暗色纵向低区与西北层次.png",
+      "kind": "full",
+      "index": 9,
+      "mode": "roof",
+      "width": 3072,
+      "height": 1843,
+      "adaptive_max": 128,
+      "adaptive_threshold": 0.013000000268220901,
+      "adaptive_min": 12,
+      "engine": "CYCLES",
+      "device": "OPTIX",
+      "devices": [
+        [
+          "NVIDIA GeForce RTX 3060",
+          "OPTIX"
+        ]
+      ],
+      "scene_compute": "GPU",
+      "denoiser": "OPENIMAGEDENOISE",
+      "denoise_gpu": true,
+      "denoise_quality": "HIGH",
+      "elapsed": 19.411,
+      "source_sha256": "081ea96c77862b65a6bbc69bc2c45f3ba0e49d928d2795ac4afaf0835c2a905b",
+      "renderer_sha256": "d57c292f24dab64645fbb940524dae64e14b81d369b4cc5d18bb84af6d314d36",
+      "sha256": "a72ccfbc403a862ea8618d022f8b075b597ccba63a344cc00af1a2a9b7462430",
+      "revision": "R04",
+      "blender": "5.2.2 LTS",
+      "hidden_sections": [
+        "P0",
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "exposure": 0.15000000596046448,
+      "preview_std_rgb": 50.824,
+      "reuse_after_R05": true,
+      "R05_delta_test": {
+        "max_channel_difference": 1,
+        "pixels_changed": 51123,
+        "mean_channel_diff": 0.022257899179932466,
+        "py_checksum_old": "85c45616fea20204497cddf1610f21de57e54b473a5a7e60b44ccc9cf89dc4e8",
+        "py_checksum_new": "9826e7dc47fc7acc9e2ac7b09b0de1229774e98a07f9c2a1d67cd051972ab321",
+        "reusable": true
+      }
+    },
+    {
+      "file": "10 东长盖北端 · 弧收并非直角.png",
+      "kind": "full",
+      "index": 10,
+      "mode": "roof",
+      "width": 2880,
+      "height": 1730,
+      "adaptive_max": 126,
+      "adaptive_threshold": 0.013000000268220901,
+      "adaptive_min": 12,
+      "engine": "CYCLES",
+      "device": "OPTIX",
+      "devices": [
+        [
+          "NVIDIA GeForce RTX 3060",
+          "OPTIX"
+        ]
+      ],
+      "scene_compute": "GPU",
+      "denoiser": "OPENIMAGEDENOISE",
+      "denoise_gpu": true,
+      "denoise_quality": "HIGH",
+      "elapsed": 16.514,
+      "source_sha256": "081ea96c77862b65a6bbc69bc2c45f3ba0e49d928d2795ac4afaf0835c2a905b",
+      "renderer_sha256": "d57c292f24dab64645fbb940524dae64e14b81d369b4cc5d18bb84af6d314d36",
+      "sha256": "4a7136dd5fc527469c16c96afe426f4ea1ec74f2b6ff8a69c5ce58083e59ff9d",
+      "revision": "R04",
+      "blender": "5.2.2 LTS",
+      "hidden_sections": [
+        "P0",
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "exposure": 0.15000000596046448,
+      "preview_std_rgb": 40.519,
+      "reuse_after_R05": true,
+      "R05_delta_test": {
+        "max_channel_difference": 1,
+        "pixels_changed": 54110,
+        "mean_channel_diff": 0.02348684034467994,
+        "py_checksum_old": "888d81659d473664be0a21d4068eecb02cf48fb7f2dcb805ce2f1158338b5d96",
+        "py_checksum_new": "3e2fba1dea1d0855f74181ea413f2f0af9beb5b8e4c05043ca15d5ef079a2d46",
+        "reusable": true
+      }
+    },
+    {
+      "file": "11 东部三道横窗和高块.png",
+      "kind": "full",
+      "index": 11,
+      "mode": "bare",
+      "width": 2880,
+      "height": 1780,
+      "adaptive_max": 128,
+      "adaptive_threshold": 0.013000000268220901,
+      "adaptive_min": 12,
+      "engine": "CYCLES",
+      "device": "OPTIX",
+      "devices": [
+        [
+          "NVIDIA GeForce RTX 3060",
+          "OPTIX"
+        ]
+      ],
+      "scene_compute": "GPU",
+      "denoiser": "OPENIMAGEDENOISE",
+      "denoise_gpu": true,
+      "denoise_quality": "HIGH",
+      "elapsed": 22.647,
+      "source_sha256": "6b6e38402505bee10c363e8c5838a61cd7cc1b4babf6a5cd0f4829a034af28ef",
+      "renderer_sha256": "3ebc87bddb180e09d29e19193956d49b7314c8a03f8f3002c1bf02861275ec8a",
+      "sha256": "f9d6e4fdb4bf7b5a30d2ad974ece6080f0f10d09b82ddb87a0872348e4449eef",
+      "revision": "R05",
+      "blender": "5.2.2 LTS",
+      "hidden_sections": [
+        "P0",
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "exposure": 0.15000000596046448,
+      "preview_std_rgb": 60.946,
+      "reuse_after_R05": false
+    },
+    {
+      "file": "12 上部暗窗槽 · 方柱与挑檐.png",
+      "kind": "full",
+      "index": 12,
+      "mode": "bare",
+      "width": 2688,
+      "height": 1660,
+      "adaptive_max": 120,
+      "adaptive_threshold": 0.013000000268220901,
+      "adaptive_min": 12,
+      "engine": "CYCLES",
+      "device": "OPTIX",
+      "devices": [
+        [
+          "NVIDIA GeForce RTX 3060",
+          "OPTIX"
+        ]
+      ],
+      "scene_compute": "GPU",
+      "denoiser": "OPENIMAGEDENOISE",
+      "denoise_gpu": true,
+      "denoise_quality": "HIGH",
+      "elapsed": 20.622,
+      "source_sha256": "081ea96c77862b65a6bbc69bc2c45f3ba0e49d928d2795ac4afaf0835c2a905b",
+      "renderer_sha256": "d57c292f24dab64645fbb940524dae64e14b81d369b4cc5d18bb84af6d314d36",
+      "sha256": "0fa2a8b7b39bbd6493bbe15a7541624f8b4eee770cd0fb2d1d1d8823a4945b21",
+      "revision": "R04",
+      "blender": "5.2.2 LTS",
+      "hidden_sections": [
+        "P0",
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "exposure": 0.15000000596046448,
+      "preview_std_rgb": 70.257,
+      "reuse_after_R05": true,
+      "R05_delta_test": {
+        "max_channel_difference": 1,
+        "pixels_changed": 46853,
+        "mean_channel_diff": 0.01977726011876856,
+        "py_checksum_old": "53ce00408b0b882b79af6f5d7b7dc51ae3a568d012dd5b6665fb7171bff9d621",
+        "py_checksum_new": "945446db15e3226307c4fb08db1361e03bc2a3d8420f9875e6370fe2719891e0",
+        "reusable": true
+      }
+    },
+    {
+      "file": "13 中段宽窄并置 · 退窗.png",
+      "kind": "full",
+      "index": 13,
+      "mode": "bare",
+      "width": 2688,
+      "height": 1670,
+      "adaptive_max": 124,
+      "adaptive_threshold": 0.013000000268220901,
+      "adaptive_min": 12,
+      "engine": "CYCLES",
+      "device": "OPTIX",
+      "devices": [
+        [
+          "NVIDIA GeForce RTX 3060",
+          "OPTIX"
+        ]
+      ],
+      "scene_compute": "GPU",
+      "denoiser": "OPENIMAGEDENOISE",
+      "denoise_gpu": true,
+      "denoise_quality": "HIGH",
+      "elapsed": 23.443,
+      "source_sha256": "081ea96c77862b65a6bbc69bc2c45f3ba0e49d928d2795ac4afaf0835c2a905b",
+      "renderer_sha256": "d57c292f24dab64645fbb940524dae64e14b81d369b4cc5d18bb84af6d314d36",
+      "sha256": "d86c778f9c53c688321ab42f511b2f0492cea6d1ccd68ef865e2863633c20dc3",
+      "revision": "R04",
+      "blender": "5.2.2 LTS",
+      "hidden_sections": [
+        "P0",
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "exposure": 0.15000000596046448,
+      "preview_std_rgb": 60.159,
+      "reuse_after_R05": true,
+      "R05_delta_test": {
+        "max_channel_difference": 1,
+        "pixels_changed": 48084,
+        "mean_channel_diff": 0.020095809409269604,
+        "py_checksum_old": "3c88e683dc2782efd22e38d8dad3498f7da78df84fe58221e7ee6253f0f31ec7",
+        "py_checksum_new": "06f534b5a78312d380816bad8033e84bcab28b23ad8fd047b8608a765c0ae8f9",
+        "reusable": true
+      }
+    },
+    {
+      "file": "14 雨棚边口和浅灰条砖.png",
+      "kind": "full",
+      "index": 14,
+      "mode": "entry",
+      "width": 2600,
+      "height": 1600,
+      "adaptive_max": 116,
+      "adaptive_threshold": 0.013000000268220901,
+      "adaptive_min": 12,
+      "engine": "CYCLES",
+      "device": "OPTIX",
+      "devices": [
+        [
+          "NVIDIA GeForce RTX 3060",
+          "OPTIX"
+        ]
+      ],
+      "scene_compute": "GPU",
+      "denoiser": "OPENIMAGEDENOISE",
+      "denoise_gpu": true,
+      "denoise_quality": "HIGH",
+      "elapsed": 41.17,
+      "source_sha256": "6b6e38402505bee10c363e8c5838a61cd7cc1b4babf6a5cd0f4829a034af28ef",
+      "renderer_sha256": "3ebc87bddb180e09d29e19193956d49b7314c8a03f8f3002c1bf02861275ec8a",
+      "sha256": "12cdbbe585e28d35eb9393a109dec977b92a44a943c2a7f05ee6b7dd7bd542ba",
+      "revision": "R05",
+      "blender": "5.2.2 LTS",
+      "hidden_sections": [
+        "P2",
+        "P3"
+      ],
+      "exposure": 0.36000001430511475,
+      "preview_std_rgb": 38.719,
+      "reuse_after_R05": false
+    },
+    {
+      "file": "15 门扇、亮边与上通栏.png",
+      "kind": "full",
+      "index": 15,
+      "mode": "entry",
+      "width": 2752,
+      "height": 1690,
+      "adaptive_max": 128,
+      "adaptive_threshold": 0.013000000268220901,
+      "adaptive_min": 12,
+      "engine": "CYCLES",
+      "device": "OPTIX",
+      "devices": [
+        [
+          "NVIDIA GeForce RTX 3060",
+          "OPTIX"
+        ]
+      ],
+      "scene_compute": "GPU",
+      "denoiser": "OPENIMAGEDENOISE",
+      "denoise_gpu": true,
+      "denoise_quality": "HIGH",
+      "elapsed": 28.444,
+      "source_sha256": "081ea96c77862b65a6bbc69bc2c45f3ba0e49d928d2795ac4afaf0835c2a905b",
+      "renderer_sha256": "d57c292f24dab64645fbb940524dae64e14b81d369b4cc5d18bb84af6d314d36",
+      "sha256": "bd79b8a5f9bbe83a3d7c74290ecbb39dfbcdab73cc690bdf37f01c9137d43f2c",
+      "revision": "R04",
+      "blender": "5.2.2 LTS",
+      "hidden_sections": [
+        "P2",
+        "P3"
+      ],
+      "exposure": 0.36000001430511475,
+      "preview_std_rgb": 39.282,
+      "reuse_after_R05": true,
+      "R05_delta_test": {
+        "max_channel_difference": 1,
+        "pixels_changed": 57675,
+        "mean_channel_diff": 0.024516737388024516,
+        "py_checksum_old": "d947929b56e17276f511c85fedbd521f29ec324ac3cf943b0022926e528bd164",
+        "py_checksum_new": "802df33a1361fdb9205a373121e5688a7c64863dc1bc69da5edb7099193d3fff",
+        "reusable": true
+      }
+    },
+    {
+      "file": "16 四道可见踏边与步道留缝.png",
+      "kind": "full",
+      "index": 16,
+      "mode": "entry",
+      "width": 2880,
+      "height": 1680,
+      "adaptive_max": 125,
+      "adaptive_threshold": 0.013000000268220901,
+      "adaptive_min": 12,
+      "engine": "CYCLES",
+      "device": "OPTIX",
+      "devices": [
+        [
+          "NVIDIA GeForce RTX 3060",
+          "OPTIX"
+        ]
+      ],
+      "scene_compute": "GPU",
+      "denoiser": "OPENIMAGEDENOISE",
+      "denoise_gpu": true,
+      "denoise_quality": "HIGH",
+      "elapsed": 27.375,
+      "source_sha256": "081ea96c77862b65a6bbc69bc2c45f3ba0e49d928d2795ac4afaf0835c2a905b",
+      "renderer_sha256": "d57c292f24dab64645fbb940524dae64e14b81d369b4cc5d18bb84af6d314d36",
+      "sha256": "e14f6275c9509a4fcc59aa658c6fa9b10df375877c8f94661630e17610dc81ba",
+      "revision": "R04",
+      "blender": "5.2.2 LTS",
+      "hidden_sections": [
+        "P2",
+        "P3"
+      ],
+      "exposure": 0.36000001430511475,
+      "preview_std_rgb": 40.826,
+      "reuse_after_R05": true,
+      "R05_delta_test": {
+        "max_channel_difference": 1,
+        "pixels_changed": 49196,
+        "mean_channel_diff": 0.0219231391920194,
+        "py_checksum_old": "006f8eedd243cf8d6d2fbe97c0807f539cd43963fc896f1c44c09a7fd97899da",
+        "py_checksum_new": "4464b3977c01b048fc166ed9c9310fa6f4d3ddb5fdcbcf5dc3f85bd6d60b0e2f",
+        "reusable": true
+      }
+    },
+    {
+      "file": "17 北端灰青高段 · 低空.png",
+      "kind": "full",
+      "index": 17,
+      "mode": "bare",
+      "width": 2920,
+      "height": 1760,
+      "adaptive_max": 120,
+      "adaptive_threshold": 0.013000000268220901,
+      "adaptive_min": 12,
+      "engine": "CYCLES",
+      "device": "OPTIX",
+      "devices": [
+        [
+          "NVIDIA GeForce RTX 3060",
+          "OPTIX"
+        ]
+      ],
+      "scene_compute": "GPU",
+      "denoiser": "OPENIMAGEDENOISE",
+      "denoise_gpu": true,
+      "denoise_quality": "HIGH",
+      "elapsed": 18.666,
+      "source_sha256": "081ea96c77862b65a6bbc69bc2c45f3ba0e49d928d2795ac4afaf0835c2a905b",
+      "renderer_sha256": "d57c292f24dab64645fbb940524dae64e14b81d369b4cc5d18bb84af6d314d36",
+      "sha256": "e5aa7caec17cb68dfc81b70416ce3b819a903b6071b19016a1ab5545edaf89be",
+      "revision": "R04",
+      "blender": "5.2.2 LTS",
+      "hidden_sections": [
+        "P0",
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "exposure": 0.15000000596046448,
+      "preview_std_rgb": 47.899,
+      "reuse_after_R05": true,
+      "R05_delta_test": {
+        "max_channel_difference": 1,
+        "pixels_changed": 45119,
+        "mean_channel_diff": 0.019563770813320527,
+        "py_checksum_old": "2e8a43b42fd96d5851fd46269b2269bb32f6f82fb17778e96d90b5760fef9267",
+        "py_checksum_new": "1ef0e5ebd393c6a5516501217eab4ad7a8b6796737149df157a7668ff5ffd588",
+        "reusable": true
+      }
+    },
+    {
+      "file": "18 西侧所见仅包络，不填窗.png",
+      "kind": "full",
+      "index": 18,
+      "mode": "rear",
+      "width": 3200,
+      "height": 1800,
+      "adaptive_max": 128,
+      "adaptive_threshold": 0.013000000268220901,
+      "adaptive_min": 12,
+      "engine": "CYCLES",
+      "device": "OPTIX",
+      "devices": [
+        [
+          "NVIDIA GeForce RTX 3060",
+          "OPTIX"
+        ]
+      ],
+      "scene_compute": "GPU",
+      "denoiser": "OPENIMAGEDENOISE",
+      "denoise_gpu": true,
+      "denoise_quality": "HIGH",
+      "elapsed": 18.898,
+      "source_sha256": "081ea96c77862b65a6bbc69bc2c45f3ba0e49d928d2795ac4afaf0835c2a905b",
+      "renderer_sha256": "d57c292f24dab64645fbb940524dae64e14b81d369b4cc5d18bb84af6d314d36",
+      "sha256": "66d47560ebb739964727c217c1ecb1f6c9d413bd422a28fc24244360bff964b5",
+      "revision": "R04",
+      "blender": "5.2.2 LTS",
+      "hidden_sections": [
+        "P0",
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "exposure": 0.15000000596046448,
+      "preview_std_rgb": 49.411,
+      "reuse_after_R05": true,
+      "R05_delta_test": {
+        "max_channel_difference": 1,
+        "pixels_changed": 35230,
+        "mean_channel_diff": 0.016098322473708276,
+        "py_checksum_old": "96e73c2ae3d4eaf33017bd1ac83e5c8746fcf4c45302e424b48139d98f37f6ba",
+        "py_checksum_new": "d3395a5695420999825e97fc10f821c94a469cb6157f360b1ac161db75d9fbd0",
+        "reusable": true
+      }
+    },
+    {
+      "file": "19 灰盖低纬缝 · 屋面结构.png",
+      "kind": "full",
+      "index": 19,
+      "mode": "roof",
+      "width": 2880,
+      "height": 1680,
+      "adaptive_max": 112,
+      "adaptive_threshold": 0.013000000268220901,
+      "adaptive_min": 12,
+      "engine": "CYCLES",
+      "device": "OPTIX",
+      "devices": [
+        [
+          "NVIDIA GeForce RTX 3060",
+          "OPTIX"
+        ]
+      ],
+      "scene_compute": "GPU",
+      "denoiser": "OPENIMAGEDENOISE",
+      "denoise_gpu": true,
+      "denoise_quality": "HIGH",
+      "elapsed": 10.819,
+      "source_sha256": "081ea96c77862b65a6bbc69bc2c45f3ba0e49d928d2795ac4afaf0835c2a905b",
+      "renderer_sha256": "d57c292f24dab64645fbb940524dae64e14b81d369b4cc5d18bb84af6d314d36",
+      "sha256": "fe76f741682a2ddc7c251a16707047d54b807e6569bd64e90de9b981c7a348e2",
+      "revision": "R04",
+      "blender": "5.2.2 LTS",
+      "hidden_sections": [
+        "P0",
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "exposure": 0.15000000596046448,
+      "preview_std_rgb": 10.136,
+      "reuse_after_R05": true,
+      "R05_delta_test": {
+        "max_channel_difference": 1,
+        "pixels_changed": 61783,
+        "mean_channel_diff": 0.027608989197530864,
+        "py_checksum_old": "dd7c62dc8d3edc17a4f2aa88c60bf67e0849f026a9450cffce4aa9d697d7fa63",
+        "py_checksum_new": "ebb611348165c90fce6602ee1030793ca412331dbd85f77bd67d51af3817be7a",
+        "reusable": true
+      }
+    },
+    {
+      "file": "20 白模 · 东立面、门额与分带.png",
+      "kind": "full",
+      "index": 20,
+      "mode": "clay",
+      "width": 3072,
+      "height": 1728,
+      "adaptive_max": 120,
+      "adaptive_threshold": 0.013000000268220901,
+      "adaptive_min": 12,
+      "engine": "CYCLES",
+      "device": "OPTIX",
+      "devices": [
+        [
+          "NVIDIA GeForce RTX 3060",
+          "OPTIX"
+        ]
+      ],
+      "scene_compute": "GPU",
+      "denoiser": "OPENIMAGEDENOISE",
+      "denoise_gpu": true,
+      "denoise_quality": "HIGH",
+      "elapsed": 18.792,
+      "source_sha256": "6b6e38402505bee10c363e8c5838a61cd7cc1b4babf6a5cd0f4829a034af28ef",
+      "renderer_sha256": "3ebc87bddb180e09d29e19193956d49b7314c8a03f8f3002c1bf02861275ec8a",
+      "sha256": "9ee12175912e0f1be03511a17fbc0bd8c33f72eb999ba3608070849d7cbfcb16",
+      "revision": "R05",
+      "blender": "5.2.2 LTS",
+      "hidden_sections": [
+        "P0",
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "exposure": -0.4099999964237213,
+      "preview_std_rgb": 20.842,
+      "reuse_after_R05": false
+    },
+    {
+      "file": "21 白模 · 屋盖分层位置.png",
+      "kind": "full",
+      "index": 21,
+      "mode": "clayroof",
+      "width": 2880,
+      "height": 1678,
+      "adaptive_max": 114,
+      "adaptive_threshold": 0.013000000268220901,
+      "adaptive_min": 12,
+      "engine": "CYCLES",
+      "device": "OPTIX",
+      "devices": [
+        [
+          "NVIDIA GeForce RTX 3060",
+          "OPTIX"
+        ]
+      ],
+      "scene_compute": "GPU",
+      "denoiser": "OPENIMAGEDENOISE",
+      "denoise_gpu": true,
+      "denoise_quality": "HIGH",
+      "elapsed": 17.321,
+      "source_sha256": "081ea96c77862b65a6bbc69bc2c45f3ba0e49d928d2795ac4afaf0835c2a905b",
+      "renderer_sha256": "d57c292f24dab64645fbb940524dae64e14b81d369b4cc5d18bb84af6d314d36",
+      "sha256": "252a99b43817e92df892c8ae42657e45b1b3720298fda52f383b76c2a0671db2",
+      "revision": "R04",
+      "blender": "5.2.2 LTS",
+      "hidden_sections": [
+        "P0",
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "exposure": -0.4099999964237213,
+      "preview_std_rgb": 35.643,
+      "reuse_after_R05": true,
+      "R05_delta_test": {
+        "max_channel_difference": 1,
+        "pixels_changed": 33653,
+        "mean_channel_diff": 0.014993686868686868,
+        "py_checksum_old": "337b92cddaa3ccf9d01dab3b1895962c5d77ae5aea9ba5accc5607a9cf8894cb",
+        "py_checksum_new": "d246ccf4836af98a65fb57b8061033e69416b7189dd2ab85c532482a9f410b1e",
+        "reusable": true
+      }
+    },
+    {
+      "file": "22 南步道独立留口 · 非食堂门阶.png",
+      "kind": "full",
+      "index": 22,
+      "mode": "beauty",
+      "width": 3000,
+      "height": 1700,
+      "adaptive_max": 128,
+      "adaptive_threshold": 0.013000000268220901,
+      "adaptive_min": 12,
+      "engine": "CYCLES",
+      "device": "OPTIX",
+      "devices": [
+        [
+          "NVIDIA GeForce RTX 3060",
+          "OPTIX"
+        ]
+      ],
+      "scene_compute": "GPU",
+      "denoiser": "OPENIMAGEDENOISE",
+      "denoise_gpu": true,
+      "denoise_quality": "HIGH",
+      "elapsed": 29.19,
+      "source_sha256": "6b6e38402505bee10c363e8c5838a61cd7cc1b4babf6a5cd0f4829a034af28ef",
+      "renderer_sha256": "3ebc87bddb180e09d29e19193956d49b7314c8a03f8f3002c1bf02861275ec8a",
+      "sha256": "2d0e3acb1616cf9141f5a92e76b9acce3a16d76b24f9ced8d8234431490599d5",
+      "revision": "R05",
+      "blender": "5.2.2 LTS",
+      "hidden_sections": [],
+      "exposure": 0.15000000596046448,
+      "preview_std_rgb": 56.465,
+      "reuse_after_R05": false
+    },
+    {
+      "file": "23 日落前 · 木兰路和东面屋盖.png",
+      "kind": "full",
+      "index": 23,
+      "mode": "gold",
+      "width": 3400,
+      "height": 1912,
+      "adaptive_max": 136,
+      "adaptive_threshold": 0.013000000268220901,
+      "adaptive_min": 12,
+      "engine": "CYCLES",
+      "device": "OPTIX",
+      "devices": [
+        [
+          "NVIDIA GeForce RTX 3060",
+          "OPTIX"
+        ]
+      ],
+      "scene_compute": "GPU",
+      "denoiser": "OPENIMAGEDENOISE",
+      "denoise_gpu": true,
+      "denoise_quality": "HIGH",
+      "elapsed": 35.846,
+      "source_sha256": "6b6e38402505bee10c363e8c5838a61cd7cc1b4babf6a5cd0f4829a034af28ef",
+      "renderer_sha256": "3ebc87bddb180e09d29e19193956d49b7314c8a03f8f3002c1bf02861275ec8a",
+      "sha256": "00bd17c7200ca055106032daadb19d32e0009c0e1e451282f44f2606ee710da1",
+      "revision": "R05",
+      "blender": "5.2.2 LTS",
+      "hidden_sections": [],
+      "exposure": 0.2800000011920929,
+      "preview_std_rgb": 52.673,
+      "reuse_after_R05": false
+    },
+    {
+      "file": "24 正立面清样 · 标示弱证地脚.png",
+      "kind": "full",
+      "index": 24,
+      "mode": "clay",
+      "width": 3550,
+      "height": 1400,
+      "adaptive_max": 128,
+      "adaptive_threshold": 0.013000000268220901,
+      "adaptive_min": 12,
+      "engine": "CYCLES",
+      "device": "OPTIX",
+      "devices": [
+        [
+          "NVIDIA GeForce RTX 3060",
+          "OPTIX"
+        ]
+      ],
+      "scene_compute": "GPU",
+      "denoiser": "OPENIMAGEDENOISE",
+      "denoise_gpu": true,
+      "denoise_quality": "HIGH",
+      "elapsed": 18.899,
+      "source_sha256": "6b6e38402505bee10c363e8c5838a61cd7cc1b4babf6a5cd0f4829a034af28ef",
+      "renderer_sha256": "3ebc87bddb180e09d29e19193956d49b7314c8a03f8f3002c1bf02861275ec8a",
+      "sha256": "a3f4806a904f02b27f7b7183b95cfce145c8ef417bbf6153e716316f10d54882",
+      "revision": "R05",
+      "blender": "5.2.2 LTS",
+      "hidden_sections": [
+        "P0",
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "exposure": -0.4099999964237213,
+      "preview_std_rgb": 25.12,
+      "reuse_after_R05": false
+    }
+  ],
+  "full_render_elapsed_presented_s": 634.68,
+  "full_elapsed_R05_new_s": 344.076,
+  "filesize_bytes": 143158796,
+  "checks": "24 PNG逐解码、不降分辨率与取样。11张有影响机位重新在同一RTX3060 OptiX重渲。13张无影响机位主动排除可选上方旧字，R04/R05成对校样最大通道差仅1/255，原高清、相同材质/构图/灯光均复用，不用低清替代。原始场景 SHA 分别列明。"
+}

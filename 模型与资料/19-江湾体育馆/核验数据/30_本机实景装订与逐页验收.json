@@ -1,0 +1,613 @@
+{
+ "title": "江湾体育馆_实景对位与单栋验收.pdf",
+ "document_sha": "9d461233cf6a3d0fb480f4f99c24bf7748473580b64078786d05ff2ca9f76952",
+ "template_sha": "8e90be5183238f0b51ac6188c618a1fdf5c95035753af3b8f9971dfbe63ac259",
+ "page_count": 34,
+ "photos_checked": [
+  {
+   "key": "I251",
+   "page": 4,
+   "name": "I251.jpg",
+   "ref_file_sha": "88935f1d25d92af8de52d3503f49f3924cc4c2a58aa90fab085fdec21b5e2745",
+   "original_wh": [
+    2048,
+    1383
+   ],
+   "embedded_wh": [
+    2048,
+    1383
+   ],
+   "jpeg_sha": "c74ae60ddb075aab1f12036b2bd1f09804bbf9eff7a253f7cbe95ade138f7ee6",
+   "frame": [
+    56.0,
+    184.016845703125,
+    709.0,
+    624.983154296875
+   ],
+   "visible": [
+    56.0,
+    184.01358032226562,
+    709.0048217773438,
+    624.983154296875
+   ]
+  },
+  {
+   "key": "I253",
+   "page": 5,
+   "name": "I253.jpg",
+   "ref_file_sha": "68796404720c6b1fa83a8b445213c76545582e8909186c3e9a663ec16cd1e66d",
+   "original_wh": [
+    2048,
+    1365
+   ],
+   "embedded_wh": [
+    2048,
+    1365
+   ],
+   "jpeg_sha": "032fd57f7580858e0d1a7fe1e638185815b53d2d2688d4117bc2557191140922",
+   "frame": [
+    56.0,
+    186.886474609375,
+    709.0,
+    622.113525390625
+   ],
+   "visible": [
+    56.0,
+    186.88327026367188,
+    709.0048217773438,
+    622.113525390625
+   ]
+  },
+  {
+   "key": "I255",
+   "page": 6,
+   "name": "I255.jpg",
+   "ref_file_sha": "24fca8a80559ccaf0db32e627745544a286e9d05a24a360021889493f34de529",
+   "original_wh": [
+    2048,
+    1365
+   ],
+   "embedded_wh": [
+    2048,
+    1365
+   ],
+   "jpeg_sha": "ba215dc6db7fdbea047484ae0e61ccf5ca27c3ce0bfb68441764417ab9cd667a",
+   "frame": [
+    56.0,
+    186.886474609375,
+    709.0,
+    622.113525390625
+   ],
+   "visible": [
+    56.0,
+    186.88327026367188,
+    709.0048217773438,
+    622.113525390625
+   ]
+  },
+  {
+   "key": "N",
+   "page": 7,
+   "name": "01_华声在线_20240522发布_西北斜航原图.jpg",
+   "ref_file_sha": "24434301e76d5c86cabac0db7518799e68e1513a08c8d0060c2e5186ca235e4f",
+   "original_wh": [
+    1000,
+    666
+   ],
+   "embedded_wh": [
+    1000,
+    666
+   ],
+   "jpeg_sha": "544c44fabde8d2702df05a74a0be2c91943d6ea2d06fe134529c4f570742b086",
+   "frame": [
+    56.0,
+    187.051,
+    709.0,
+    621.9490000000001
+   ],
+   "visible": [
+    56.000030517578125,
+    187.05096435546875,
+    709.0,
+    621.948974609375
+   ]
+  },
+  {
+   "key": "I250",
+   "page": 9,
+   "name": "I250.jpg",
+   "ref_file_sha": "642434fda34657fb1795263dd278e92a8222d3f04ed07e345bd38dc0fe46d994",
+   "original_wh": [
+    2048,
+    3131
+   ],
+   "embedded_wh": [
+    1024,
+    1566
+   ],
+   "jpeg_sha": "da7eba1f1dba51d2659b11527e05c8c898a29c7aac364a7712fc690a938adf8e",
+   "frame": [
+    1067.0,
+    180.0,
+    1384.0,
+    578.0
+   ],
+   "visible": [
+    1095.3748779296875,
+    180.0010986328125,
+    1355.62451171875,
+    578.0
+   ]
+  },
+  {
+   "key": "F47",
+   "page": 15,
+   "name": "F00047.jpg",
+   "ref_file_sha": "8771c51006ea23bc70c80aaec302e4e9c872cead52c49047bfb54637b7eadeaa",
+   "original_wh": [
+    342,
+    192
+   ],
+   "embedded_wh": [
+    342,
+    192
+   ],
+   "jpeg_sha": "6f0ec11021612ad4b9867cfb3529bd148b66fac1e2e21ca92989e3b3aedc4cbd",
+   "frame": [
+    56.0,
+    686.0,
+    354.0,
+    839.0
+   ],
+   "visible": [
+    68.73438262939453,
+    685.9990234375,
+    341.267333984375,
+    839.0
+   ]
+  },
+  {
+   "key": "F58",
+   "page": 18,
+   "name": "F00058.jpg",
+   "ref_file_sha": "d441f59eef5394b309c2cd174bae8a75d1d4957003d8697bb55572dd8e31c40b",
+   "original_wh": [
+    342,
+    192
+   ],
+   "embedded_wh": [
+    342,
+    192
+   ],
+   "jpeg_sha": "79eb533b3a8d74353504febd5d195fcf99592a23cf22a9558d32f6f73d08ba1e",
+   "frame": [
+    56.0,
+    679.0,
+    342.0,
+    812.0
+   ],
+   "visible": [
+    80.54688262939453,
+    678.9996948242188,
+    317.4537048339844,
+    812.0
+   ]
+  },
+  {
+   "key": "F59",
+   "page": 18,
+   "name": "F00059.jpg",
+   "ref_file_sha": "3d1fdce5b3af20d915cc6c011ffc5d3acf45a28e9912ed402438656bd58c3c7f",
+   "original_wh": [
+    342,
+    192
+   ],
+   "embedded_wh": [
+    342,
+    192
+   ],
+   "jpeg_sha": "9d26cef53f5e57f408784906d40a87dd9cfecaab2e8fe302c4aa9aa0e2a50f94",
+   "frame": [
+    359.0,
+    679.0,
+    645.0,
+    812.0
+   ],
+   "visible": [
+    383.546875,
+    678.9996948242188,
+    620.4536743164062,
+    812.0
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "page": 1,
+   "links": 1,
+   "images": 1,
+   "photos": 0,
+   "characters": 214,
+   "rendered_wh": [
+    526,
+    340
+   ]
+  },
+  {
+   "page": 2,
+   "links": 12,
+   "images": 1,
+   "photos": 0,
+   "characters": 293,
+   "rendered_wh": [
+    526,
+    340
+   ]
+  },
+  {
+   "page": 3,
+   "links": 5,
+   "images": 1,
+   "photos": 0,
+   "characters": 416,
+   "rendered_wh": [
+    526,
+    340
+   ]
+  },
+  {
+   "page": 4,
+   "links": 1,
+   "images": 2,
+   "photos": 1,
+   "characters": 297,
+   "rendered_wh": [
+    526,
+    340
+   ]
+  },
+  {
+   "page": 5,
+   "links": 1,
+   "images": 2,
+   "photos": 1,
+   "characters": 297,
+   "rendered_wh": [
+    526,
+    340
+   ]
+  },
+  {
+   "page": 6,
+   "links": 1,
+   "images": 2,
+   "photos": 1,
+   "characters": 294,
+   "rendered_wh": [
+    526,
+    340
+   ]
+  },
+  {
+   "page": 7,
+   "links": 1,
+   "images": 2,
+   "photos": 1,
+   "characters": 302,
+   "rendered_wh": [
+    526,
+    340
+   ]
+  },
+  {
+   "page": 8,
+   "links": 1,
+   "images": 1,
+   "photos": 0,
+   "characters": 422,
+   "rendered_wh": [
+    526,
+    340
+   ]
+  },
+  {
+   "page": 9,
+   "links": 2,
+   "images": 3,
+   "photos": 1,
+   "characters": 245,
+   "rendered_wh": [
+    526,
+    340
+   ]
+  },
+  {
+   "page": 10,
+   "links": 1,
+   "images": 2,
+   "photos": 0,
+   "characters": 244,
+   "rendered_wh": [
+    526,
+    340
+   ]
+  },
+  {
+   "page": 11,
+   "links": 1,
+   "images": 2,
+   "photos": 0,
+   "characters": 249,
+   "rendered_wh": [
+    526,
+    340
+   ]
+  },
+  {
+   "page": 12,
+   "links": 1,
+   "images": 3,
+   "photos": 0,
+   "characters": 226,
+   "rendered_wh": [
+    526,
+    340
+   ]
+  },
+  {
+   "page": 13,
+   "links": 2,
+   "images": 1,
+   "photos": 0,
+   "characters": 272,
+   "rendered_wh": [
+    526,
+    340
+   ]
+  },
+  {
+   "page": 14,
+   "links": 1,
+   "images": 2,
+   "photos": 0,
+   "characters": 280,
+   "rendered_wh": [
+    526,
+    340
+   ]
+  },
+  {
+   "page": 15,
+   "links": 1,
+   "images": 3,
+   "photos": 1,
+   "characters": 217,
+   "rendered_wh": [
+    526,
+    340
+   ]
+  },
+  {
+   "page": 16,
+   "links": 1,
+   "images": 2,
+   "photos": 0,
+   "characters": 246,
+   "rendered_wh": [
+    526,
+    340
+   ]
+  },
+  {
+   "page": 17,
+   "links": 1,
+   "images": 2,
+   "photos": 0,
+   "characters": 282,
+   "rendered_wh": [
+    526,
+    340
+   ]
+  },
+  {
+   "page": 18,
+   "links": 1,
+   "images": 4,
+   "photos": 2,
+   "characters": 259,
+   "rendered_wh": [
+    526,
+    340
+   ]
+  },
+  {
+   "page": 19,
+   "links": 1,
+   "images": 4,
+   "photos": 0,
+   "characters": 283,
+   "rendered_wh": [
+    526,
+    340
+   ]
+  },
+  {
+   "page": 20,
+   "links": 1,
+   "images": 1,
+   "photos": 0,
+   "characters": 304,
+   "rendered_wh": [
+    526,
+    340
+   ]
+  },
+  {
+   "page": 21,
+   "links": 1,
+   "images": 2,
+   "photos": 0,
+   "characters": 298,
+   "rendered_wh": [
+    526,
+    340
+   ]
+  },
+  {
+   "page": 22,
+   "links": 1,
+   "images": 2,
+   "photos": 0,
+   "characters": 297,
+   "rendered_wh": [
+    526,
+    340
+   ]
+  },
+  {
+   "page": 23,
+   "links": 1,
+   "images": 4,
+   "photos": 0,
+   "characters": 298,
+   "rendered_wh": [
+    526,
+    340
+   ]
+  },
+  {
+   "page": 24,
+   "links": 1,
+   "images": 1,
+   "photos": 0,
+   "characters": 297,
+   "rendered_wh": [
+    526,
+    340
+   ]
+  },
+  {
+   "page": 25,
+   "links": 1,
+   "images": 2,
+   "photos": 0,
+   "characters": 285,
+   "rendered_wh": [
+    526,
+    340
+   ]
+  },
+  {
+   "page": 26,
+   "links": 1,
+   "images": 2,
+   "photos": 0,
+   "characters": 282,
+   "rendered_wh": [
+    526,
+    340
+   ]
+  },
+  {
+   "page": 27,
+   "links": 1,
+   "images": 2,
+   "photos": 0,
+   "characters": 284,
+   "rendered_wh": [
+    526,
+    340
+   ]
+  },
+  {
+   "page": 28,
+   "links": 1,
+   "images": 0,
+   "photos": 0,
+   "characters": 463,
+   "rendered_wh": [
+    526,
+    340
+   ]
+  },
+  {
+   "page": 29,
+   "links": 1,
+   "images": 0,
+   "photos": 0,
+   "characters": 569,
+   "rendered_wh": [
+    526,
+    340
+   ]
+  },
+  {
+   "page": 30,
+   "links": 13,
+   "images": 12,
+   "photos": 0,
+   "characters": 306,
+   "rendered_wh": [
+    526,
+    340
+   ]
+  },
+  {
+   "page": 31,
+   "links": 13,
+   "images": 12,
+   "photos": 0,
+   "characters": 300,
+   "rendered_wh": [
+    526,
+    340
+   ]
+  },
+  {
+   "page": 32,
+   "links": 13,
+   "images": 12,
+   "photos": 0,
+   "characters": 298,
+   "rendered_wh": [
+    526,
+    340
+   ]
+  },
+  {
+   "page": 33,
+   "links": 13,
+   "images": 12,
+   "photos": 0,
+   "characters": 304,
+   "rendered_wh": [
+    526,
+    340
+   ]
+  },
+  {
+   "page": 34,
+   "links": 11,
+   "images": 0,
+   "photos": 0,
+   "characters": 799,
+   "rendered_wh": [
+    526,
+    340
+   ]
+  }
+ ],
+ "sources": [
+  "https://hunan.voc.com.cn/news/202405/22231272.html",
+  "https://livingatlas.arcgis.com/wayback/",
+  "https://news.hunnu.edu.cn/info/1009/66381.htm",
+  "https://news.hunnu.edu.cn/info/1009/66488.htm",
+  "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky",
+  "https://tyxy.hunnu.edu.cn/cgjs/cgjs.htm",
+  "https://tyxy.hunnu.edu.cn/info/1480/8820.htm",
+  "https://www.enjoylink.com.cn/en/h-nd-429.html",
+  "https://www.openstreetmap.org/way/271100300",
+  "https://www.vjshi.com/watch/36686752.html"
+ ],
+ "note": "此册仅供本人本机实景核对，不建议外发。图像以内嵌预览等比例列示且不带 EXIF，原件未更改。控制点误差以原照片像素为准。"
+}

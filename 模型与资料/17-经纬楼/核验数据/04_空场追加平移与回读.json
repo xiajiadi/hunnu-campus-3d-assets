@@ -1,0 +1,213 @@
+{
+  "source": "17_湖南师范大学_经纬楼.blend",
+  "input_sha256": "f414d626ddb22a84140ca47ea7a7410f0fc87fc8465288a1cf8197c1123d89c2",
+  "still_same": true,
+  "scene_count": 1,
+  "file_deps": {
+    "libraries": [],
+    "external_images": [],
+    "missing_images": [],
+    "linked": [],
+    "scripts": [],
+    "fonts": []
+  },
+  "before": {
+    "fingerprint": "5a7debaeafe40c1f4ea3085d85378b810035f999b9bbbd0ff24f7cf801906075",
+    "objects": 410,
+    "unique_meshes": 387,
+    "materials": 121,
+    "geometry": "aceb5adf854167c250220ea34084a29147f717e65fe5be27c2fa7427ab1a1fde",
+    "material_hash": "6d5915b656194169b90c7dfb9632bf93d4a81786e5ac637bf0294c53afab0d5d",
+    "placement": "1ad9986393a21cebff7615c2b3652355196c4be657f25e443d913482bf5d6ab5"
+  },
+  "after": {
+    "fingerprint": "5a7debaeafe40c1f4ea3085d85378b810035f999b9bbbd0ff24f7cf801906075",
+    "objects": 410,
+    "unique_meshes": 387,
+    "materials": 121,
+    "geometry": "aceb5adf854167c250220ea34084a29147f717e65fe5be27c2fa7427ab1a1fde",
+    "material_hash": "6d5915b656194169b90c7dfb9632bf93d4a81786e5ac637bf0294c53afab0d5d",
+    "placement": "1ad9986393a21cebff7615c2b3652355196c4be657f25e443d913482bf5d6ab5"
+  },
+  "same": true,
+  "root_location": [
+    -183.72119140625,
+    260.2737121582031,
+    0.0
+  ],
+  "mapping_control_points": [
+    [
+      -209.39151000976562,
+      288.1958923339844
+    ],
+    [
+      -208.44918823242188,
+      272.9245300292969
+    ],
+    [
+      -178.08999633789062,
+      274.7747802734375
+    ],
+    [
+      -176.70591735839844,
+      252.34425354003906
+    ],
+    [
+      -224.35577392578125,
+      249.430419921875
+    ],
+    [
+      -223.13864135742188,
+      229.64857482910156
+    ],
+    [
+      -143.08712768554688,
+      234.52352905273438
+    ],
+    [
+      -144.04916381835938,
+      250.08303833007812
+    ],
+    [
+      -168.93942260742188,
+      248.56509399414062
+    ],
+    [
+      -170.64747619628906,
+      276.3150939941406
+    ],
+    [
+      -164.2457275390625,
+      276.702880859375
+    ],
+    [
+      -165.119384765625,
+      290.8992614746094
+    ]
+  ],
+  "maximum_horizontal_error_m": 2.1625176680603457e-05,
+  "objects_total": 410,
+  "types": {
+    "EMPTY": 7,
+    "MESH": 403
+  },
+  "lighting": 0,
+  "camera_count": 0,
+  "sockets": {
+    "1": {
+      "title": "01 · 南侧短接凹位",
+      "location": [
+        -164.5955810546875,
+        234.75155639648438,
+        0.22427715361118317
+      ],
+      "ray_n": 401,
+      "failures": 0,
+      "types": {
+        "lamp": 1,
+        "fanlight": 1,
+        "closed": 1,
+        "step": 4,
+        "window": 261,
+        "slot": 24,
+        "slotpanel": 11,
+        "aux": 1,
+        "column": 45,
+        "innerdoor": 16,
+        "rail": 36
+      }
+    },
+    "2": {
+      "title": "02 · 西山墙临路",
+      "location": [
+        -223.57191467285156,
+        238.40843200683594,
+        0.22427715361118317
+      ],
+      "ray_n": 22,
+      "failures": 0,
+      "types": {
+        "lamp": 1,
+        "fanlight": 1,
+        "closed": 1,
+        "step": 4,
+        "window": 6,
+        "slot": 6,
+        "slotpanel": 3
+      }
+    },
+    "3": {
+      "title": "03 · 东山墙近路",
+      "location": [
+        -143.71075439453125,
+        242.7929229736328,
+        0.22427715361118317
+      ],
+      "ray_n": 22,
+      "failures": 0,
+      "types": {
+        "lamp": 1,
+        "fanlight": 1,
+        "closed": 1,
+        "step": 4,
+        "window": 6,
+        "slot": 6,
+        "slotpanel": 3
+      }
+    },
+    "4": {
+      "title": "04 · 南面西端",
+      "location": [
+        -217.2013397216797,
+        231.68324279785156,
+        0.22427715361118317
+      ],
+      "ray_n": 22,
+      "failures": 0,
+      "types": {
+        "lamp": 1,
+        "fanlight": 1,
+        "closed": 1,
+        "step": 4,
+        "window": 6,
+        "slot": 6,
+        "slotpanel": 3
+      }
+    },
+    "5": {
+      "title": "05 · 东段南面",
+      "location": [
+        -151.51797485351562,
+        234.6953887939453,
+        0.22427715361118317
+      ],
+      "ray_n": 21,
+      "failures": 0,
+      "types": {
+        "lamp": 1,
+        "fanlight": 1,
+        "closed": 1,
+        "step": 4,
+        "window": 6,
+        "slot": 6,
+        "slotpanel": 2
+      }
+    }
+  },
+  "rays": 488,
+  "ray_errors": 0,
+  "roof_probes": 19093,
+  "roof_errors": 0,
+  "roof_first": {
+    "坡上瓦及收边": 19077,
+    "山花上短脊": 16
+  },
+  "roof_independent_deck_max_abserr_m": 6.4e-06,
+  "roof_deck_misses": 0,
+  "roof_spacing_nominal_m": 0.321,
+  "corridor_probes": 59,
+  "corridor_errors": 0,
+  "reopen_probes": 401,
+  "reopen_errors": 0,
+  "elapsed_s": 6.621
+}

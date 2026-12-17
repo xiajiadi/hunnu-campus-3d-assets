@@ -1,0 +1,134 @@
+{
+ "id": 1,
+ "name": "01  西北转角 · I251",
+ "active_devices": [
+  [
+   "Cycles CPU 8 threads",
+   "CPU"
+  ]
+ ],
+ "source": "19_湖南师范大学_江湾体育馆.blend",
+ "source_sha": "33e337cc4a85ca86c029b2a23889c7a265f230b8ff2b2adf2aac0cb71c08c940",
+ "device": "CPU",
+ "blender": "5.2.2 LTS",
+ "preset": "site",
+ "wh": [
+  2048,
+  1383
+ ],
+ "nominal": [
+  2048,
+  1383
+ ],
+ "percent": 100,
+ "adaptive": true,
+ "threshold": 0.013000000268220901,
+ "samples": 22,
+ "min_samples": 7,
+ "seconds": 80.45,
+ "peak_MiB": -1,
+ "peak_pct": -1,
+ "peak_C": -1,
+ "png": "01  西北转角 · I251.png",
+ "sha": "4bbc0745843b0b18df0bd063f7d775b08218b3829400ab69f3cf1fc06ca8ce60",
+ "direct_sha": "a54eccc586e124d9bd27b1ae71f55b0926cd1adf842a3bf5af11867c6d32f009",
+ "removed_text_keys": [
+  "File"
+ ],
+ "crc_original_verified": true,
+ "original_idat_preserved": true,
+ "original_idat_sha": "188a4b245ba345a1d0e867e8ac397d6b8e4b4327ad008e2bee6f30a1f7ca5b8b",
+ "rgb_sha": "1fa58c936adae1f36a4423cd4352030f52d999a8eb04b405f43f9597489454fe",
+ "small_wh": [
+  1600,
+  1080
+ ],
+ "small_sha": "550a23931c2817e2defd1a382eb62649f922484754ae896728956cc16c82d3d3",
+ "sample_rgb_std": 51.729,
+ "near_black_max2_px": 568,
+ "near_white_min253_px": 0,
+ "near_black_max3_big_regions": [
+  {
+   "pixels": 48,
+   "xyxy": [
+    1978,
+    689,
+    1994,
+    700
+   ]
+  },
+  {
+   "pixels": 521,
+   "xyxy": [
+    1376,
+    948,
+    1418,
+    972
+   ]
+  },
+  {
+   "pixels": 10,
+   "xyxy": [
+    1171,
+    955,
+    1178,
+    958
+   ]
+  },
+  {
+   "pixels": 10,
+   "xyxy": [
+    1163,
+    957,
+    1170,
+    959
+   ]
+  },
+  {
+   "pixels": 92,
+   "xyxy": [
+    1449,
+    979,
+    1469,
+    991
+   ]
+  },
+  {
+   "pixels": 78,
+   "xyxy": [
+    1474,
+    992,
+    1493,
+    1001
+   ]
+  },
+  {
+   "pixels": 14,
+   "xyxy": [
+    1468,
+    994,
+    1473,
+    998
+   ]
+  },
+  {
+   "pixels": 15,
+   "xyxy": [
+    1184,
+    1007,
+    1190,
+    1011
+   ]
+  },
+  {
+   "pixels": 30,
+   "xyxy": [
+    1163,
+    1011,
+    1179,
+    1017
+   ]
+  }
+ ],
+ "elbow_test": []
+}

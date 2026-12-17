@@ -1,0 +1,390 @@
+{
+  "对象": "二里半校区 17 经纬楼 / 候选 15",
+  "工程": "17_湖南师范大学_经纬楼.blend",
+  "sha256": "f414d626ddb22a84140ca47ea7a7410f0fc87fc8465288a1cf8197c1123d89c2",
+  "源包": "源程序_可复建.zip",
+  "source_sha256": "8922a5482aeb79928b69a37a9fe89adbd5b972b0155a57dbf991c1f1874a254b",
+  "判断": "通过独立外壳单栋阶段的工程自检，不等于实地测绘、整校总装或公开发布验收；没有锁定 I321 门位、绝对标高、总层数或北面开窗。",
+  "自检范围": "检查附件逐项列出的网格、射线、投影和邻接关系，不断言全局无自交、全场无穿插、真实结构性能或漫游碰撞已经就绪。原片手工标点，留出点仍来自同一批影像。",
+  "证据等级": "A 可辨主体特征；B 部分可辨并作延伸；C 视图补全、占位或推定。均不是实测精度。计数为模型对象数，不是实际构件盘点。",
+  "工程计数": {
+    "外窗洞（模型）": 87,
+    "室外机（模型）": 17,
+    "候选窗片（可隐藏）": 206,
+    "外廊方柱段": 45,
+    "廊内小门（模型）": 16,
+    "栏杆跨（模型）": 36,
+    "斜切收边瓦": 1671,
+    "逐片叠瓦总数": 41846,
+    "坡面数量": 18,
+    "压脊节数": 298,
+    "立管段（含局部候选）": 32
+  },
+  "分级对象": {
+    "A": 101,
+    "B": 117,
+    "C": 185
+  },
+  "独立集合": {
+    "fingerprint": "5a7debaeafe40c1f4ea3085d85378b810035f999b9bbbd0ff24f7cf801906075",
+    "objects": 410,
+    "unique_meshes": 387,
+    "materials": 121,
+    "geometry": "aceb5adf854167c250220ea34084a29147f717e65fe5be27c2fa7427ab1a1fde",
+    "material_hash": "6d5915b656194169b90c7dfb9632bf93d4a81786e5ac637bf0294c53afab0d5d",
+    "placement": "1ad9986393a21cebff7615c2b3652355196c4be657f25e443d913482bf5d6ab5"
+  },
+  "独立求值网格": {
+    "vertices": 1358372,
+    "edges": 2111820,
+    "faces": 901824,
+    "triangles": 2348568,
+    "nan": 0,
+    "tinyfaces": 0,
+    "tinytri": 0,
+    "zero_faces": 0,
+    "zero_tri": 0,
+    "bad_material": 0,
+    "loose_edges": 0,
+    "bad_junction": 0,
+    "winding": 0,
+    "open_edge": 0,
+    "leaf_edge": 71424,
+    "isolated": 0,
+    "collapsed_edges": 0
+  },
+  "地理接缝": {
+    "IoU_shell_vs_prior": 0.8179993920441667,
+    "IoU_eaves_vs_prior": 0.8705571688035296,
+    "neighbors_examined": 28,
+    "nearest_m": 7.03942,
+    "gate_still_trial": true,
+    "altitude": null,
+    "orientation_already_included": true
+  },
+  "近景抽检": {
+    "deck_corners": 82,
+    "deck_max_numeric_m": 2.132480599880018e-06,
+    "column_cuts": 24,
+    "column_max_numeric_m": 3.1266206477198466e-06,
+    "lamp_xy_numeric_m": 9.310543150790517e-07,
+    "gate_features": 23,
+    "max_proxy_to_raw_surface_m": 0.010999441146850586,
+    "note": "几何参数在原网格内的数值还原；代理控制点可以在构件内部，灯具等只比平面中心。均与实地尺寸误差无关。",
+    "复建比对": "复建后重新剖切，除工程哈希以外所有字段相同。",
+    "独立脚本": "22_剖切与顶点抽核源码.py.txt",
+    "检查脚本SHA256": "20759c266ce3bc51c3788c00104706da5d9ca07c335b093a9de14e8b53482061"
+  },
+  "空场追加": {
+    "rays": 488,
+    "ray_errors": 0,
+    "roof_probes": 19093,
+    "roof_errors": 0,
+    "roof_first": {
+      "坡上瓦及收边": 19077,
+      "山花上短脊": 16
+    },
+    "roof_deck_misses": 0,
+    "corridor_probes": 59,
+    "corridor_errors": 0,
+    "reopen_probes": 401,
+    "reopen_errors": 0,
+    "same": true,
+    "still_same": true,
+    "maximum_horizontal_error_m": 2.1625176680603457e-05
+  },
+  "图像核对": {
+    "fit_px": {
+      "n": 99,
+      "median": 0.853622416439828,
+      "mean": 1.5361768877271273,
+      "rms": 2.8007707903510997,
+      "p95": 4.6813491725074226,
+      "maximum": 20.626814354135753
+    },
+    "heldout_px": {
+      "n": 34,
+      "median": 2.1974157851591745,
+      "mean": 7.386426089017692,
+      "rms": 15.018385905704019,
+      "p95": 27.509467740807146,
+      "maximum": 65.7493827296784
+    },
+    "width_px": 800,
+    "mark_count": 133,
+    "input_frames": 8,
+    "marked_frames": 5,
+    "full_asset_frames": 15,
+    "full_asset_min_gap_fraction": 0.02686336636543274
+  },
+  "复建": {
+    "source_files": 44,
+    "canonical_geometry": "514220f246136af3d4ee4a3f800d10977b68c64701b84e3b1e5f1b6e75d92023",
+    "mesh_count": 814,
+    "raw_equal": true,
+    "separate_trial_edge_order_only": 208,
+    "json_pairs_compared": 9,
+    "exports_verified": 2
+  },
+  "渲染": {
+    "device": "RTX 3060 / OptiX / Cycles",
+    "png": 42,
+    "jpg": 42,
+    "sum_individual_render_seconds": 1146.061,
+    "peak_polled_device_util_percent": 100,
+    "peak_polled_card_memory_MiB": 1331,
+    "peak_polled_temperature_C": 50,
+    "note": "渲染时轮询整张显卡的读数，不是独占、不是精确瞬时峰值。采样为自适应上限。"
+  },
+  "本地图册": {
+    "file": "经纬楼_外观与影像校核.pdf",
+    "sha256": "e539d2afa06e0fa50c15fe7b2969e2800e529b59138b69073ce28e6767a8daa1",
+    "size": 33907830,
+    "render_sources": {
+      "1": "01  经纬楼 · 双翼与西院口.png",
+      "3": "03  I303 秋日 · 西南斜俯.png",
+      "37": "37  I303 素底 · 去树看屋脊.png",
+      "4": "04  I314 反向俯视 · 原框幅.png",
+      "26": "26  正投影 · 楼轴为向上基准.png",
+      "5": "05  I321 影像对位 · 具名入口.png",
+      "6": "06  经纬楼 · 侧看金属题字.png",
+      "7": "07  挑檐 · 灯与双肋.png",
+      "8": "08  门框 · 立面核对.png",
+      "9": "09  I339 向东看 · 庭院柱序.png",
+      "39": "39  I339 素底 · 东望.png",
+      "10": "10  I326 向西看 · 内院反打.png",
+      "40": "40  I326 素底 · 西望.png",
+      "11": "11  北翼 · 三带外廊.png",
+      "16": "16  折廊 · 东转角.png",
+      "12": "12  廊上 · 折角向西.png",
+      "13": "13  托肋 · 白柱与红色栏脚.png",
+      "17": "17  夏院 · 石桌与长椅.png",
+      "14": "14  南翼 · 小挑篷与院窗.png",
+      "15": "15  台阶 · 护窗与排水.png",
+      "27": "27  南翼 · 两条斜脊咬接西坡.png",
+      "28": "28  东段 · 压高脊与短坡.png",
+      "29": "29  檐角 · 收瓦与压边.png",
+      "30": "30  屋脊 · 纵廊接入两翼.png",
+      "21": "21  东北 · 北外面候选补窗.png",
+      "22": "22  东北 · 隐去未证窗片.png",
+      "31": "31  白模 · 双翼.png",
+      "32": "32  白模 · 具名入口.png",
+      "35": "35  去除覆瓦 · 屋面骨架.png",
+      "19": "19  西口 · 两翼高低与朝向.png",
+      "41": "41  全景 · 西院口与双翼.png",
+      "2": "02  内庭 · 露廊与红墙.png"
+    },
+    "pages": [
+      {
+        "p": 1,
+        "characters": 61,
+        "second_extractor": 48,
+        "images": 1,
+        "links": 0,
+        "sd_luma": 41.382,
+        "out_of_page": []
+      },
+      {
+        "p": 2,
+        "characters": 437,
+        "second_extractor": 416,
+        "images": 0,
+        "links": 0,
+        "sd_luma": 44.605,
+        "out_of_page": []
+      },
+      {
+        "p": 3,
+        "characters": 337,
+        "second_extractor": 316,
+        "images": 2,
+        "links": 0,
+        "sd_luma": 77.646,
+        "out_of_page": []
+      },
+      {
+        "p": 4,
+        "characters": 306,
+        "second_extractor": 285,
+        "images": 2,
+        "links": 0,
+        "sd_luma": 71.787,
+        "out_of_page": []
+      },
+      {
+        "p": 5,
+        "characters": 305,
+        "second_extractor": 284,
+        "images": 3,
+        "links": 0,
+        "sd_luma": 72.734,
+        "out_of_page": []
+      },
+      {
+        "p": 6,
+        "characters": 402,
+        "second_extractor": 368,
+        "images": 1,
+        "links": 0,
+        "sd_luma": 60.416,
+        "out_of_page": []
+      },
+      {
+        "p": 7,
+        "characters": 313,
+        "second_extractor": 292,
+        "images": 2,
+        "links": 0,
+        "sd_luma": 84.773,
+        "out_of_page": []
+      },
+      {
+        "p": 8,
+        "characters": 351,
+        "second_extractor": 330,
+        "images": 2,
+        "links": 0,
+        "sd_luma": 77.682,
+        "out_of_page": []
+      },
+      {
+        "p": 9,
+        "characters": 225,
+        "second_extractor": 204,
+        "images": 4,
+        "links": 0,
+        "sd_luma": 58.316,
+        "out_of_page": []
+      },
+      {
+        "p": 10,
+        "characters": 241,
+        "second_extractor": 220,
+        "images": 3,
+        "links": 0,
+        "sd_luma": 81.087,
+        "out_of_page": []
+      },
+      {
+        "p": 11,
+        "characters": 239,
+        "second_extractor": 218,
+        "images": 4,
+        "links": 0,
+        "sd_luma": 62.824,
+        "out_of_page": []
+      },
+      {
+        "p": 12,
+        "characters": 318,
+        "second_extractor": 297,
+        "images": 2,
+        "links": 0,
+        "sd_luma": 50.248,
+        "out_of_page": []
+      },
+      {
+        "p": 13,
+        "characters": 245,
+        "second_extractor": 224,
+        "images": 3,
+        "links": 0,
+        "sd_luma": 51.808,
+        "out_of_page": []
+      },
+      {
+        "p": 14,
+        "characters": 517,
+        "second_extractor": 496,
+        "images": 0,
+        "links": 0,
+        "sd_luma": 32.5,
+        "out_of_page": []
+      },
+      {
+        "p": 15,
+        "characters": 585,
+        "second_extractor": 564,
+        "images": 0,
+        "links": 0,
+        "sd_luma": 43.885,
+        "out_of_page": []
+      },
+      {
+        "p": 16,
+        "characters": 432,
+        "second_extractor": 411,
+        "images": 1,
+        "links": 0,
+        "sd_luma": 44.197,
+        "out_of_page": []
+      },
+      {
+        "p": 17,
+        "characters": 460,
+        "second_extractor": 439,
+        "images": 1,
+        "links": 6,
+        "sd_luma": 57.133,
+        "out_of_page": []
+      },
+      {
+        "p": 18,
+        "characters": 507,
+        "second_extractor": 486,
+        "images": 1,
+        "links": 0,
+        "sd_luma": 66.806,
+        "out_of_page": []
+      }
+    ],
+    "links": [
+      "https://dlkx.hunnu.edu.cn/info/1022/5857.htm",
+      "https://dlkx.hunnu.edu.cn/info/1054/2870.htm",
+      "https://xyh.hunnu.edu.cn/images/2019-80-35.pdf#page=87",
+      "https://dlkx.hunnu.edu.cn/info/1021/5492.htm",
+      "https://zhsy.hunnu.edu.cn/info/1012/2682.htm",
+      "https://www.openstreetmap.org/way/390178350"
+    ],
+    "fonts": [
+      "AAAAAA+Consolas",
+      "AAAAAA+Consolas-Bold",
+      "AAAAAA+Georgia-Bold",
+      "AAAAAA+MicrosoftYaHei-0",
+      "AAAAAA+MicrosoftYaHei-Bold-0",
+      "AAAAAB+MicrosoftYaHei-0",
+      "AAAAAB+MicrosoftYaHei-Bold-0",
+      "AAAAAC+MicrosoftYaHei-0",
+      "Helvetica"
+    ],
+    "metadata": {
+      "title": "经纬楼｜外观与影像校核",
+      "author": "二里半 · 数字校园",
+      "subject": "湖南师范大学二里半校区，单体 17、候选 15。外观试装，非实测。"
+    },
+    "bookmarks": 18
+  },
+  "本地比照页": {
+    "browser": "158.0.8127.108",
+    "tested_on_delivery": true,
+    "frames_read_from_original_folder": 8,
+    "renders_confirmed": 42,
+    "points_I303": 44,
+    "screen_widths": [
+      1440,
+      390,
+      1280
+    ],
+    "keyboard": true,
+    "offline": true,
+    "events": [
+      "原片、模型、对比、箭头微调",
+      "误差标记、局部放大",
+      "素底/样景（4 对）",
+      "参考图限制、画廊分类、模态大图、前后翻页和关闭"
+    ],
+    "page_errors": [],
+    "nonlocal_requests": [],
+    "sha256": "59ab02ba953606eb2960b0b1463eea492de7a147b5ca97ce2bf605c51cd7be9c"
+  }
+}

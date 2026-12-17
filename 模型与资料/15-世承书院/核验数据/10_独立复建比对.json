@@ -1,0 +1,122 @@
+{
+ "source_files": 52,
+ "source_hashes_ok": true,
+ "original_blend_sha256": "296aa7e9d012e3ce4a3f5967640c6d841093ea70aeeef0041cbb3b9662d23775",
+ "test_blend_sha256": "0afc18b84a6b080da6332ed7c5254dbf280e98dcce8ce3bd06f8b3faadde0c13",
+ "metric_match": {
+  "version": true,
+  "geom_signature": true,
+  "material_signature": true,
+  "mesh_objects": true,
+  "total_objects": true,
+  "raw_faces": true,
+  "evaluated_faces": true,
+  "summary": true,
+  "raw_vertices": true,
+  "evaluated_vertices": true,
+  "unique_meshes": true,
+  "unique_materials": true,
+  "grades": true,
+  "scenes": true,
+  "mesh_errors": true,
+  "probes": true,
+  "gate_tests": true,
+  "missing_paths": true,
+  "external_library_count": true,
+  "fonts": true,
+  "images": true
+ },
+ "same_binary": false,
+ "append_check": {
+  "objects": 243,
+  "mesh_objects": 240,
+  "portal_meshes": 21,
+  "collections": 27,
+  "materials": 113,
+  "lights": 0,
+  "cameras": 0,
+  "external_link_ids": 0,
+  "append_records": 0,
+  "weak_ids": 301,
+  "weak_append_paths": 301,
+  "unexpected_paths": 0
+ },
+ "lens_check": {
+  "door_fit": {
+   "n": 35,
+   "median": 1.1291121963415713,
+   "q90": 4.185959138176648,
+   "max": 15.416759576044612
+  },
+  "door_check": {
+   "n": 31,
+   "median": 5.603702496495511,
+   "q90": 10.843724261146058,
+   "max": 16.62244797463161
+  },
+  "door_all": {
+   "n": 66,
+   "median": 2.7124234510228757,
+   "q90": 10.785424827935621,
+   "max": 16.62244797463161
+  },
+  "aerial_fit": {
+   "n": 271,
+   "median": 1.2979561629707408,
+   "q90": 3.695667367579757,
+   "max": 7.777191031476252
+  },
+  "aerial_check": {
+   "n": 52,
+   "median": 2.139623569989479,
+   "q90": 4.670163499127885,
+   "max": 7.000691982387262
+  },
+  "aerial_all": {
+   "n": 323,
+   "median": 1.4038492621140284,
+   "q90": 3.8189258765187684,
+   "max": 7.777191031476252
+  },
+  "camera_vs_solver_px": {
+   "n": 389,
+   "median": 5.5973636374284934e-05,
+   "q90": 0.0001692850942500396,
+   "max": 0.0004696008027117231
+  },
+  "raw_roof_corner_distance_m": {
+   "n": 100,
+   "median": 0.0,
+   "q90": 0.0,
+   "max": 0.3555915653705597
+  },
+  "raw_roof_corner_to_annotation_px": {
+   "n": 100,
+   "median": 1.6816441712817671,
+   "q90": 3.821750070716212,
+   "max": 6.621150132400491
+  },
+  "actual_lamp_centres_px": {
+   "n": 8,
+   "median": 2.365251848711782,
+   "q90": 3.239327011415623,
+   "max": 3.440280200442454
+  },
+  "lamp_proxies_px": {
+   "n": 8,
+   "median": 10.793300008295954,
+   "q90": 16.055082016365514,
+   "max": 16.62244797463161
+  },
+  "visible_portal_px": {
+   "n": 65,
+   "median": 2.674270887415255,
+   "q90": 10.793934642433575,
+   "max": 16.62244797463161
+  }
+ },
+ "geom_signature": "b29f4a2ac8bac1cc44361676e26a650869920cbdb37fceae830b3f05f77491a2",
+ "material_signature": "9989e9bc18eb226ca28c4f6bdc3c0134c5263360ef7f14604bd4d90b24eed1e7",
+ "same_asset": true,
+ "notes": "已从独立副本重建并重开。场景清单、构造统计、几何及材质摘要与打包基准相符；二进制 SHA 不要求相同，样景和最终像素不按字节承诺。"
+}

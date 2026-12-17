@@ -1,0 +1,52 @@
+{
+ "id": 48,
+ "name": "48  裸馆对照 · 北翼",
+ "active_devices": [
+  [
+   "Cycles CPU 8 threads",
+   "CPU"
+  ]
+ ],
+ "source": "19_湖南师范大学_江湾体育馆.blend",
+ "source_sha": "33e337cc4a85ca86c029b2a23889c7a265f230b8ff2b2adf2aac0cb71c08c940",
+ "device": "CPU",
+ "blender": "5.2.2 LTS",
+ "preset": "ground",
+ "wh": [
+  3000,
+  1998
+ ],
+ "nominal": [
+  3000,
+  1998
+ ],
+ "percent": 100,
+ "adaptive": true,
+ "threshold": 0.013000000268220901,
+ "samples": 17,
+ "min_samples": 5,
+ "seconds": 93.82,
+ "peak_MiB": -1,
+ "peak_pct": -1,
+ "peak_C": -1,
+ "png": "48  裸馆对照 · 北翼.png",
+ "sha": "f39c5b091a73c686656c1f5b0ac41c4acb7af45cab5187a4da6917c48587f91f",
+ "direct_sha": "14970d57d18dca5eb7d437dad05f0430487d33db52e5dcc22c9fb05c19434933",
+ "removed_text_keys": [
+  "File"
+ ],
+ "crc_original_verified": true,
+ "original_idat_preserved": true,
+ "original_idat_sha": "7fdee85d14e15604cc6bb8cf6b147e30e21ccf8de1a3c0bf536dc1d294f84174",
+ "rgb_sha": "d3beb1dd764da4f3d757bdd14f74b8b051916b587de2a166035f7106e479c063",
+ "small_wh": [
+  1600,
+  1066
+ ],
+ "small_sha": "5b6d39bfbfd311188adb54db41b42ae1b44301ab095e6d10cbfd97af23e9924e",
+ "sample_rgb_std": 22.355,
+ "near_black_max2_px": 0,
+ "near_white_min253_px": 0,
+ "near_black_max3_big_regions": [],
+ "elbow_test": []
+}

@@ -1,0 +1,89 @@
+{
+ "id": 28,
+ "name": "28  脊线 · 断口与扣条",
+ "active_devices": [
+  [
+   "Cycles CPU 8 threads",
+   "CPU"
+  ]
+ ],
+ "source": "19_湖南师范大学_江湾体育馆.blend",
+ "source_sha": "33e337cc4a85ca86c029b2a23889c7a265f230b8ff2b2adf2aac0cb71c08c940",
+ "device": "CPU",
+ "blender": "5.2.2 LTS",
+ "preset": "ground",
+ "wh": [
+  2400,
+  1550
+ ],
+ "nominal": [
+  2400,
+  1550
+ ],
+ "percent": 100,
+ "adaptive": true,
+ "threshold": 0.013000000268220901,
+ "samples": 22,
+ "min_samples": 7,
+ "seconds": 96.24,
+ "peak_MiB": -1,
+ "peak_pct": -1,
+ "peak_C": -1,
+ "png": "28  脊线 · 断口与扣条.png",
+ "sha": "669e87e100a9a5940f8df3ebf6438155c6e77fe240d88e2ab8408bafd9dc2a8d",
+ "direct_sha": "6bac8c7e40481a335b63b0f50bf2241e40100e7d8194e293685e8b1d0d206709",
+ "removed_text_keys": [
+  "File"
+ ],
+ "crc_original_verified": true,
+ "original_idat_preserved": true,
+ "original_idat_sha": "60281f0403647e1e3724164ae3d01f1a706c1902dd6ba3dfdc893ed229fd887e",
+ "rgb_sha": "381b51d3703f9661617c3630e6f5dbf20740ec747ff089102ed6501ee1069730",
+ "small_wh": [
+  1600,
+  1033
+ ],
+ "small_sha": "809b54f544714df9eacd56673a01b8733bc57295ef879baedbfe435affbe6fae",
+ "sample_rgb_std": 29.29,
+ "near_black_max2_px": 764,
+ "near_white_min253_px": 0,
+ "near_black_max3_big_regions": [
+  {
+   "pixels": 90,
+   "xyxy": [
+    1720,
+    555,
+    1747,
+    561
+   ]
+  },
+  {
+   "pixels": 133,
+   "xyxy": [
+    1193,
+    869,
+    1296,
+    878
+   ]
+  },
+  {
+   "pixels": 240,
+   "xyxy": [
+    1296,
+    878,
+    1477,
+    894
+   ]
+  },
+  {
+   "pixels": 405,
+   "xyxy": [
+    1477,
+    894,
+    1753,
+    919
+   ]
+  }
+ ],
+ "elbow_test": []
+}

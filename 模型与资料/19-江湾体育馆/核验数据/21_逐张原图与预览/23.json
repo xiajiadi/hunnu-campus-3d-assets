@@ -1,0 +1,80 @@
+{
+ "id": 23,
+ "name": "23  东面反看 · 三带定位",
+ "active_devices": [
+  [
+   "Cycles CPU 8 threads",
+   "CPU"
+  ]
+ ],
+ "source": "19_湖南师范大学_江湾体育馆.blend",
+ "source_sha": "33e337cc4a85ca86c029b2a23889c7a265f230b8ff2b2adf2aac0cb71c08c940",
+ "device": "CPU",
+ "blender": "5.2.2 LTS",
+ "preset": "ground",
+ "wh": [
+  2560,
+  1560
+ ],
+ "nominal": [
+  2560,
+  1560
+ ],
+ "percent": 100,
+ "adaptive": true,
+ "threshold": 0.013000000268220901,
+ "samples": 18,
+ "min_samples": 6,
+ "seconds": 77.9,
+ "peak_MiB": -1,
+ "peak_pct": -1,
+ "peak_C": -1,
+ "png": "23  东面反看 · 三带定位.png",
+ "sha": "bb492000eddd72fff7f6bf59cfb65ff4de3f842db14e3eb2c901f82ca4fd67a9",
+ "direct_sha": "2647ad6b5d22222bbbb51887f316addf2eabe880bb6d535c7bafb6e343ad031a",
+ "removed_text_keys": [
+  "File"
+ ],
+ "crc_original_verified": true,
+ "original_idat_preserved": true,
+ "original_idat_sha": "169e74cf3734972b87a08df454a3233d6e70eea3d070e4f1001131f5bf2a58c5",
+ "rgb_sha": "95216b1cefbb433cc449cad0b17e6d5c6eedc8e0d161164fe2d28998a6b8dd6e",
+ "small_wh": [
+  1600,
+  975
+ ],
+ "small_sha": "cbbc0cf0caec7e7e57490ac0fb75d106b6fdd0116cf4c414aa61d2b53aec67cd",
+ "sample_rgb_std": 40.414,
+ "near_black_max2_px": 356,
+ "near_white_min253_px": 0,
+ "near_black_max3_big_regions": [
+  {
+   "pixels": 158,
+   "xyxy": [
+    2447,
+    297,
+    2492,
+    303
+   ]
+  },
+  {
+   "pixels": 137,
+   "xyxy": [
+    2354,
+    303,
+    2397,
+    308
+   ]
+  },
+  {
+   "pixels": 34,
+   "xyxy": [
+    2543,
+    1389,
+    2560,
+    1402
+   ]
+  }
+ ],
+ "elbow_test": []
+}

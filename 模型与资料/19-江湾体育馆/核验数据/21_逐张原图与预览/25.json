@@ -1,0 +1,123 @@
+{
+ "id": 25,
+ "name": "25  总顶 · 七道明暗",
+ "active_devices": [
+  [
+   "Cycles CPU 8 threads",
+   "CPU"
+  ]
+ ],
+ "source": "19_湖南师范大学_江湾体育馆.blend",
+ "source_sha": "33e337cc4a85ca86c029b2a23889c7a265f230b8ff2b2adf2aac0cb71c08c940",
+ "device": "CPU",
+ "blender": "5.2.2 LTS",
+ "preset": "ground",
+ "wh": [
+  2096,
+  2592
+ ],
+ "nominal": [
+  2096,
+  2592
+ ],
+ "percent": 100,
+ "adaptive": true,
+ "threshold": 0.013000000268220901,
+ "samples": 22,
+ "min_samples": 7,
+ "seconds": 220.03,
+ "peak_MiB": -1,
+ "peak_pct": -1,
+ "peak_C": -1,
+ "png": "25  总顶 · 七道明暗.png",
+ "sha": "d822e20b749a94a18fa829c643ace6b91b457db4565ba7dd618c12150ed05bd2",
+ "direct_sha": "30e718433ddd57dd474f78c70b972d8bbbc8ed4908544f2f24d70e253fc3ee7f",
+ "removed_text_keys": [
+  "File"
+ ],
+ "crc_original_verified": true,
+ "original_idat_preserved": true,
+ "original_idat_sha": "b163b5213a658124dc12e39347f313d682fb275547c815eb4792af262ab130be",
+ "rgb_sha": "84c3c4caae5ab6f1ac3c4432bb3ac261dada5072dc74559ede2a0032ff6db763",
+ "small_wh": [
+  1294,
+  1600
+ ],
+ "small_sha": "ca3f17bec41711ec449c0d79e3b75eed3458534b73cd371b3220abbf563b6b2f",
+ "sample_rgb_std": 29.384,
+ "near_black_max2_px": 0,
+ "near_white_min253_px": 0,
+ "near_black_max3_big_regions": [],
+ "elbow_test": [
+  {
+   "n": 1,
+   "xywh": [
+    852,
+    600,
+    109,
+    97
+   ],
+   "rgbmax_le2": 0
+  },
+  {
+   "n": 2,
+   "xywh": [
+    1890,
+    195,
+    122,
+    131
+   ],
+   "rgbmax_le2": 0
+  },
+  {
+   "n": 3,
+   "xywh": [
+    846,
+    194,
+    105,
+    130
+   ],
+   "rgbmax_le2": 0
+  },
+  {
+   "n": 4,
+   "xywh": [
+    478,
+    593,
+    129,
+    134
+   ],
+   "rgbmax_le2": 0
+  },
+  {
+   "n": 5,
+   "xywh": [
+    1870,
+    2242,
+    162,
+    158
+   ],
+   "rgbmax_le2": 0
+  },
+  {
+   "n": 6,
+   "xywh": [
+    470,
+    2230,
+    154,
+    159
+   ],
+   "rgbmax_le2": 0
+  },
+  {
+   "n": 7,
+   "xywh": [
+    650,
+    485,
+    275,
+    200
+   ],
+   "rgbmax_le2": 0
+  }
+ ]
+}

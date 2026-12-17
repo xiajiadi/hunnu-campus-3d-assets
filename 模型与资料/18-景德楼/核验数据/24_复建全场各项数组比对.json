@@ -1,0 +1,11 @@
+{
+ "note": "逐网格分别核对顶点序和位置、原始边缓冲、规范无向边、逐面顶点和对应逐面边、面起点以及逐面材质 ID。只在浮点精度和数组内容完全一致时视为相同；edge_raw 对建边线程分桶顺序敏感。",
+ "mesh_count": 418,
+ "source1": "18_湖南师范大学_景德楼.blend",
+ "source2": "Rebuild.blend",
+ "canonical1": "0219754e9a607ab439df4bf40a68829792a8ee0a15fa442586f23ddecd81c219",
+ "canonical2": "0219754e9a607ab439df4bf40a68829792a8ee0a15fa442586f23ddecd81c219",
+ "same_normalized": true,
+ "different_arrays": {},
+ "meshes_differ": {}
+}

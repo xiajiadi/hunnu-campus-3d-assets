@@ -1,0 +1,26 @@
+[
+ {
+  "x": 426629,
+  "y": 219327,
+  "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/3692/19/219327/426629",
+  "sha256": "306bb7bf008e379bd15a13fc12df4e4705ec2d4afb29adf19d9f80ad00b5b156"
+ },
+ {
+  "x": 426630,
+  "y": 219327,
+  "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/3692/19/219327/426630",
+  "sha256": "a14378c0a3cbf11ec171257f688eb34d21c278d82cb403d5f2148ffe8793d89d"
+ },
+ {
+  "x": 426629,
+  "y": 219328,
+  "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/3692/19/219328/426629",
+  "sha256": "6b1572b19f75d382aabe62acad3b5b5e82d29a8c83426cd1a63e1b4f1b43c4ff"
+ },
+ {
+  "x": 426630,
+  "y": 219328,
+  "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/3692/19/219328/426630",
+  "sha256": "924d5b3f0e5d1d7e29830b0d0646792cf8d7537e200519eed927871ce3c75790"
+ }
+]

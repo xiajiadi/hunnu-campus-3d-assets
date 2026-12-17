@@ -1,0 +1,80 @@
+{
+ "id": 7,
+ "name": "07  西入口 · 拾级",
+ "active_devices": [
+  [
+   "Cycles CPU 8 threads",
+   "CPU"
+  ]
+ ],
+ "source": "19_湖南师范大学_江湾体育馆.blend",
+ "source_sha": "33e337cc4a85ca86c029b2a23889c7a265f230b8ff2b2adf2aac0cb71c08c940",
+ "device": "CPU",
+ "blender": "5.2.2 LTS",
+ "preset": "site",
+ "wh": [
+  2560,
+  1760
+ ],
+ "nominal": [
+  2560,
+  1760
+ ],
+ "percent": 100,
+ "adaptive": true,
+ "threshold": 0.013000000268220901,
+ "samples": 20,
+ "min_samples": 6,
+ "seconds": 149.36,
+ "peak_MiB": -1,
+ "peak_pct": -1,
+ "peak_C": -1,
+ "png": "07  西入口 · 拾级.png",
+ "sha": "d3335d6bce3d3d5c2efa3c60bb77b383c2a2fe610fd9ab57c0a91b03d992d217",
+ "direct_sha": "ac54148587be28f8aac5e4b67876ee9d7c94eccdd262f37102320c3b06bbd556",
+ "removed_text_keys": [
+  "File"
+ ],
+ "crc_original_verified": true,
+ "original_idat_preserved": true,
+ "original_idat_sha": "5b97cea43a281fe709aa2a8e51e7c08a8b7c7e6e15d1f53e0f658f349ac16cc0",
+ "rgb_sha": "6a5a5d26c787227017047f363125ed8ae7545b2c88f6d280da6c4f213497f6fd",
+ "small_wh": [
+  1600,
+  1100
+ ],
+ "small_sha": "e3e72753d44d73ada97b661f3c1fdaf7433ed274c34d8eaea94c37f733fe4984",
+ "sample_rgb_std": 35.984,
+ "near_black_max2_px": 56,
+ "near_white_min253_px": 0,
+ "near_black_max3_big_regions": [
+  {
+   "pixels": 21,
+   "xyxy": [
+    397,
+    1354,
+    399,
+    1367
+   ]
+  },
+  {
+   "pixels": 18,
+   "xyxy": [
+    383,
+    1578,
+    385,
+    1591
+   ]
+  },
+  {
+   "pixels": 15,
+   "xyxy": [
+    375,
+    1678,
+    377,
+    1691
+   ]
+  }
+ ],
+ "elbow_test": []
+}

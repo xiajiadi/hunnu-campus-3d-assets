@@ -1,0 +1,151 @@
+{
+ "note": "仅对独立追加后的空场副本试验，未改动主工程或原图。斜面窄搭接保留原始检查，另演示实时装配时外盖单侧微错层。",
+ "read_before": {
+  "asset": "07｜湖南师大 · 江湾体育馆（独立外壳）",
+  "mode": "只读预检",
+  "saved": false,
+  "shift_per_side_mm": 2.4,
+  "total_affected_vertices": 32,
+  "parts": [
+   {
+    "name": "北坡 1 · 白色护板",
+    "before": "3230f2fa35a86ad623ef3c98d2a2c11500806e71e7226c586b2e817a00fc1ac2",
+    "bounds_before": [
+     288,
+     216
+    ],
+    "width_before_m": 0.3029982833636791,
+    "width_after_m": 0.3077982833636774,
+    "max_motion_m": 0.0024004820734262466
+   },
+   {
+    "name": "北坡 4 · 白色护板",
+    "before": "3437889869186069b6409cb24059eabe7b07fe051133c6e6da2fc5d2a0a7f2bb",
+    "bounds_before": [
+     264,
+     198
+    ],
+    "width_before_m": 0.303000229606823,
+    "width_after_m": 0.3078002296068234,
+    "max_motion_m": 0.002400004304945469
+   },
+   {
+    "name": "南坡 1 · 白色护板",
+    "before": "ca50c29be424c67460d7883d2ed4a36474408decb83f1b729743695b2e08f94b",
+    "bounds_before": [
+     288,
+     216
+    ],
+    "width_before_m": 0.3029981493159778,
+    "width_after_m": 0.30779814931597904,
+    "max_motion_m": 0.0023981707636266947
+   },
+   {
+    "name": "南坡 4 · 白色护板",
+    "before": "2a213598d333ad4ed0b5cadbb4a80bf0239bfc4c551c9ba81e1c268857a86a7c",
+    "bounds_before": [
+     256,
+     192
+    ],
+    "width_before_m": 0.3029996276630158,
+    "width_after_m": 0.307799627663015,
+    "max_motion_m": 0.002399899298325181
+   }
+  ]
+ },
+ "trial": {
+  "asset": "07｜湖南师大 · 江湾体育馆（独立外壳）",
+  "mode": "副本内存试验",
+  "saved": false,
+  "shift_per_side_mm": 2.4,
+  "total_affected_vertices": 32,
+  "parts": [
+   {
+    "name": "北坡 1 · 白色护板",
+    "before": "3230f2fa35a86ad623ef3c98d2a2c11500806e71e7226c586b2e817a00fc1ac2",
+    "bounds_before": [
+     288,
+     216
+    ],
+    "width_before_m": 0.3029982833636791,
+    "width_after_m": 0.3077982833636774,
+    "max_motion_m": 0.0024004820734262466,
+    "after": "c2b2edc39b9a41bb9c6d96319a9cdd69ea475d18832242e847195d15c3ef4ef0",
+    "bounds_after": [
+     288,
+     216
+    ],
+    "evaluated": [
+     864,
+     936
+    ]
+   },
+   {
+    "name": "北坡 4 · 白色护板",
+    "before": "3437889869186069b6409cb24059eabe7b07fe051133c6e6da2fc5d2a0a7f2bb",
+    "bounds_before": [
+     264,
+     198
+    ],
+    "width_before_m": 0.303000229606823,
+    "width_after_m": 0.3078002296068234,
+    "max_motion_m": 0.002400004304945469,
+    "after": "2f84d7625adfe914d956fe45bc51c8d0f16cf005a80027f20dac2f6eef69eb31",
+    "bounds_after": [
+     264,
+     198
+    ],
+    "evaluated": [
+     792,
+     858
+    ]
+   },
+   {
+    "name": "南坡 1 · 白色护板",
+    "before": "ca50c29be424c67460d7883d2ed4a36474408decb83f1b729743695b2e08f94b",
+    "bounds_before": [
+     288,
+     216
+    ],
+    "width_before_m": 0.3029981493159778,
+    "width_after_m": 0.30779814931597904,
+    "max_motion_m": 0.0023981707636266947,
+    "after": "eaec45061d7aaf433bd957cfafff555a1591a04323e36128f1786fe8f485d9ca",
+    "bounds_after": [
+     288,
+     216
+    ],
+    "evaluated": [
+     864,
+     936
+    ]
+   },
+   {
+    "name": "南坡 4 · 白色护板",
+    "before": "2a213598d333ad4ed0b5cadbb4a80bf0239bfc4c551c9ba81e1c268857a86a7c",
+    "bounds_before": [
+     256,
+     192
+    ],
+    "width_before_m": 0.3029996276630158,
+    "width_after_m": 0.307799627663015,
+    "max_motion_m": 0.002399899298325181,
+    "after": "40c904f21101b393ffd54f0609b356555e9389208ee89bbb8510530fc88064e5",
+    "bounds_after": [
+     256,
+     192
+    ],
+    "evaluated": [
+     768,
+     832
+    ]
+   }
+  ]
+ },
+ "original_sha": "d0d8a5d7b43143b7a8fcf3c45a1f441a3ead4f8c9a5af440edb9f1fb594dc256",
+ "same_after": true,
+ "double_application_blocked": true,
+ "original_targets": 16,
+ "post_targets": 0,
+ "details": []
+}

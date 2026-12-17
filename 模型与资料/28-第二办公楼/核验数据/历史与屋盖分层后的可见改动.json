@@ -1,0 +1,56 @@
+{
+  "covers": [
+    {
+      "camera": 13,
+      "before": "G02",
+      "after": "G04",
+      "model_renders_SHA256": [
+        "9e15b431b3932f94fe6bc422e84feabc0506f00852268ace4901d5cb3d8a36fd",
+        "b3b25f2b46bc014238aabbe654e933fba2b00922c90502eccda5d7f8ffee9c33"
+      ],
+      "visible_region_px": [
+        119,
+        21,
+        1081,
+        371
+      ],
+      "mean": 42.9601485001485,
+      "over20": 145902
+    },
+    {
+      "camera": 18,
+      "before": "G01",
+      "after": "G04",
+      "model_renders_SHA256": [
+        "e5edc953edae2e3a2254bed5b041eebbe265cdc1cf026bbb7ebdb2e12a6e4599",
+        "76c2da6161c624812faa90419e00fb585545ed314474325b93c6fd45ca6052b6"
+      ],
+      "visible_region_px": [
+        392,
+        291,
+        933,
+        630
+      ],
+      "mean": 16.19211664185737,
+      "over20": 15768
+    },
+    {
+      "camera": 3,
+      "before": "G01",
+      "after": "G04",
+      "model_renders_SHA256": [
+        "49b9aa91355cf452c9a64547620b5e992fdaa214efcaf97940cdb580aff91f02",
+        "1ebd63be50f5871915f35c810f59cb1567e08e6edeaab441f7aff42cd476952f"
+      ],
+      "visible_region_px": [
+        518,
+        119,
+        998,
+        535
+      ],
+      "mean": 35.91763321314102,
+      "over20": 92851
+    }
+  ],
+  "note": "逐次设计校样差。历史檐下收了悬挑拐角、增宽/窄段独立接地、右回折保留；近年封面另成层。差值含材料、相机遮挡、灯光，不作为现场误差。"
+}

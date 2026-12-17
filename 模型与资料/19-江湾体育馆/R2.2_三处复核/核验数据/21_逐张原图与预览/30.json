@@ -1,0 +1,52 @@
+{
+ "id": 30,
+ "name": "30  南面 · 近段与暂留区",
+ "active_devices": [
+  [
+   "Cycles CPU 8 threads",
+   "CPU"
+  ]
+ ],
+ "source": "19_湖南师范大学_江湾体育馆_R2.2_三处复核.blend",
+ "source_sha": "182c3ba38ac3498d71c32726fefb3c10bb3e882444c00dcac0dde661eccc7811",
+ "device": "CPU",
+ "blender": "5.2.2 LTS",
+ "preset": "ground",
+ "wh": [
+  2688,
+  1408
+ ],
+ "nominal": [
+  2688,
+  1408
+ ],
+ "percent": 100,
+ "adaptive": true,
+ "threshold": 0.013000000268220901,
+ "samples": 18,
+ "min_samples": 6,
+ "seconds": 57.9,
+ "peak_MiB": -1,
+ "peak_pct": -1,
+ "peak_C": -1,
+ "png": "30  南面 · 近段与暂留区.png",
+ "sha": "8bdc302f6b96d2b7910c9f6b9211a260b5b8e357ca198d010291f626dd9030bc",
+ "direct_sha": "eef8edcc022e3aef499154c008df2649367a922fa555c871fe76ad6a85b286e1",
+ "removed_text_keys": [
+  "File"
+ ],
+ "crc_original_verified": true,
+ "original_idat_preserved": true,
+ "original_idat_sha": "5ce7098a46f42483516cc1f6486cc337f526973356ec55a9efa21d89b24fc828",
+ "rgb_sha": "28e791410ea634902be09aa50ad32e5f728bdf685e5b84ba14079f264ba21526",
+ "small_wh": [
+  1600,
+  838
+ ],
+ "small_sha": "087f50e6cf6aa1f349b5783cf04fa7cad415ebd382bca74ecca8afdfc58bcb0f",
+ "sample_rgb_std": 27.529,
+ "near_black_max2_px": 4,
+ "near_white_min253_px": 0,
+ "near_black_max3_big_regions": [],
+ "elbow_test": []
+}

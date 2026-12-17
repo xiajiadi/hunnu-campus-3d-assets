@@ -1,0 +1,188 @@
+{
+  "old_sha": "081ea96c77862b65a6bbc69bc2c45f3ba0e49d928d2795ac4afaf0835c2a905b",
+  "new_sha": "6b6e38402505bee10c363e8c5838a61cd7cc1b4babf6a5cd0f4829a034af28ef",
+  "delta": {
+    "objects": {
+      "added": [
+        "07 学生活动中心旧字 · 青砖与方灯",
+        "M3｜中",
+        "M3｜动",
+        "M3｜学",
+        "M3｜心",
+        "M3｜活",
+        "M3｜生"
+      ],
+      "gone": [
+        "07 浅绿釉砖与方灯 · 檐下仰拍"
+      ],
+      "modified": []
+    },
+    "geometry": {
+      "added": [
+        "M3｜中",
+        "M3｜动",
+        "M3｜学",
+        "M3｜心",
+        "M3｜活",
+        "M3｜生"
+      ],
+      "gone": [],
+      "modified": []
+    },
+    "materials": {
+      "added": [
+        "hallletters"
+      ],
+      "gone": [],
+      "modified": []
+    },
+    "evaluated": {
+      "added": [
+        "M3｜中",
+        "M3｜动",
+        "M3｜学",
+        "M3｜心",
+        "M3｜活",
+        "M3｜生"
+      ],
+      "gone": [],
+      "modified": []
+    }
+  },
+  "probe_test": {
+    "5": {
+      "max_channel_difference": 1,
+      "pixels_changed": 52623,
+      "mean_channel_diff": 0.025375786443494776,
+      "py_checksum_old": "6b6e377177349d0b56ddb217a9f2b614a622d4db44897028496024dd726888df",
+      "py_checksum_new": "a78a751dd713604a2a8b9b7daa71317d4afd03fcdb2395fc84240654df046100",
+      "reusable": true
+    },
+    "6": {
+      "max_channel_difference": 1,
+      "pixels_changed": 58786,
+      "mean_channel_diff": 0.024835830468302338,
+      "py_checksum_old": "b518a66d569701e0c564bc9910ae2ed183e54cfd3b0b648863a0d064ce17c80a",
+      "py_checksum_new": "a5368303bd48c3c3dede353429e62af68f828cb02df59a290a1e0dc5552f740d",
+      "reusable": true
+    },
+    "8": {
+      "max_channel_difference": 1,
+      "pixels_changed": 83883,
+      "mean_channel_diff": 0.02358528287858353,
+      "py_checksum_old": "7a9273031f2eacc04e29ae122c0ee4a65333bb7d1ff5b2aa34c1f5b7e2e7e9ea",
+      "py_checksum_new": "413a950eb10b95751cbfd28dde30155639fd56ea82b835df8d3e4d9347379bba",
+      "reusable": true
+    },
+    "9": {
+      "max_channel_difference": 1,
+      "pixels_changed": 51123,
+      "mean_channel_diff": 0.022257899179932466,
+      "py_checksum_old": "85c45616fea20204497cddf1610f21de57e54b473a5a7e60b44ccc9cf89dc4e8",
+      "py_checksum_new": "9826e7dc47fc7acc9e2ac7b09b0de1229774e98a07f9c2a1d67cd051972ab321",
+      "reusable": true
+    },
+    "10": {
+      "max_channel_difference": 1,
+      "pixels_changed": 54110,
+      "mean_channel_diff": 0.02348684034467994,
+      "py_checksum_old": "888d81659d473664be0a21d4068eecb02cf48fb7f2dcb805ce2f1158338b5d96",
+      "py_checksum_new": "3e2fba1dea1d0855f74181ea413f2f0af9beb5b8e4c05043ca15d5ef079a2d46",
+      "reusable": true
+    },
+    "12": {
+      "max_channel_difference": 1,
+      "pixels_changed": 46853,
+      "mean_channel_diff": 0.01977726011876856,
+      "py_checksum_old": "53ce00408b0b882b79af6f5d7b7dc51ae3a568d012dd5b6665fb7171bff9d621",
+      "py_checksum_new": "945446db15e3226307c4fb08db1361e03bc2a3d8420f9875e6370fe2719891e0",
+      "reusable": true
+    },
+    "13": {
+      "max_channel_difference": 1,
+      "pixels_changed": 48084,
+      "mean_channel_diff": 0.020095809409269604,
+      "py_checksum_old": "3c88e683dc2782efd22e38d8dad3498f7da78df84fe58221e7ee6253f0f31ec7",
+      "py_checksum_new": "06f534b5a78312d380816bad8033e84bcab28b23ad8fd047b8608a765c0ae8f9",
+      "reusable": true
+    },
+    "15": {
+      "max_channel_difference": 1,
+      "pixels_changed": 57675,
+      "mean_channel_diff": 0.024516737388024516,
+      "py_checksum_old": "d947929b56e17276f511c85fedbd521f29ec324ac3cf943b0022926e528bd164",
+      "py_checksum_new": "802df33a1361fdb9205a373121e5688a7c64863dc1bc69da5edb7099193d3fff",
+      "reusable": true
+    },
+    "16": {
+      "max_channel_difference": 1,
+      "pixels_changed": 49196,
+      "mean_channel_diff": 0.0219231391920194,
+      "py_checksum_old": "006f8eedd243cf8d6d2fbe97c0807f539cd43963fc896f1c44c09a7fd97899da",
+      "py_checksum_new": "4464b3977c01b048fc166ed9c9310fa6f4d3ddb5fdcbcf5dc3f85bd6d60b0e2f",
+      "reusable": true
+    },
+    "17": {
+      "max_channel_difference": 1,
+      "pixels_changed": 45119,
+      "mean_channel_diff": 0.019563770813320527,
+      "py_checksum_old": "2e8a43b42fd96d5851fd46269b2269bb32f6f82fb17778e96d90b5760fef9267",
+      "py_checksum_new": "1ef0e5ebd393c6a5516501217eab4ad7a8b6796737149df157a7668ff5ffd588",
+      "reusable": true
+    },
+    "18": {
+      "max_channel_difference": 1,
+      "pixels_changed": 35230,
+      "mean_channel_diff": 0.016098322473708276,
+      "py_checksum_old": "96e73c2ae3d4eaf33017bd1ac83e5c8746fcf4c45302e424b48139d98f37f6ba",
+      "py_checksum_new": "d3395a5695420999825e97fc10f821c94a469cb6157f360b1ac161db75d9fbd0",
+      "reusable": true
+    },
+    "19": {
+      "max_channel_difference": 1,
+      "pixels_changed": 61783,
+      "mean_channel_diff": 0.027608989197530864,
+      "py_checksum_old": "dd7c62dc8d3edc17a4f2aa88c60bf67e0849f026a9450cffce4aa9d697d7fa63",
+      "py_checksum_new": "ebb611348165c90fce6602ee1030793ca412331dbd85f77bd67d51af3817be7a",
+      "reusable": true
+    },
+    "21": {
+      "max_channel_difference": 1,
+      "pixels_changed": 33653,
+      "mean_channel_diff": 0.014993686868686868,
+      "py_checksum_old": "337b92cddaa3ccf9d01dab3b1895962c5d77ae5aea9ba5accc5607a9cf8894cb",
+      "py_checksum_new": "d246ccf4836af98a65fb57b8061033e69416b7189dd2ab85c532482a9f410b1e",
+      "reusable": true
+    }
+  },
+  "proof_renderer_sha256": "3ebc87bddb180e09d29e19193956d49b7314c8a03f8f3002c1bf02861275ec8a",
+  "equivalent_reuse": [
+    5,
+    6,
+    8,
+    9,
+    10,
+    12,
+    13,
+    15,
+    16,
+    17,
+    18,
+    19,
+    21
+  ],
+  "rerender": [
+    1,
+    2,
+    3,
+    4,
+    7,
+    11,
+    14,
+    20,
+    22,
+    23,
+    24
+  ],
+  "reason": "Changed edition adds and validates six old physical sign characters on upper green porcelain. Reuse is permitted only for deliberately hidden sign sections, with at most 1/255 code difference per RGB channel and mean absolute ≤0.03 code values across the 10-sample checks, and unchanged individual active geometry, optics, lighting and sampling. Original render provenance remains explicit."
+}

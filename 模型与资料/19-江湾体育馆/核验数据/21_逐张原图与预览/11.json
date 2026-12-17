@@ -1,0 +1,143 @@
+{
+ "id": 11,
+ "name": "11  折面 · 竖带影",
+ "active_devices": [
+  [
+   "Cycles CPU 8 threads",
+   "CPU"
+  ]
+ ],
+ "source": "19_湖南师范大学_江湾体育馆.blend",
+ "source_sha": "33e337cc4a85ca86c029b2a23889c7a265f230b8ff2b2adf2aac0cb71c08c940",
+ "device": "CPU",
+ "blender": "5.2.2 LTS",
+ "preset": "site",
+ "wh": [
+  2560,
+  1512
+ ],
+ "nominal": [
+  2560,
+  1512
+ ],
+ "percent": 100,
+ "adaptive": true,
+ "threshold": 0.013000000268220901,
+ "samples": 20,
+ "min_samples": 6,
+ "seconds": 119.97,
+ "peak_MiB": -1,
+ "peak_pct": -1,
+ "peak_C": -1,
+ "png": "11  折面 · 竖带影.png",
+ "sha": "5a332de9e9a73fdaf88718cbe804748fe902047d5a2c2f391c31ecf72ac50802",
+ "direct_sha": "2ee9b0d339fb7bb752a4aecfca86c73fb09efda36bba04626b375a76b2977035",
+ "removed_text_keys": [
+  "File"
+ ],
+ "crc_original_verified": true,
+ "original_idat_preserved": true,
+ "original_idat_sha": "da0f5fea011367417ebca261e04890a7949deb54f09ea7f21901d7cdf7b72f63",
+ "rgb_sha": "f3d25d0ce6d7794d460912c2af866558b5098aed31319540e384d442d21d8982",
+ "small_wh": [
+  1600,
+  945
+ ],
+ "small_sha": "999c59c5a1a1e11e8593ae0dfc2916c7c2847c1f7c70a31fd0e2abf754520fa4",
+ "sample_rgb_std": 47.243,
+ "near_black_max2_px": 282,
+ "near_white_min253_px": 0,
+ "near_black_max3_big_regions": [
+  {
+   "pixels": 26,
+   "xyxy": [
+    113,
+    901,
+    119,
+    909
+   ]
+  },
+  {
+   "pixels": 26,
+   "xyxy": [
+    140,
+    917,
+    149,
+    922
+   ]
+  },
+  {
+   "pixels": 10,
+   "xyxy": [
+    250,
+    919,
+    254,
+    923
+   ]
+  },
+  {
+   "pixels": 10,
+   "xyxy": [
+    211,
+    923,
+    217,
+    928
+   ]
+  },
+  {
+   "pixels": 30,
+   "xyxy": [
+    155,
+    934,
+    160,
+    946
+   ]
+  },
+  {
+   "pixels": 12,
+   "xyxy": [
+    181,
+    944,
+    186,
+    949
+   ]
+  },
+  {
+   "pixels": 41,
+   "xyxy": [
+    338,
+    949,
+    347,
+    966
+   ]
+  },
+  {
+   "pixels": 20,
+   "xyxy": [
+    351,
+    949,
+    359,
+    953
+   ]
+  },
+  {
+   "pixels": 24,
+   "xyxy": [
+    342,
+    954,
+    348,
+    964
+   ]
+  },
+  {
+   "pixels": 12,
+   "xyxy": [
+    254,
+    962,
+    258,
+    967
+   ]
+  }
+ ],
+ "elbow_test": []
+}

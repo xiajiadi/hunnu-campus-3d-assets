@@ -1,0 +1,81 @@
+{
+  "mode": "open",
+  "app": "5.2.2 LTS",
+  "sha256": "2b1f4866e1477b4af9c6cf2bad0581262608ad5448d75e33deb4631e16247f20",
+  "strong_linked_ids": [],
+  "weak_provenance_count": 0,
+  "append_source_metadata_paths": [],
+  "file_dependencies": [],
+  "libraries": [],
+  "images": [],
+  "assembly_count": 78,
+  "all_objects": 218,
+  "markers": {},
+  "assembly_meshes": 76,
+  "assembly_materials": 73,
+  "evaluated_triangles": 382494,
+  "zero_area_authored": {},
+  "units": "METRIC",
+  "hashes": {
+    "components": "e502a162d301af412224f723b9fc17e47324cb86c514e6e2a9b019880e32b0d0",
+    "geometry": "0350df5a14dfb47e9dc33e24947cf7bcea6008bf9c8e680f4f92fb1cbfc6ebfb",
+    "materials": "f6b01794c5da0c730e3fc3699e4f01bfbc68781dba45758032e9f34154de065c",
+    "evaluated": "1b69771ec5f6288e7101cac4efaa69f814d9ad6ed84a303120fc389c990f9368"
+  },
+  "world_info": {
+    "root": {
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "hide_render": false,
+      "visible_camera": true,
+      "visible_shadow": true,
+      "visible_diffuse": true,
+      "visible_glossy": true,
+      "visible_transmission": true
+    },
+    "bounds_min": [
+      -31.297,
+      -26.12,
+      -0.078
+    ],
+    "bounds_max": [
+      24.29984,
+      25.12953,
+      16.68
+    ]
+  },
+  "view_layers": {
+    "兰桂苑｜带样景": {
+      "renders_by_default": true,
+      "exclusions": []
+    },
+    "兰桂苑｜建筑资产无景": {
+      "renders_by_default": false,
+      "exclusions": [
+        "P0｜临时坪面｜不可随楼自动拼装",
+        "P1｜样景绿带与东面小路",
+        "P2｜拍摄邻物｜绿球场与小隔带",
+        "P3｜镜头遮挡辅助｜树冠/栏杆"
+      ]
+    }
+  },
+  "full_hashes": {
+    "components": "1d397ca8ed2f9ab8a2633abcad694445c4fefaacd3110de60cd51b2fc3482b55",
+    "geometry": "55f1dbcc8ae0a70e80155647b82dd90f251ab0b48a3f7cbede3a5306fbbecbe9",
+    "materials": "8c76eebb9b32af978954633b211dbb02992c811447bbe388c1e994a1ca658f1d",
+    "world": "9ec00894004087a653e4c4a92f88ae8d31980ef31812ee9b8d0b654ffea99a89"
+  }
+}

@@ -1,0 +1,80 @@
+{
+ "id": 46,
+ "name": "46  裸馆对照 · I253",
+ "active_devices": [
+  [
+   "Cycles CPU 8 threads",
+   "CPU"
+  ]
+ ],
+ "source": "19_湖南师范大学_江湾体育馆_R2.2_三处复核.blend",
+ "source_sha": "182c3ba38ac3498d71c32726fefb3c10bb3e882444c00dcac0dde661eccc7811",
+ "device": "CPU",
+ "blender": "5.2.2 LTS",
+ "preset": "ground",
+ "wh": [
+  2048,
+  1365
+ ],
+ "nominal": [
+  2048,
+  1365
+ ],
+ "percent": 100,
+ "adaptive": true,
+ "threshold": 0.013000000268220901,
+ "samples": 23,
+ "min_samples": 7,
+ "seconds": 46.35,
+ "peak_MiB": -1,
+ "peak_pct": -1,
+ "peak_C": -1,
+ "png": "46  裸馆对照 · I253.png",
+ "sha": "50f9ae9123b8d8a1d31c92047c17fda5982ee94fd8f971d46dcf85f9a1b4cca0",
+ "direct_sha": "1058e2073f865a8e940e886088cbc8833afba2332f5e0ffa099035793d8cd18e",
+ "removed_text_keys": [
+  "File"
+ ],
+ "crc_original_verified": true,
+ "original_idat_preserved": true,
+ "original_idat_sha": "7a0f88a8ed847a2f3c5cfc6b3618710341e5c01ecada011dd68054e7e48f983b",
+ "rgb_sha": "12500d436bfdcafd669f905e31309b13f65aaf0a15320125391a88a0dc15288a",
+ "small_wh": [
+  1600,
+  1066
+ ],
+ "small_sha": "82f8a43cfd6b4dbf59ade7d64094b186b458843bc378443d75bda9d6d5fb6c81",
+ "sample_rgb_std": 29.271,
+ "near_black_max2_px": 400,
+ "near_white_min253_px": 0,
+ "near_black_max3_big_regions": [
+  {
+   "pixels": 390,
+   "xyxy": [
+    1069,
+    920,
+    1105,
+    938
+   ]
+  },
+  {
+   "pixels": 18,
+   "xyxy": [
+    1035,
+    940,
+    1042,
+    945
+   ]
+  },
+  {
+   "pixels": 134,
+   "xyxy": [
+    1395,
+    956,
+    1400,
+    998
+   ]
+  }
+ ],
+ "elbow_test": []
+}
