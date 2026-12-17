@@ -1,0 +1,77 @@
+{
+  "asset": "HNU_ERLIBAN_W390171070",
+  "building_no": 54,
+  "name": "佳园食堂",
+  "collection": "54_佳园食堂_主资产",
+  "source": "整校并行_v1/05_分区精修/木兰路/R03/54_佳园食堂/54_佳园食堂.blend",
+  "root": "54_佳园食堂｜本地原点",
+  "revision": "R03",
+  "scene_unit": "m",
+  "enu_origin_wgs84": [
+    112.9439,
+    28.19045
+  ],
+  "approx_placement_e_n_m": [
+    -259.645503,
+    -117.711215
+  ],
+  "yaw_deg_ccw_from_east": 1.712068,
+  "local_footprint_xy": [
+    [
+      -27.693,
+      20.448
+    ],
+    [
+      27.693,
+      22.207
+    ],
+    [
+      27.693,
+      -21.831
+    ],
+    [
+      5.02,
+      -22.207
+    ],
+    [
+      3.932,
+      -14.569
+    ],
+    [
+      -18.471,
+      11.524
+    ],
+    [
+      -27.437,
+      11.271
+    ]
+  ],
+  "transform_order": "rotate_CCW_then_translate",
+  "absolute_z_m": null,
+  "placement": null,
+  "publishable": false,
+  "merge_candidate": false,
+  "allow_automatic_footing": false,
+  "scope": "前坪玻璃门跨单独可移；位置、门额、底阶、背面、完整开间与真实高度未实测；与兰桂苑分开，不复制电显字。",
+  "cameras": [
+    "01 东南沿街",
+    "02 高位向北",
+    "03 南端幕墙",
+    "04 东面斜雨棚",
+    "05 前坪玻璃样段",
+    "06 东翼纵览",
+    "07 玻璃承托节点",
+    "08 西南折角",
+    "09 背侧封边",
+    "10 屋脊与弧边",
+    "11 俯视",
+    "12 南端深窗"
+  ],
+  "mesh_count": 134,
+  "vertices": 41499,
+  "polygons": 31815,
+  "moving_roots": [
+    "J5｜外观可换挂点"
+  ],
+  "sha256": "d5c5160e5a2489b59fc01260d47c6736ba05035bcbcbc8933a55544d046b9803"
+}

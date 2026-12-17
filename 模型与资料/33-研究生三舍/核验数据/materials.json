@@ -1,0 +1,470 @@
+[
+  {
+    "name": "折窗蓝",
+    "mesh_count": 3,
+    "linear_color": [
+      0.040915198624134064,
+      0.31854677200317383,
+      0.4564110338687897,
+      1.0
+    ],
+    "roughness": 0.1899999976158142,
+    "metallic": 0.25999999046325684,
+    "nodes": [
+      "BSDF_PRINCIPLED",
+      "OUTPUT_MATERIAL",
+      "TEX_COORD",
+      "TEX_NOISE",
+      "MIX_RGB",
+      "BUMP"
+    ]
+  },
+  {
+    "name": "晒红铭板",
+    "mesh_count": 1,
+    "linear_color": [
+      0.2961382567882538,
+      0.021219009533524513,
+      0.01599629409611225,
+      1.0
+    ],
+    "roughness": 0.8500000238418579,
+    "metallic": 0.029999999329447746,
+    "nodes": [
+      "BSDF_PRINCIPLED",
+      "OUTPUT_MATERIAL",
+      "TEX_COORD",
+      "TEX_NOISE",
+      "MIX_RGB",
+      "BUMP"
+    ]
+  },
+  {
+    "name": "晒褐红",
+    "mesh_count": 5,
+    "linear_color": [
+      0.5088813304901123,
+      0.18782077729701996,
+      0.13013647496700287,
+      1.0
+    ],
+    "roughness": 0.7799999713897705,
+    "metallic": 0.0,
+    "nodes": [
+      "BSDF_PRINCIPLED",
+      "OUTPUT_MATERIAL",
+      "TEX_COORD",
+      "TEX_NOISE",
+      "MIX_RGB",
+      "BUMP",
+      "VECT_MATH",
+      "SEPXYZ",
+      "COMBXYZ",
+      "TEX_BRICK"
+    ]
+  },
+  {
+    "name": "暗框",
+    "mesh_count": 3,
+    "linear_color": [
+      0.02518685907125473,
+      0.03560131415724754,
+      0.0382043719291687,
+      1.0
+    ],
+    "roughness": 0.41999998688697815,
+    "metallic": 0.5,
+    "nodes": [
+      "BSDF_PRINCIPLED",
+      "OUTPUT_MATERIAL"
+    ]
+  },
+  {
+    "name": "棕框",
+    "mesh_count": 1,
+    "linear_color": [
+      0.2541520893573761,
+      0.14702726900577545,
+      0.08865558356046677,
+      1.0
+    ],
+    "roughness": 0.38999998569488525,
+    "metallic": 0.46000000834465027,
+    "nodes": [
+      "BSDF_PRINCIPLED",
+      "OUTPUT_MATERIAL",
+      "TEX_COORD",
+      "TEX_NOISE",
+      "MIX_RGB",
+      "BUMP"
+    ]
+  },
+  {
+    "name": "浅板",
+    "mesh_count": 17,
+    "linear_color": [
+      0.68668532371521,
+      0.637596845626831,
+      0.5028864741325378,
+      1.0
+    ],
+    "roughness": 0.6899999976158142,
+    "metallic": 0.0,
+    "nodes": [
+      "BSDF_PRINCIPLED",
+      "OUTPUT_MATERIAL",
+      "TEX_COORD",
+      "TEX_NOISE",
+      "MIX_RGB",
+      "BUMP"
+    ]
+  },
+  {
+    "name": "浅窗",
+    "mesh_count": 3,
+    "linear_color": [
+      0.18447498977184296,
+      0.2788942754268646,
+      0.31854677200317383,
+      1.0
+    ],
+    "roughness": 0.23999999463558197,
+    "metallic": 0.36000001430511475,
+    "nodes": [
+      "BSDF_PRINCIPLED",
+      "OUTPUT_MATERIAL"
+    ]
+  },
+  {
+    "name": "浅铝",
+    "mesh_count": 14,
+    "linear_color": [
+      0.48514994978904724,
+      0.5028864741325378,
+      0.4910208582878113,
+      1.0
+    ],
+    "roughness": 0.3499999940395355,
+    "metallic": 0.6899999976158142,
+    "nodes": [
+      "BSDF_PRINCIPLED",
+      "OUTPUT_MATERIAL"
+    ]
+  },
+  {
+    "name": "深阴",
+    "mesh_count": 11,
+    "linear_color": [
+      0.013702083379030228,
+      0.021219009533524513,
+      0.023153366521000862,
+      1.0
+    ],
+    "roughness": 0.6200000047683716,
+    "metallic": 0.009999999776482582,
+    "nodes": [
+      "BSDF_PRINCIPLED",
+      "OUTPUT_MATERIAL"
+    ]
+  },
+  {
+    "name": "灰窗",
+    "mesh_count": 4,
+    "linear_color": [
+      0.09305896610021591,
+      0.13286831974983215,
+      0.15292614698410034,
+      1.0
+    ],
+    "roughness": 0.23999999463558197,
+    "metallic": 0.4000000059604645,
+    "nodes": [
+      "BSDF_PRINCIPLED",
+      "OUTPUT_MATERIAL"
+    ]
+  },
+  {
+    "name": "烟灰金属顶",
+    "mesh_count": 2,
+    "linear_color": [
+      0.0666259378194809,
+      0.07818742096424103,
+      0.10461648553609848,
+      1.0
+    ],
+    "roughness": 0.6000000238418579,
+    "metallic": 0.2199999988079071,
+    "nodes": [
+      "BSDF_PRINCIPLED",
+      "OUTPUT_MATERIAL",
+      "TEX_COORD",
+      "TEX_NOISE",
+      "MIX_RGB",
+      "BUMP"
+    ]
+  },
+  {
+    "name": "白框",
+    "mesh_count": 23,
+    "linear_color": [
+      0.9046611785888672,
+      0.8796223998069763,
+      0.7991027235984802,
+      1.0
+    ],
+    "roughness": 0.33000001311302185,
+    "metallic": 0.33000001311302185,
+    "nodes": [
+      "BSDF_PRINCIPLED",
+      "OUTPUT_MATERIAL"
+    ]
+  },
+  {
+    "name": "白檐",
+    "mesh_count": 12,
+    "linear_color": [
+      0.8879231214523315,
+      0.8631572127342224,
+      0.7835378050804138,
+      1.0
+    ],
+    "roughness": 0.5600000023841858,
+    "metallic": 0.029999999329447746,
+    "nodes": [
+      "BSDF_PRINCIPLED",
+      "OUTPUT_MATERIAL",
+      "TEX_COORD",
+      "TEX_NOISE",
+      "MIX_RGB",
+      "BUMP"
+    ]
+  },
+  {
+    "name": "白沙顶",
+    "mesh_count": 1,
+    "linear_color": [
+      0.6172065734863281,
+      0.520995557308197,
+      0.366252601146698,
+      1.0
+    ],
+    "roughness": 0.9200000166893005,
+    "metallic": 0.0,
+    "nodes": [
+      "BSDF_PRINCIPLED",
+      "OUTPUT_MATERIAL",
+      "TEX_COORD",
+      "TEX_NOISE",
+      "MIX_RGB",
+      "BUMP"
+    ]
+  },
+  {
+    "name": "米砼",
+    "mesh_count": 11,
+    "linear_color": [
+      0.7605245113372803,
+      0.6938717365264893,
+      0.577580451965332,
+      1.0
+    ],
+    "roughness": 0.5799999833106995,
+    "metallic": 0.0,
+    "nodes": [
+      "BSDF_PRINCIPLED",
+      "OUTPUT_MATERIAL",
+      "TEX_COORD",
+      "TEX_NOISE",
+      "MIX_RGB",
+      "BUMP"
+    ]
+  },
+  {
+    "name": "茶窗",
+    "mesh_count": 2,
+    "linear_color": [
+      0.07618538290262222,
+      0.08650045841932297,
+      0.08650045841932297,
+      1.0
+    ],
+    "roughness": 0.23999999463558197,
+    "metallic": 0.46000000834465027,
+    "nodes": [
+      "BSDF_PRINCIPLED",
+      "OUTPUT_MATERIAL"
+    ]
+  },
+  {
+    "name": "路面",
+    "mesh_count": 1,
+    "linear_color": [
+      0.4564110338687897,
+      0.41788506507873535,
+      0.34670406579971313,
+      1.0
+    ],
+    "roughness": 0.8899999856948853,
+    "metallic": 0.0,
+    "nodes": [
+      "BSDF_PRINCIPLED",
+      "OUTPUT_MATERIAL",
+      "TEX_COORD",
+      "TEX_NOISE",
+      "MIX_RGB",
+      "BUMP"
+    ]
+  },
+  {
+    "name": "透蓝",
+    "mesh_count": 3,
+    "linear_color": [
+      0.07227185368537903,
+      0.18447498977184296,
+      0.24228112399578094,
+      1.0
+    ],
+    "roughness": 0.20999999344348907,
+    "metallic": 0.4000000059604645,
+    "nodes": [
+      "BSDF_PRINCIPLED",
+      "OUTPUT_MATERIAL"
+    ]
+  },
+  {
+    "name": "银边",
+    "mesh_count": 5,
+    "linear_color": [
+      0.2541520893573761,
+      0.31398871541023254,
+      0.31854677200317383,
+      1.0
+    ],
+    "roughness": 0.3100000023841858,
+    "metallic": 0.7200000286102295,
+    "nodes": [
+      "BSDF_PRINCIPLED",
+      "OUTPUT_MATERIAL"
+    ]
+  },
+  {
+    "name": "门玻",
+    "mesh_count": 1,
+    "linear_color": [
+      0.01850022003054619,
+      0.05126945674419403,
+      0.07036009430885315,
+      1.0
+    ],
+    "roughness": 0.24500000476837158,
+    "metallic": 0.3499999940395355,
+    "nodes": [
+      "BSDF_PRINCIPLED",
+      "OUTPUT_MATERIAL"
+    ]
+  },
+  {
+    "name": "陶砖",
+    "mesh_count": 4,
+    "linear_color": [
+      0.3324515223503113,
+      0.08650045841932297,
+      0.06480326503515244,
+      1.0
+    ],
+    "roughness": 0.7799999713897705,
+    "metallic": 0.0,
+    "nodes": [
+      "BSDF_PRINCIPLED",
+      "OUTPUT_MATERIAL",
+      "TEX_COORD",
+      "TEX_NOISE",
+      "MIX_RGB",
+      "BUMP",
+      "VECT_MATH",
+      "SEPXYZ",
+      "COMBXYZ",
+      "TEX_BRICK"
+    ]
+  },
+  {
+    "name": "青灰",
+    "mesh_count": 4,
+    "linear_color": [
+      0.06301001459360123,
+      0.09305896610021591,
+      0.109461709856987,
+      1.0
+    ],
+    "roughness": 0.5799999833106995,
+    "metallic": 0.10000000149011612,
+    "nodes": [
+      "BSDF_PRINCIPLED",
+      "OUTPUT_MATERIAL",
+      "TEX_COORD",
+      "TEX_NOISE",
+      "MIX_RGB",
+      "BUMP"
+    ]
+  },
+  {
+    "name": "青石色",
+    "mesh_count": 1,
+    "linear_color": [
+      0.2746773064136505,
+      0.2581828534603119,
+      0.21952620148658752,
+      1.0
+    ],
+    "roughness": 0.9100000262260437,
+    "metallic": 0.0,
+    "nodes": [
+      "BSDF_PRINCIPLED",
+      "OUTPUT_MATERIAL",
+      "TEX_COORD",
+      "TEX_NOISE",
+      "MIX_RGB",
+      "BUMP"
+    ]
+  },
+  {
+    "name": "顶瓦线",
+    "mesh_count": 2,
+    "linear_color": [
+      0.10224173218011856,
+      0.11953842639923096,
+      0.1441284716129303,
+      1.0
+    ],
+    "roughness": 0.5699999928474426,
+    "metallic": 0.3499999940395355,
+    "nodes": [
+      "BSDF_PRINCIPLED",
+      "OUTPUT_MATERIAL",
+      "TEX_COORD",
+      "TEX_NOISE",
+      "MIX_RGB",
+      "BUMP"
+    ]
+  },
+  {
+    "name": "麻石",
+    "mesh_count": 6,
+    "linear_color": [
+      0.32314321398735046,
+      0.30946892499923706,
+      0.26635560393333435,
+      1.0
+    ],
+    "roughness": 0.800000011920929,
+    "metallic": 0.0,
+    "nodes": [
+      "BSDF_PRINCIPLED",
+      "OUTPUT_MATERIAL",
+      "TEX_COORD",
+      "TEX_NOISE",
+      "MIX_RGB",
+      "BUMP"
+    ]
+  }
+]

@@ -1,0 +1,3 @@
+c161c284fa92a496ef103c109f46ef7ef71d0b9712e270fd3a061e6f866a47d9  ../../buildings/02-tianjiabing-education-college/02_湖南师范大学_田家炳教育书院.blend
+c764ec80e2f6f19a849201f0d61aa88e339a35c2384f008c142bf4bfe6461d8e  依据与使用说明.md
+5e8a9644dac836c8027ddaebac9bfe2cf17e720b9071503e0c4c2c4ad446587e  田家炳教育书院_六视图实景校核.pdf

@@ -1,0 +1,2 @@
+eab8f44a4d3cfc8c9d94ac574046a7590a44f1f2194c018d12a15ce89732548a  ../../buildings/01-taozi-lake-gate/二里半桃子湖新校门.blend
+48c031e22374a96cc4a2d7ccee1e11055c9799b85ab7b293201fefdc80aa3de6  依据与使用.txt

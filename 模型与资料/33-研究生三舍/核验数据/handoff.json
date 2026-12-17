@@ -1,0 +1,67 @@
+{
+  "asset": "HNU_ERLIBAN_W390174922",
+  "building_no": 60,
+  "name": "研究生三舍",
+  "asset_type": "building",
+  "venue_count": null,
+  "collection": "60_研究生三舍_主资产",
+  "source": "整校并行_v1/05_分区精修/木兰路后段_研三及场地/R04/60_研究生三舍/60_研究生三舍.blend",
+  "root": "60_研究生三舍｜本地原点",
+  "revision": "R04",
+  "scene_unit": "m",
+  "enu_origin_wgs84": [
+    112.9439,
+    28.19045
+  ],
+  "approx_placement_e_n_m": [
+    -174.9355,
+    -198.1935
+  ],
+  "yaw_deg_ccw_from_east": 1.82866,
+  "local_footprint_xy": [
+    [
+      -30.3694,
+      11.5815
+    ],
+    [
+      30.3625,
+      11.5815
+    ],
+    [
+      30.3694,
+      -11.5815
+    ],
+    [
+      -30.3625,
+      -11.5815
+    ]
+  ],
+  "transform_order": "rotate_CCW_then_translate",
+  "absolute_z_m": null,
+  "placement": null,
+  "publishable": false,
+  "merge_candidate": false,
+  "allow_automatic_footing": false,
+  "scope": "东端折窗和两带顶有实拍；北长面树后、西端及室外地脚未实测；南面开间及层数按读图近似；不含轨交台阶、身份牌字、室内。",
+  "cameras": [
+    "01 东南全貌",
+    "02 正东五边玻窗",
+    "03 南侧窗率",
+    "04 东端独立薄檐",
+    "05 北侧高窗候选",
+    "06 西端遮蔽边",
+    "07 深坡脊与中段浅面",
+    "08 原点上方",
+    "09 东端T带和蓝竖窗",
+    "10 阴影竖井与白窗",
+    "11 东北向逆看",
+    "12 两座凸出深顶"
+  ],
+  "mesh_count": 140,
+  "vertices": 35494,
+  "polygons": 25875,
+  "moving_roots": [
+    "S5｜入户落点待实测"
+  ],
+  "sha256": "9e780be3b36cf627ceda9668380aced26e10723900478d713cee612df1303975"
+}

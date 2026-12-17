@@ -1,0 +1,15 @@
+{
+  "pass": true,
+  "geometry_fingerprint_sha256": "e1174b7dff0309c58a2d979d5cc39283640275ddaa1ac94c919b4009ed0aacba",
+  "meshes": 476,
+  "rebuilt": 476,
+  "different": [],
+  "fields": [
+    "vertex.coords",
+    "polygon.vertex_index",
+    "polygon.loop_start",
+    "polygon.material_index",
+    "material_names"
+  ],
+  "note": "验证完整几何、材质分配和名称；不将二进制容器或渲染结果当作稳定哈希。"
+}

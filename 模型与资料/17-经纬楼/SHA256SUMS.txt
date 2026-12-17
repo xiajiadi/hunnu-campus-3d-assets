@@ -1,0 +1,70 @@
+f414d626ddb22a84140ca47ea7a7410f0fc87fc8465288a1cf8197c1123d89c2  ../../buildings/17-jingwei-building/17_湖南师范大学_经纬楼.blend
+0d5fa61068060b5057a9dcb20e7f04670272b3cd3c6aee55a887f34f2d477394  00_打开与说明.md
+6c9efc2703b1d7849216c80ba9a5a6adbf997766441cc2e23ae1730990c05a4a  手机预览/实渲_01  经纬楼 · 双翼与西院口.jpg
+4eb9bf94589266d55aeb3fa60eb41943ab1abba121cf37370cade1790c65b3f8  手机预览/实渲_02  内庭 · 露廊与红墙.jpg
+f06746646843e3fe90240c438d835c7cb97ad9d36ab0f5d9164afecd2e41a672  手机预览/实渲_03  I303 秋日 · 西南斜俯.jpg
+1d756245d57914b75bfabbd3fcc06b6be8c02a42d9c7ac0466223ad786a608e5  手机预览/实渲_04  I314 反向俯视 · 原框幅.jpg
+3e575c00f573893e81a46a31ec258cc7cc47a902b97a8c696f9d65260571023d  手机预览/实渲_05  I321 影像对位 · 具名入口.jpg
+54c8cf610201a955f9c2d6bc0bb998f608b41e92f1a6c5025ea5ce6e0f720f5c  手机预览/实渲_06  经纬楼 · 侧看金属题字.jpg
+081fd696b6d09f1b6f5e26c63a530b57489e85dc1fd6f5839281db955e2f1910  手机预览/实渲_07  挑檐 · 灯与双肋.jpg
+e67e23d67eceb54b6ef85cfb1414a6b75e49628c9c0b0edf04bf4b3530a5a6d0  手机预览/实渲_08  门框 · 立面核对.jpg
+95a51d3eefbb3ce4cc954b02a7e0bf2d0c91c10ac5f670b70f777b0c58faa3ca  手机预览/实渲_09  I339 向东看 · 庭院柱序.jpg
+3fc6ff81264b998afe0159a83abc8b04d30a81079c71e6ba9e0e614f7ce109d5  手机预览/实渲_10  I326 向西看 · 内院反打.jpg
+46a06532d533c3cc133587a8e5bb299d86bcb30ccefba461de3092618de2211d  手机预览/实渲_11  北翼 · 三带外廊.jpg
+98d1317db799b77daf09f15bd866eb4a244d1cb9fa39f32f8e8516b077f91351  手机预览/实渲_12  廊上 · 折角向西.jpg
+222cde13e2abdc06356fccbed7f74ab2e4231548905873fd884c3c20d17af100  手机预览/实渲_13  托肋 · 白柱与红色栏脚.jpg
+5350cda2db23126e52cb31f375c0ad16fc5ca1db1abf0d084c3ef713b775cef0  手机预览/实渲_14  南翼 · 小挑篷与院窗.jpg
+aba2bfa64c6a23eabcda8561a1225a2c5b0fde44a8b033e15d2deea8a9a3011b  手机预览/实渲_15  台阶 · 护窗与排水.jpg
+68be1fe1435686b3bebb7eedd52c85e85e94e13cd19a7ba5bdc99aeebe2ad0f0  手机预览/实渲_16  折廊 · 东转角.jpg
+43446bcc15d7ab73336692beaee0ec4015c54fa9b7a3b32b0bb281fecb0bc4b7  手机预览/实渲_17  夏院 · 石桌与长椅.jpg
+0ec7adcf16f7e8b7237b8769e5d441251c43fd0207437f6c4e004fccd5d46b0f  手机预览/实渲_18  南翼 · 入口试放和高低檐.jpg
+6a1668f1c6af14ee287f8266ceb673aabde3606c7f31fab3bd8657db1aa126aa  手机预览/实渲_19  西口 · 两翼高低与朝向.jpg
+af594f2b7fc7d48ea62f693ba9a700c3cf588a4a02b55239fa408aea6dad5a45  手机预览/实渲_20  东南 · 高低屋面与纵向连廊.jpg
+08163f122e787ee98d6725edd734d42abbb4378d98e85e36c961b2f7d6498a6b  手机预览/实渲_21  东北 · 北外面候选补窗.jpg
+386be73ad1fbcd6f63eb5bbc3a45cd9d145ad2c9d21d7d7d1ef726fe45769450  手机预览/实渲_22  东北 · 隐去未证窗片.jpg
+19ac98a3ead3e1c92e86f6c8a2b200117744027911866be4321c3db07aa03fbc  手机预览/实渲_23  西北 · 红砖端墙与中庭.jpg
+7a2ff768e1af8e809a1f6a7f1646c7a85d47e1c183eaa054ae1ab944db1848ce  手机预览/实渲_24  南面 · 高低檐与临时门位.jpg
+7923980bfbd576973e312f947118cc8117315d99af8979714735b2f213642fae  手机预览/实渲_25  北面 · 无实证窗片关闭.jpg
+25e83817cd4281c3e61fbf4872e184dc09f6f97d6b5022c8200333bf567734b4  手机预览/实渲_26  正投影 · 楼轴为向上基准.jpg
+53065622f5812e5e5edc21f47ac130007d3f0a8bc95275110d14f1d6d03c35bd  手机预览/实渲_27  南翼 · 两条斜脊咬接西坡.jpg
+860d84a12bf35c2204bc109b84eaf2c9cda6aa22a97e87d3a548b412641e7752  手机预览/实渲_28  东段 · 压高脊与短坡.jpg
+651f5a002d58f6bb02107deee25351337a2cbe3476da66ba6996dbba3931ce49  手机预览/实渲_29  檐角 · 收瓦与压边.jpg
+83db9c047e7d88bac3eb7c48b3391b5ec53d35a8be327a9f04890585b9d7618d  手机预览/实渲_30  屋脊 · 纵廊接入两翼.jpg
+45c664be30590dba817977c39d9b79c437d5e85ae3ff8f1da4c0aa1663a21268  手机预览/实渲_31  白模 · 双翼.jpg
+b96af409090a8e899df384dafa8aacbf019efc273c5d140b22194f60a25765c5  手机预览/实渲_32  白模 · 具名入口.jpg
+e50d092d2bd7818c67f5998e8887ddf0821118a66783f6c7ddefcdbe74de6c5d  手机预览/实渲_33  白模 · 庭院柱序.jpg
+9e859646aa569f0e5e31c5f1a399ccf5cefee717689a339c66f4e0a54c0a8a90  手机预览/实渲_34  白模 · 楼轴正投影.jpg
+d7cc049013e5793437e35a5e99607d6c52b181313d72c03c8f601af3dfb53cdf  手机预览/实渲_35  去除覆瓦 · 屋面骨架.jpg
+d8a8b224e6e6518419f357272aaf0c9c0b9743af1f614808ab6fd8367d8c1d81  手机预览/实渲_36  内庭全景 · 向北俯望.jpg
+bc5a38aa6dbed90de7a1f922518e4d39c77c4b6bd93445a584280c1661f9a780  手机预览/实渲_37  I303 素底 · 去树看屋脊.jpg
+1ce9ea3392d75dd2664276ac8657c13a950cd99508afed84323b967ae4a14ec3  手机预览/实渲_38  I314 素底 · 反向俯视.jpg
+b9d85fc32b5aea3d1e8dd3e073eb6f0335ddaa339a926fb04509ffb89bb7cc10  手机预览/实渲_39  I339 素底 · 东望.jpg
+1a7ebac0c13283982b9b8ef2b7c71a6cc2a6f00cb099f590676b9fae677133a9  手机预览/实渲_40  I326 素底 · 西望.jpg
+1b9093a66e467816ad270526021bda501cbdba21872c7061a407ac83787e1b81  手机预览/实渲_41  全景 · 西院口与双翼.jpg
+5f2a1df47f4620c34741d600cd0b8655bc95cb3611208f735ddb7dff7887ee39  手机预览/实渲_42  天际线 · 南翼分段与北翼.jpg
+a1ce882454f201d7838a5c59d8b97e4376b0b15ab148ef02cd36c4da4cad867d  文件校验_SHA256.csv
+dcbb72a2e3cae56a4ae6508f6395bdca070c4106f6ebefb29373e85a84dec64b  核验数据/01_独立打开与网格统计.json
+0a120c1922fcbf09b4e4c4c36077796180e23eda4de22c04bb9b978947c79186  核验数据/02_网格拓扑逐项.json
+7a78c65f367cdc5baac91ee028e990996ee7d489c50b04e47afdc68b50741773  核验数据/03_洞口坡板与通行射线.json
+f54ef3083f8200c0c034513743588e2f795f47d3bf7db13ba604967cf7f92007  核验数据/04_空场追加平移与回读.json
+b328c2bd5344af5b740dade2146ff40cef75d6202bd0bfce1a70a77c6a009fb1  核验数据/05_近邻轮廓与试拼间距.json
+dee7258436ccaa03f08787ee0354a28abb04469dca92cf46aa53a9a8ca4d849a  核验数据/06_摄影机投影误差.json
+477589d4fd24a6b88eb90b64d45b8e03f330c57854dffc7a7fd8f77728b0ae3f  核验数据/07_原帧与机位逐点像素.csv
+09316b5232b5f05968d56ae77fe640172007f65ffb0ef0d9c2cfcd86a1fc6fda  核验数据/08_原网格坡板顶点抽核.csv
+6507c3c0a4cea2e6afc92124d95bf65f012553fdb30020c50a3c2c9368fcd902  核验数据/09_廊柱剖切圆灯及门面代理点.json
+bdd16ed377ef66eb3411faa5edfd82bc5091bcf6d4c8726b618176e4d6f94ff0  核验数据/10_整栋机位留边.csv
+0bc1fec2a736cb4d5ea5a63e5a970e12b9f55026188fcb7b8506a0ff1d768b40  核验数据/11_五门位切换与两种导出.json
+a72896be56a02bacb1b1b684e05094701a4a987938d58f4c1c904e7477f0faf8  核验数据/12_坡面檐角与楼板坐标.json
+17981b79fe9ee0b90b788b6319a0bb14d3631ffcc034ad53ee86f25eac91274e  核验数据/13_全部摄影机与隐藏层.json
+bcb0810cf17fcdf0d175bddaaa9868a7e72caa8665991526e3aed80e49e691d8  核验数据/14_几何参数及采样索引.json
+39bb49ee8a3b9e2fa0c28e15c75e1a8bf222e155c0e6e8b57f670da482e9b4a2  核验数据/15_离线空目录复建比对.json
+8ea2c9ad1ed17e24a87524f32952e6a31dd14a25297997ea575daef4f2bae75a  核验数据/16_实景资料逐帧追溯.csv
+ffcc27cc3678c6675d1c464e051f051adaab7a1bdcfa04a811c662953aea1ab5  核验数据/17_物件与影像依据.csv
+8591e39253d58f265b00b3d79f5b5de26d601ae8da500dc12a26a0b52751c7f7  核验数据/18_资料出处和年代.csv
+a70509966d7742ee78d59233d126282fe92454f4c9f8610085115ff10c02c724  核验数据/19_单栋装配交接.json
+74875ff76433f302f94deed3b661b570ae3848247760a1eb6252cb773f77cec4  核验数据/20_逐图输出校验.csv
+19795bac8178a0c490059957e8bac753edbcff36c698ef16c25b5b02cab878ca  核验数据/21_核验汇总.json
+20759c266ce3bc51c3788c00104706da5d9ca07c335b093a9de14e8b53482061  核验数据/22_剖切与顶点抽核源码.py.txt
+8922a5482aeb79928b69a37a9fe89adbd5b972b0155a57dbf991c1f1874a254b  源程序_可复建.zip
+e539d2afa06e0fa50c15fe7b2969e2800e529b59138b69073ce28e6767a8daa1  经纬楼_外观与影像校核.pdf
+59ab02ba953606eb2960b0b1463eea492de7a147b5ca97ce2bf605c51cd7be9c  经纬楼_实景与模型对位.html

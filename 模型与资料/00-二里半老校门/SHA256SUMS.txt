@@ -1,0 +1,4 @@
+da5b5d76f6f23cb4ce2cae86d46355633e4670285fb8295b0e9d8c8530fc3e72  ../../buildings/00-old-campus-gate/湖南师范大学_二里半老校门.blend
+c99297c996a3c518a49d335fb77387dbb4338c73e94ac54678d9961ef9a02ab3  依据与使用.txt
+c1f579427335fddeb5495e1c2534f31b8c6027a5ef87ec5bc997c78eee12ed01  老校门_离线三维预览.html
+9d4c655d50a6055e467a4d45805fe084c03ea64cec2cf4d977fd63900bbef7a4  通用三维模型_老校门.glb

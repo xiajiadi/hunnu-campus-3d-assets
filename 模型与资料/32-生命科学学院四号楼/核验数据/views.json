@@ -1,0 +1,134 @@
+{
+  "01_东院全景.png": {
+    "sha256": "108da733080841febddc9e959fa02dc35536dd276e3720cf6a1d64317fe32fa8",
+    "resolution": [
+      2400,
+      1500
+    ],
+    "max_samples": 64,
+    "render_sec": 75.62,
+    "denoise": "CPU default",
+    "thumbnail_luma_stddev": 34.9
+  },
+  "02_北端低门.png": {
+    "sha256": "4c95db8790e2a37f73d817e2ad429ad9461672f2a2746185598a9e22c7b71be6",
+    "resolution": [
+      2400,
+      1500
+    ],
+    "max_samples": 64,
+    "render_sec": 8.45,
+    "denoise": "GPU OIDN HIGH ACCURATE",
+    "thumbnail_luma_stddev": 34.28
+  },
+  "03_西面俯视.png": {
+    "sha256": "6a47f579cfd7f2d54e5248389fd867467fd93d86670e2bba0b204da4fbfad04c",
+    "resolution": [
+      2400,
+      1500
+    ],
+    "max_samples": 64,
+    "render_sec": 9.0,
+    "denoise": "GPU OIDN HIGH ACCURATE",
+    "thumbnail_luma_stddev": 31.36
+  },
+  "04_东廊街视.png": {
+    "sha256": "cd87595ff2bef273235f56dd8ecf021f98fdb15fafc8d8424cf7c9127b21901b",
+    "resolution": [
+      2400,
+      1500
+    ],
+    "max_samples": 64,
+    "render_sec": 9.97,
+    "denoise": "GPU OIDN HIGH ACCURATE",
+    "thumbnail_luma_stddev": 39.31
+  },
+  "05_东廊近端.png": {
+    "sha256": "a33727f330dfbebcaf1acc5fad022766b53f026d613d748ed98bf77ea62b7468",
+    "resolution": [
+      2400,
+      1500
+    ],
+    "max_samples": 64,
+    "render_sec": 11.74,
+    "denoise": "GPU OIDN HIGH ACCURATE",
+    "thumbnail_luma_stddev": 43.41
+  },
+  "06_上层走廊.png": {
+    "sha256": "bfed8d605dc86a46d75beca101a7cee13acb8756cc28e6cdc5812375910d596e",
+    "resolution": [
+      2400,
+      1500
+    ],
+    "max_samples": 64,
+    "render_sec": 11.08,
+    "denoise": "GPU OIDN HIGH ACCURATE",
+    "thumbnail_luma_stddev": 63.74
+  },
+  "07_北檐近景.png": {
+    "sha256": "58a3f186bd2e09c6899cdf0f6af04297ffd38c85136ed1230d0dc17e463f5462",
+    "resolution": [
+      2400,
+      1500
+    ],
+    "max_samples": 64,
+    "render_sec": 11.09,
+    "denoise": "GPU OIDN HIGH ACCURATE",
+    "thumbnail_luma_stddev": 53.84
+  },
+  "08_西面错层.png": {
+    "sha256": "12d9d5009dd06be436d455f5f871b72d0d80763348526a3dd58b5471bb81db61",
+    "resolution": [
+      2400,
+      1500
+    ],
+    "max_samples": 64,
+    "render_sec": 11.33,
+    "denoise": "GPU OIDN HIGH ACCURATE",
+    "thumbnail_luma_stddev": 40.3
+  },
+  "09_屋面连接.png": {
+    "sha256": "d66b9df2b374bf2d39e563679ae592f9ee40861229b9133f7bb38e5f83a3e9e3",
+    "resolution": [
+      2400,
+      1500
+    ],
+    "max_samples": 64,
+    "render_sec": 8.85,
+    "denoise": "GPU OIDN HIGH ACCURATE",
+    "thumbnail_luma_stddev": 27.81
+  },
+  "10_廊下展示.png": {
+    "sha256": "cd3923d224da4bb706fd9253da188a11991943855298edd8f37ec9303d5b7fef",
+    "resolution": [
+      2400,
+      1500
+    ],
+    "max_samples": 64,
+    "render_sec": 11.64,
+    "denoise": "GPU OIDN HIGH ACCURATE",
+    "thumbnail_luma_stddev": 36.0
+  },
+  "11_青瓦带.png": {
+    "sha256": "8106736e0a7f5aacd0a6051e77fd886a04fbc9551afe1a7ec630fa4aa861ad0c",
+    "resolution": [
+      2400,
+      1500
+    ],
+    "max_samples": 64,
+    "render_sec": 10.54,
+    "denoise": "GPU OIDN HIGH ACCURATE",
+    "thumbnail_luma_stddev": 46.0
+  },
+  "12_南面待补证.png": {
+    "sha256": "3fb8f3d6dce869f0e4d73d761100646cb2070d26b4baeff7f2c637f88348c3a2",
+    "resolution": [
+      2400,
+      1500
+    ],
+    "max_samples": 64,
+    "render_sec": 8.57,
+    "denoise": "GPU OIDN HIGH ACCURATE",
+    "thumbnail_luma_stddev": 29.69
+  }
+}

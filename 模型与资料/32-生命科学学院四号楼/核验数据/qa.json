@@ -1,0 +1,122 @@
+{
+  "file": "BIO4_W1561872290.blend",
+  "sha256": "8ee596ce978dd60031cd2a15340e47ff36a4ca3a4126c9fe3c99108702e25033",
+  "checks": {
+    "reopen_isolated": {
+      "pass": true,
+      "detail": {
+        "meshes": 476,
+        "mats": 42,
+        "vertices": 222112,
+        "polygons": 143896,
+        "bad_parent": [],
+        "foreign": [],
+        "missing": [],
+        "limits": [
+          [
+            -6.772805213928223,
+            -20.327774047851562,
+            -1.5499999523162842
+          ],
+          [
+            8.087174415588379,
+            21.08601951599121,
+            8.861998558044434
+          ]
+        ]
+      }
+    },
+    "local_no_links": {
+      "pass": true,
+      "detail": []
+    },
+    "cameras": {
+      "pass": true,
+      "detail": 0
+    },
+    "datum_unmeasured": {
+      "pass": true,
+      "detail": 0
+    },
+    "append_new_scene": {
+      "pass": true,
+      "detail": {
+        "meshes": 476,
+        "mats": 42,
+        "vertices": 222112,
+        "polygons": 143896,
+        "bad_parent": [],
+        "foreign": [],
+        "missing": [],
+        "limits": [
+          [
+            -6.772805213928223,
+            -20.327774047851562,
+            -1.5499999523162842
+          ],
+          [
+            8.087174415588379,
+            21.08601951599121,
+            8.861998558044434
+          ]
+        ]
+      }
+    },
+    "append_offline": {
+      "pass": true,
+      "detail": {
+        "source_copy_removed_before_reopen": true,
+        "local_ids_with_source_trace": 530,
+        "other_paths": [],
+        "linked_libraries": 0
+      }
+    },
+    "window_depth_156": {
+      "pass": true,
+      "detail": []
+    },
+    "east_recessed_8": {
+      "pass": true,
+      "detail": []
+    },
+    "north_entry_9": {
+      "pass": true,
+      "detail": []
+    },
+    "roof_coverage_3737": {
+      "pass": true,
+      "detail": []
+    },
+    "enu_residual_against_osm_model_only": {
+      "pass": true,
+      "detail": [
+        0.0043092117749314405,
+        0.009007856532681545,
+        0.009053944282581878,
+        0.004403297634493597
+      ]
+    }
+  },
+  "geometry": {
+    "meshes": 476,
+    "mats": 42,
+    "vertices": 222112,
+    "polygons": 143896,
+    "bad_parent": [],
+    "foreign": [],
+    "missing": [],
+    "limits": [
+      [
+        -6.772805213928223,
+        -20.327774047851562,
+        -1.5499999523162842
+      ],
+      [
+        8.087174415588379,
+        21.08601951599121,
+        8.861998558044434
+      ]
+    ]
+  },
+  "pass": true
+}
